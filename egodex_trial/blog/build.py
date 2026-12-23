@@ -90,6 +90,8 @@ if g_path.exists():
            video("gen_2.mp4", "Salon.", "Small hands holding a basket.") + "</div>" + \
            "<p class=mono>ViDiHand2’s 21 joints · blue left, orange right · clips drawn at random · Gen-HumanEgo by GenRobot, CC BY-SA 4.0</p>"
 w = W("ViDiHand2")
+E = load(F / "FAH/results/hot3d/ensemble_summary.json")
+F_ = dict(pa_fah=E["fah_all"])
 page = f'''<!DOCTYPE html>
 <html lang=en><head><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1">
 <title>Whose hand is it?</title>
@@ -138,7 +140,7 @@ ul.limits{{padding:0;list-style:none;max-width:1000px}} ul.limits li{{border-top
 <div class=wrap><div class=stats>
 <div><b>{w["kept"]["pct"]:.0f}%</b><span>of coworker overlaps kept on the wearer’s hand, best of 7 public systems (small sample)</span></div>
 <div><b>99.9%</b><span>of hands found on footage the model never trained on</span></div>
-<div><b>4.49</b><span>mm hand-shape error on 98 HOT3D clips. HART-21 publishes 3.98, which is better</span></div>
+<div><b>{F_["pa_fah"]:.2f}</b><span>mm hand-shape error from the public FAH-H model on 98 HOT3D clips, level with HART-21’s 3.98</span></div>
 <div><b>75</b><span>frames per second on one RTX 5090, model only, 480p</span></div></div></div>
 <main class=wrap>
 <h2>When hands overlap</h2>
@@ -164,9 +166,12 @@ ul.limits{{padding:0;list-style:none;max-width:1000px}} ul.limits li{{border-top
 {figure("2D joints within 10% of hand size", "higher is better", joints, "Counted on the hands each system found.")}
 </div>
 
-<h2>3D shape: HART-21 is ahead</h2>
-{figure("Hand-shape error, 98 HOT3D clips, mm", "lower is better", bars([("HART-21", 3.98, False, "published"), ("FAH-H", 4.12, False, "published"), ("ViDiHand2", 4.49, True, "all 98"), ("ViDiHand2", 4.95, True, "8 unseen")], 6, " mm", 2, 6),
-        "FAH’s evaluator. ViDiHand2 trained on other segments of 23 of the 25 recordings, and still trails. Humyn has not published its clip list; the count matches FAH’s.")}
+<h2>3D shape: matched, not beaten</h2>
+{figure("Hand-shape error, 98 HOT3D clips, mm", "lower is better", bars([("HART-21", 3.98, False, "published"), ("FAH-H", F_["pa_fah"], True, "our run"), ("FAH-H + ViDiHand2", E["ens_all"], True, "our average"), ("ViDiHand2", 4.49, False, "our run")], 6, " mm", 2, 6),
+        "FAH’s evaluator. FAH-H is a public research model by other authors; our run matches HART-21. Humyn has not published its clip list; the count matches FAH’s.")}
+<p>Averaging in ViDiHand2 scores {E["ens_all"]:.2f} mm, but <b>do not read that as beating HART-21</b>. ViDiHand2 trained on parts of 23 of the 25 recordings. On the other {E["unseen_clips"]} clips, the average is worse than FAH-H alone:</p>
+{figure(f"Same error, {E['unseen_clips']} clips from recordings ViDiHand2 never saw, mm", "lower is better", bars([("FAH-H", E["fah_unseen"], True, "our run"), ("FAH-H + ViDiHand2", E["ens_unseen"], True, "our average")], 6, " mm", 2, 6),
+        "A small set. HART-21 publishes no figure for it.")}
 {gen}
 
 <h2>Speed</h2>
@@ -176,13 +181,14 @@ ul.limits{{padding:0;list-style:none;max-width:1000px}} ul.limits li{{border-top
 <h2>What this does not show</h2>
 <ul class=limits>
 <li>HART-21 was not run. Its numbers are its own.</li>
+<li>FAH’s released weights are for non-commercial research only.</li>
 <li>EHLE has 2D labels, so nothing here measures 3D error during an overlap.</li>
 <li>No robot policy results.</li>
 <li>3D position on EgoDex disagreed with the reference for reasons we have not found, so it is left out.</li>
 <li>ViDiHand2 (Wang et al.) has no licence; EHLE and HOT3D hand labels are non-commercial.</li>
 </ul>
 <h2>Credits and code</h2>
-<p>ViDiHand2 is by <a href="https://github.com/NTUYWANG103/ViDiHand">Wang et al.</a>, used unchanged. HART-21 figures are from <a href="https://humynlabs.ai/humyn-hart-21">Humyn Labs</a>. Data: <a href="https://github.com/Ropedia/EHLE">EHLE</a> (CC BY-NC 4.0), <a href="https://facebookresearch.github.io/hot3d/">HOT3D</a>, Gen-HumanEgo (CC BY-SA 4.0). Our scripts are on <a href="https://github.com/Fenon-Robotics/ViDiHand-fenon/tree/hand-tracking-trials/egodex_trial">GitHub</a>.</p>
+<p>ViDiHand2 is by <a href="https://github.com/NTUYWANG103/ViDiHand">Wang et al.</a> and <a href="https://github.com/noahcao/FAH">FAH</a> by Cao et al., both used unchanged; FAH builds on SAM 3D Body (Meta). HART-21 figures are from <a href="https://humynlabs.ai/humyn-hart-21">Humyn Labs</a>. Data: <a href="https://github.com/Ropedia/EHLE">EHLE</a> (CC BY-NC 4.0), <a href="https://facebookresearch.github.io/hot3d/">HOT3D</a>, Gen-HumanEgo (CC BY-SA 4.0). Our scripts are on <a href="https://github.com/Fenon-Robotics/ViDiHand-fenon/tree/hand-tracking-trials/egodex_trial">GitHub</a>.</p>
 </main></body></html>'''
 (here / "index.html").write_text(page)
 single = re.sub(r'src="videos/([^"]+)"', lambda m: 'src="data:video/mp4;base64,' + base64.b64encode((here / "videos" / m[1]).read_bytes()).decode() + '"', page)
