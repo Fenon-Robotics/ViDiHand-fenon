@@ -188,7 +188,7 @@ ul.limits{{padding:0;list-style:none;max-width:1000px}} ul.limits li{{border-top
 <li>ViDiHand2 (Wang et al.) has no licence; EHLE and HOT3D hand labels are non-commercial.</li>
 </ul>
 <h2>Credits and code</h2>
-<p>ViDiHand2 is by <a href="https://github.com/NTUYWANG103/ViDiHand">Wang et al.</a> and <a href="https://github.com/noahcao/FAH">FAH</a> by Cao et al., both used unchanged; FAH builds on SAM 3D Body (Meta). HART-21 figures are from <a href="https://humynlabs.ai/humyn-hart-21">Humyn Labs</a>. Data: <a href="https://github.com/Ropedia/EHLE">EHLE</a> (CC BY-NC 4.0), <a href="https://facebookresearch.github.io/hot3d/">HOT3D</a>, Gen-HumanEgo (CC BY-SA 4.0). Our scripts are on <a href="https://github.com/Fenon-Robotics/ViDiHand-fenon/tree/hand-tracking-trials/egodex_trial">GitHub</a>.</p>
+<p>ViDiHand2 is by <a href="https://github.com/NTUYWANG103/ViDiHand">Wang et al.</a> and <a href="https://github.com/noahcao/FAH">FAH</a> by Cao et al., both used unchanged; FAH builds on SAM 3D Body (Meta), and its hand detector on Ultralytics YOLOv8; see <a href="https://github.com/noahcao/FAH/blob/main/WEIGHTS_LICENSE">FAH’s weights licence</a>. HART-21 figures are from <a href="https://humynlabs.ai/humyn-hart-21">Humyn Labs</a>. Data: <a href="https://github.com/Ropedia/EHLE">EHLE</a> (CC BY-NC 4.0), <a href="https://facebookresearch.github.io/hot3d/">HOT3D</a>, Gen-HumanEgo (CC BY-SA 4.0). Our scripts are on <a href="https://github.com/Fenon-Robotics/ViDiHand-fenon/tree/hand-tracking-trials/egodex_trial">GitHub</a>.</p>
 </main></body></html>'''
 (here / "index.html").write_text(page)
 single = re.sub(r'src="videos/([^"]+)"', lambda m: 'src="data:video/mp4;base64,' + base64.b64encode((here / "videos" / m[1]).read_bytes()).decode() + '"', page)
