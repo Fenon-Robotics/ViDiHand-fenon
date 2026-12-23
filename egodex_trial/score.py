@@ -30,18 +30,14 @@ def summarise(c):
 def empty():
     return dict(refs=0, found=0, swapped=0, extra=0, near=0, pa=[], root=[], abs=[], jp=[], jr=[], dz=[])
 
-total, per_clip = empty(), {}
-for result in sorted((here / "results").glob("*.npz")):
-    ref, K = load(here / "data" / f"{result.stem}.hdf5")
-    z = np.load(result)
-    pred, valid = z["joints3d"].astype(float), z["valid"]
-    view = in_view(ref, K, 1920, 1080)
+def score_clip(ref, K, pred, valid, view, size):
+    """Counts and per-hand errors for one clip. ref, pred: [T, 2, 21, 3]; view: which reference hands are scored."""
     c, matched = empty(), np.zeros(valid.shape, bool)
     for t in range(len(ref)):
         for s in range(2):
             px = project(ref[t, s], K)
             if not view[t, s]:
-                inside = (ref[t, s, :, 2] > 0) & (px >= 0).all(-1) & (px < (1920, 1080)).all(-1)
+                inside = (ref[t, s, :, 2] > 0) & (px >= 0).all(-1) & (px < size).all(-1)
                 c["extra"] += bool(valid[t, s] and not inside.any())
                 continue
             c["refs"] += 1
@@ -63,10 +59,29 @@ for result in sorted((here / "results").glob("*.npz")):
     for key, x in (("jp", pred), ("jr", ref)):
         acc = 1000 * np.linalg.norm(x[2:] - 2 * x[1:-1] + x[:-2], axis=-1)[..., KEEP].mean(-1)
         c[key] = list(acc[run])
-    per_clip[result.stem] = summarise(c)
-    for k, v in c.items():
-        total[k] += v
-report = dict(total=summarise(total), clips=per_clip)
-(here / "results" / "scores.json").write_text(json.dumps(report, indent=1))
-for name, r in [*per_clip.items(), ("ALL", report["total"])]:
-    print(f"{name[:34]:34s} " + " ".join(f"{k.split('_')[0]}={v:.1f}" if isinstance(v, float) else f"{k.split('_')[0]}={v}" for k, v in r.items()))
+    return c
+
+
+def report_on(clips, path):
+    """clips: (name, ref, K, pred, valid, view, size). Prints and saves per-clip and pooled results."""
+    total, per_clip = empty(), {}
+    for name, *clip in clips:
+        c = score_clip(*clip)
+        per_clip[name] = summarise(c)
+        for k, v in c.items():
+            total[k] += v
+    report = dict(total=summarise(total), clips=per_clip)
+    path.write_text(json.dumps(report, indent=1))
+    for name, r in [*per_clip.items(), ("ALL", report["total"])]:
+        print(f"{name[:34]:34s} " + " ".join(f"{k.split('_')[0]}={v:.1f}" if isinstance(v, float) else f"{k.split('_')[0]}={v}" for k, v in r.items()))
+
+
+def egodex_clips():
+    for result in sorted((here / "results").glob("*.npz")):
+        ref, K = load(here / "data" / f"{result.stem}.hdf5")
+        z = np.load(result)
+        yield result.stem, ref, K, z["joints3d"].astype(float), z["valid"], in_view(ref, K, 1920, 1080), (1920, 1080)
+
+
+if __name__ == "__main__":
+    report_on(egodex_clips(), here / "results" / "scores.json")

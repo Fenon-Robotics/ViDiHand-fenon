@@ -1,0 +1,118 @@
+{
+ "P0001_83b755aa_seg_000_qc_cut_000": {
+  "frames": 473,
+  "seconds": 7.39
+ },
+ "P0001_83b755aa_seg_000_qc_cut_001": {
+  "frames": 736,
+  "seconds": 9.49
+ },
+ "P0001_83b755aa_seg_001": {
+  "frames": 1191,
+  "seconds": 15.67
+ },
+ "P0001_83b755aa_seg_002": {
+  "frames": 209,
+  "seconds": 2.85
+ },
+ "P0001_83b755aa_seg_003_qc_cut_000": {
+  "frames": 305,
+  "seconds": 4.01
+ },
+ "P0001_83b755aa_seg_003_qc_cut_001": {
+  "frames": 49,
+  "seconds": 1.65
+ },
+ "P0001_83b755aa_seg_004_qc_cut_000": {
+  "frames": 671,
+  "seconds": 8.92
+ },
+ "P0001_95eabc0a_seg_000": {
+  "frames": 3863,
+  "seconds": 50.9
+ },
+ "P0003_5766eae8_seg_001": {
+  "frames": 5,
+  "seconds": 0.13
+ },
+ "P0003_5766eae8_seg_003": {
+  "frames": 1378,
+  "seconds": 17.53
+ },
+ "P0003_f4730606_seg_000": {
+  "frames": 300,
+  "seconds": 4.44
+ },
+ "P0009_5bb7cc2a_seg_000": {
+  "frames": 1362,
+  "seconds": 18.01
+ },
+ "P0009_5bb7cc2a_seg_001_qc_cut_000": {
+  "frames": 13,
+  "seconds": 0.22
+ },
+ "P0009_5bb7cc2a_seg_001_qc_cut_001": {
+  "frames": 556,
+  "seconds": 7.48
+ },
+ "P0009_5bb7cc2a_seg_002": {
+  "frames": 31,
+  "seconds": 0.47
+ },
+ "P0009_5bb7cc2a_seg_003": {
+  "frames": 18,
+  "seconds": 0.3
+ },
+ "P0009_5bb7cc2a_seg_004": {
+  "frames": 982,
+  "seconds": 13.07
+ },
+ "P0009_5bb7cc2a_seg_005": {
+  "frames": 152,
+  "seconds": 2.79
+ },
+ "P0009_5bb7cc2a_seg_006_qc_cut_000": {
+  "frames": 422,
+  "seconds": 9.87
+ },
+ "P0009_5bb7cc2a_seg_006_qc_cut_001": {
+  "frames": 183,
+  "seconds": 2.38
+ },
+ "P0010_924e574e_seg_000": {
+  "frames": 500,
+  "seconds": 6.54
+ },
+ "P0010_924e574e_seg_001": {
+  "frames": 1237,
+  "seconds": 15.46
+ },
+ "P0011_0c2d00ed_seg_000_qc_cut_000": {
+  "frames": 622,
+  "seconds": 7.91
+ },
+ "P0011_0c2d00ed_seg_000_qc_cut_001": {
+  "frames": 1410,
+  "seconds": 17.99
+ },
+ "P0011_0c2d00ed_seg_000_qc_cut_002": {
+  "frames": 1439,
+  "seconds": 18.69
+ },
+ "P0011_76ea6d47_seg_000_qc_cut_000": {
+  "frames": 1388,
+  "seconds": 18.02
+ },
+ "P0011_76ea6d47_seg_000_qc_cut_001": {
+  "frames": 901,
+  "seconds": 11.6
+ },
+ "P0011_76ea6d47_seg_000_qc_cut_002": {
+  "frames": 1542,
+  "seconds": 19.8
+ },
+ "P0014_65c6a968_seg_000": {
+  "frames": 3802,
+  "seconds": 50.12
+ }
+}

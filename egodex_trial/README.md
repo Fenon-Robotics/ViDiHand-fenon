@@ -19,3 +19,17 @@ Run from the repo root:
 The position error is not yet trustworthy: predicted depth is about 1.24x the reference. In three spot checks (`zoom.py`) the
 prediction fits the visible hand and the reference skeleton spills past it. The cause is not established: it may be the EgoDex
 reference, its camera pose, or how these scripts read them.
+
+## HOT3D test split (29 clips, motion-capture reference)
+
+    .venv/bin/python egodex_trial/fetch_hot3d.py
+    .venv/bin/python egodex_trial/run_hot3d.py
+    .venv/bin/python egodex_trial/score_hot3d.py                  # HART-21-style rules
+    (cd ../EgoHandBench && ../ViDiHand-fenon/.venv/bin/python -m metrics.evaluator \
+        --gt ../ViDiHand-fenon/egodex_trial/data/hot3d_bench/datasets/hot3d/mano \
+        --pred ../ViDiHand-fenon/egodex_trial/results/hot3d \
+        --output ../ViDiHand-fenon/egodex_trial/results/hot3d_official_metrics.json)
+
+The official evaluator reproduces the ViDiHand2 paper (Table S6): 23.03 mm absolute, 11.24 mm root-relative and 5.56 mm
+aligned joint error. Under the HART-21-style rules: 5.5 mm hand-shape error and 21.3 mm position error. This suggests the
+large EgoDex position error is specific to the EgoDex data or to how these scripts read it.
