@@ -1,0 +1,331 @@
+{
+ "ViDiHand2": {
+  "events": 86,
+  "sessions": 29,
+  "kept": {
+   "pct": 67.4,
+   "ci95": [
+    44.6,
+    83.3
+   ]
+  },
+  "taken": {
+   "pct": 25.6,
+   "ci95": [
+    12.2,
+    44.9
+   ]
+  },
+  "lost": {
+   "pct": 7.0,
+   "ci95": [
+    1.9,
+    14.7
+   ]
+  },
+  "speed": [
+   {
+    "hands": 187617,
+    "recall": 89.8,
+    "side_error": 0.37
+   },
+   {
+    "hands": 196813,
+    "recall": 89.8,
+    "side_error": 0.26
+   },
+   {
+    "hands": 91030,
+    "recall": 87.7,
+    "side_error": 0.29
+   },
+   {
+    "hands": 50385,
+    "recall": 81.3,
+    "side_error": 0.28
+   }
+  ]
+ },
+ "HaMeR": {
+  "events": 86,
+  "sessions": 29,
+  "kept": {
+   "pct": 33.7,
+   "ci95": [
+    21.6,
+    48.4
+   ]
+  },
+  "taken": {
+   "pct": 47.7,
+   "ci95": [
+    33.3,
+    60.4
+   ]
+  },
+  "lost": {
+   "pct": 18.6,
+   "ci95": [
+    7.5,
+    27.6
+   ]
+  },
+  "speed": [
+   {
+    "hands": 187617,
+    "recall": 88.1,
+    "side_error": 2.9
+   },
+   {
+    "hands": 196813,
+    "recall": 87.4,
+    "side_error": 3.12
+   },
+   {
+    "hands": 91030,
+    "recall": 85.0,
+    "side_error": 3.58
+   },
+   {
+    "hands": 50385,
+    "recall": 81.0,
+    "side_error": 5.03
+   }
+  ]
+ },
+ "WiLoR": {
+  "events": 86,
+  "sessions": 29,
+  "kept": {
+   "pct": 48.8,
+   "ci95": [
+    34.9,
+    60.4
+   ]
+  },
+  "taken": {
+   "pct": 39.5,
+   "ci95": [
+    28.2,
+    53.6
+   ]
+  },
+  "lost": {
+   "pct": 11.6,
+   "ci95": [
+    4.5,
+    19.7
+   ]
+  },
+  "speed": [
+   {
+    "hands": 187617,
+    "recall": 81.1,
+    "side_error": 4.55
+   },
+   {
+    "hands": 196813,
+    "recall": 81.3,
+    "side_error": 4.56
+   },
+   {
+    "hands": 91030,
+    "recall": 77.9,
+    "side_error": 5.31
+   },
+   {
+    "hands": 50385,
+    "recall": 72.3,
+    "side_error": 7.94
+   }
+  ]
+ },
+ "HaWoR": {
+  "events": 86,
+  "sessions": 29,
+  "kept": {
+   "pct": 40.7,
+   "ci95": [
+    22.9,
+    53.8
+   ]
+  },
+  "taken": {
+   "pct": 43.0,
+   "ci95": [
+    31.9,
+    56.4
+   ]
+  },
+  "lost": {
+   "pct": 16.3,
+   "ci95": [
+    8.0,
+    29.7
+   ]
+  },
+  "speed": [
+   {
+    "hands": 187617,
+    "recall": 78.8,
+    "side_error": 2.16
+   },
+   {
+    "hands": 196813,
+    "recall": 78.4,
+    "side_error": 1.99
+   },
+   {
+    "hands": 91030,
+    "recall": 73.2,
+    "side_error": 2.34
+   },
+   {
+    "hands": 50385,
+    "recall": 62.6,
+    "side_error": 3.44
+   }
+  ]
+ },
+ "MINT": {
+  "events": 86,
+  "sessions": 29,
+  "kept": {
+   "pct": 52.3,
+   "ci95": [
+    37.5,
+    63.6
+   ]
+  },
+  "taken": {
+   "pct": 22.1,
+   "ci95": [
+    9.4,
+    39.3
+   ]
+  },
+  "lost": {
+   "pct": 25.6,
+   "ci95": [
+    15.8,
+    35.2
+   ]
+  },
+  "speed": [
+   {
+    "hands": 187617,
+    "recall": 79.6,
+    "side_error": 0.49
+   },
+   {
+    "hands": 196813,
+    "recall": 75.8,
+    "side_error": 0.43
+   },
+   {
+    "hands": 91030,
+    "recall": 70.4,
+    "side_error": 0.54
+   },
+   {
+    "hands": 50385,
+    "recall": 62.7,
+    "side_error": 0.59
+   }
+  ]
+ },
+ "ACE-Ego-Hand": {
+  "events": 86,
+  "sessions": 29,
+  "kept": {
+   "pct": 32.6,
+   "ci95": [
+    21.8,
+    45.7
+   ]
+  },
+  "taken": {
+   "pct": 14.0,
+   "ci95": [
+    5.2,
+    28.1
+   ]
+  },
+  "lost": {
+   "pct": 53.5,
+   "ci95": [
+    36.4,
+    67.3
+   ]
+  },
+  "speed": [
+   {
+    "hands": 187617,
+    "recall": 63.9,
+    "side_error": 0.6
+   },
+   {
+    "hands": 196813,
+    "recall": 67.8,
+    "side_error": 0.55
+   },
+   {
+    "hands": 91030,
+    "recall": 64.3,
+    "side_error": 0.57
+   },
+   {
+    "hands": 50385,
+    "recall": 54.9,
+    "side_error": 0.63
+   }
+  ]
+ },
+ "EgoHand-v1 + RT-DETR": {
+  "events": 86,
+  "sessions": 29,
+  "kept": {
+   "pct": 40.7,
+   "ci95": [
+    27.4,
+    50.7
+   ]
+  },
+  "taken": {
+   "pct": 17.4,
+   "ci95": [
+    8.6,
+    30.5
+   ]
+  },
+  "lost": {
+   "pct": 41.9,
+   "ci95": [
+    31.0,
+    54.0
+   ]
+  },
+  "speed": [
+   {
+    "hands": 187617,
+    "recall": 81.9,
+    "side_error": 9.41
+   },
+   {
+    "hands": 196813,
+    "recall": 80.5,
+    "side_error": 8.32
+   },
+   {
+    "hands": 91030,
+    "recall": 74.0,
+    "side_error": 8.45
+   },
+   {
+    "hands": 50385,
+    "recall": 62.5,
+    "side_error": 9.33
+   }
+  ]
+ }
+}
