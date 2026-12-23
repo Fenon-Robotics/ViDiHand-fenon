@@ -1,0 +1,42 @@
+{
+ "assemble_disassemble_furniture_bench_lamp__20": {
+  "frames": 37,
+  "seconds": 1.65
+ },
+ "fold_unfold_paper_basic__8": {
+  "frames": 860,
+  "seconds": 19.91
+ },
+ "insert_remove_usb__36": {
+  "frames": 589,
+  "seconds": 15.47
+ },
+ "knead_slime__12": {
+  "frames": 300,
+  "seconds": 6.86
+ },
+ "lock_unlock_key__7": {
+  "frames": 109,
+  "seconds": 2.4
+ },
+ "pick_up_and_put_down_case_or_bag__12": {
+  "frames": 300,
+  "seconds": 6.96
+ },
+ "play_reset_connect_four__12": {
+  "frames": 300,
+  "seconds": 6.86
+ },
+ "type_keyboard__3": {
+  "frames": 1054,
+  "seconds": 24.58
+ },
+ "vertical_pick_place__12": {
+  "frames": 76,
+  "seconds": 1.74
+ },
+ "write__17": {
+  "frames": 300,
+  "seconds": 6.89
+ }
+}
