@@ -5,7 +5,8 @@ from remotezip import RemoteZip
 
 URL = "https://ml-site.cdn-apple.com/datasets/egodex/test.zip"
 n, seed = int(sys.argv[1]), int(sys.argv[2])
-out = Path(__file__).resolve().parent / "data"
+out = Path(__file__).resolve().parent / "data" / (sys.argv[3] if len(sys.argv) > 3 else "")
+out.mkdir(parents=True, exist_ok=True)
 with RemoteZip(URL) as z:
     clips = {}
     for name in z.namelist():

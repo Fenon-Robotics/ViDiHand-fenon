@@ -4,7 +4,7 @@ From the page: 19 joints (wrist and thumb base left out); a prediction counts on
 0.8 hand widths of the reference; errors are averaged over joints, then over matched hands; missed hands count against recall and PCK.
 Our assumptions, which the page does not state: the hand width is the longer side of the reference hand's 2D box and the wrist distance
 is measured in pixels; a reference hand is scored when at least 11 of its 21 joints are inside the image."""
-import json
+import json, sys
 from pathlib import Path
 import numpy as np
 from egodex import load, project, in_view
@@ -76,12 +76,13 @@ def report_on(clips, path):
         print(f"{name[:34]:34s} " + " ".join(f"{k.split('_')[0]}={v:.1f}" if isinstance(v, float) else f"{k.split('_')[0]}={v}" for k, v in r.items()))
 
 
-def egodex_clips():
-    for result in sorted((here / "results").glob("*.npz")):
-        ref, K = load(here / "data" / f"{result.stem}.hdf5")
+def egodex_clips(sub=""):
+    for result in sorted((here / "results" / sub).glob("*.npz")):
+        ref, K = load(here / "data" / sub / f"{result.stem}.hdf5")
         z = np.load(result)
         yield result.stem, ref, K, z["joints3d"].astype(float), z["valid"], in_view(ref, K, 1920, 1080), (1920, 1080)
 
 
 if __name__ == "__main__":
-    report_on(egodex_clips(), here / "results" / "scores.json")
+    sub = sys.argv[1] if len(sys.argv) > 1 else ""
+    report_on(egodex_clips(sub), here / "results" / sub / "scores.json")
