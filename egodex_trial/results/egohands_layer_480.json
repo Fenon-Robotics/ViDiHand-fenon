@@ -1,0 +1,13 @@
+{
+ "own": 595,
+ "own_detected": 434,
+ "own_kept": 384,
+ "own_kept_right_side": 345,
+ "other": 908,
+ "other_detected": 833,
+ "other_rejected": 767,
+ "outputs": 462,
+ "out_own": 384,
+ "out_other": 66,
+ "out_nothing": 12
+}

@@ -1,0 +1,39 @@
+{
+ "position": {
+  "all hands": {
+   "own_hands": 5976,
+   "own_correct": 89.6,
+   "other_hands": 9077,
+   "other_correct": 93.5
+  },
+  "touching another person's hand box": {
+   "own_hands": 937,
+   "own_correct": 77.2,
+   "other_hands": 994,
+   "other_correct": 84.6
+  }
+ },
+ "vidihand2": {
+  "own_hands": 595,
+  "own_found": 371,
+  "other_hands": 908,
+  "outputs": 952,
+  "on_own": 371,
+  "on_other": 344,
+  "on_nothing": 237,
+  "filtered_on_own": 94,
+  "filtered_on_other": 307,
+  "filtered_on_nothing": 111,
+  "own_found_after": 277
+ },
+ "depth_m": {
+  "own": {
+   "n": 371,
+   "median": 0.5616476535797119
+  },
+  "other": {
+   "n": 344,
+   "median": 0.9261158406734467
+  }
+ }
+}
