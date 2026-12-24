@@ -1,0 +1,12 @@
+{
+ "fail open": {
+  "clips": 3600,
+  "vidihand2_hands": 566725,
+  "kept": 439652
+ },
+ "wearer only": {
+  "clips": 3600,
+  "vidihand2_hands": 566725,
+  "kept": 309349
+ }
+}

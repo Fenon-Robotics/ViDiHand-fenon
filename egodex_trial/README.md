@@ -38,4 +38,4 @@ large EgoDex position error is specific to the EgoDex data or to how these scrip
 
 Run in order: `egohands_track.py`, `arm_check.py`, `arm_detector.py` (FAH checkout), then `egohands_gate.py`, `egohands_clips.py OUT_DIR` (repository root).
 `identity_check.py` is the first try, appearance only, which missed its bar. Results are in `results/identity_check.json`, `arm_check.json`, `arm_detector.json` and `egohands_gate.json`.
-These are development results on EgoHands: not run on EHLE, not compared with HART-21.
+`ehle_arm.py` ran this rule once, unchanged, on EHLE and it failed: wearer hands found 88% to 66% (`results/ehle_arm_*.json`). Not compared with HART-21.

@@ -1,0 +1,26 @@
+{
+ "vidihand2": {
+  "wearer_recall": 0.8817359983049651,
+  "precision": 0.845459787960786,
+  "others_as_wearer": 0.03449080634137396,
+  "fp_per_image_no_hands_window": 0.1228125492669084,
+  "side_error": 0.0030943633263140757,
+  "wearer_ap50": 0.8432315610491709
+ },
+ "fail open": {
+  "wearer_recall": 0.6586976481389929,
+  "precision": 0.8145058780687229,
+  "others_as_wearer": 0.020421091236434562,
+  "fp_per_image_no_hands_window": 0.1228125492669084,
+  "side_error": 0.003284359507571777,
+  "wearer_ap50": 0.6213050720270764
+ },
+ "wearer only": {
+  "wearer_recall": 0.5518045059679356,
+  "precision": 0.9639839900083156,
+  "others_as_wearer": 0.017203727474286095,
+  "fp_per_image_no_hands_window": 0.0014977140154501024,
+  "side_error": 0.003179585980181532,
+  "wearer_ap50": 0.5444140092296674
+ }
+}
