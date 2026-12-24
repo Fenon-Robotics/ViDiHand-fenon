@@ -158,5 +158,49 @@
   "out_own": 374,
   "out_other": 28,
   "out_nothing": 238
+ },
+ "strict filter + zoomed retry, match IoU 0.5": {
+  "own": 595,
+  "own_kept": 309,
+  "own_kept_right_side": 309,
+  "other": 908,
+  "outputs": 426,
+  "out_own": 309,
+  "out_other": 3,
+  "out_nothing": 114
+ },
+ "strict filter + zoomed retry, match IoU 0.3": {
+  "own": 595,
+  "own_kept": 394,
+  "own_kept_right_side": 394,
+  "other": 908,
+  "outputs": 426,
+  "out_own": 394,
+  "out_other": 18,
+  "out_nothing": 14
+ },
+ "layer alone (2D boxes), match IoU 0.5": {
+  "own": 595,
+  "own_kept": 415,
+  "own_kept_right_side": 0,
+  "other": 908,
+  "outputs": 474,
+  "out_own": 415,
+  "out_other": 45,
+  "out_nothing": 14
+ },
+ "layer alone (2D boxes), match IoU 0.3": {
+  "own": 595,
+  "own_kept": 416,
+  "own_kept_right_side": 0,
+  "other": 908,
+  "outputs": 474,
+  "out_own": 416,
+  "out_other": 46,
+  "out_nothing": 12
+ },
+ "zoomed retries": {
+  "tried": 100,
+  "recovered": 58
  }
 }
