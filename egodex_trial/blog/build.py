@@ -101,6 +101,8 @@ def layer_chart(label, tag, metric, top, caption):
     return figure(label, tag, bars([(n, r[metric], ours, note) for n, r, ours, note in LAYER], top, "%", 0), caption)
 RT = V["zoomed retries"]
 Z = load(R / "zoom_check.json")
+EL = load(F / "EHLE/runs/fenon_layer/results.json")["views"]["left"]["groups"]["all"]
+EB = load(F / "EHLE/results/vidihand2.json")["views"]["left"]["groups"]["all"]
 layer = ('<h2>Adding the Fenon layer</h2>'
          '<p>The Fenon layer tracks the wearer’s hands on top of ViDiHand2. It finds every hand with FAH’s detector, follows it over time, decides from box position and size whether it is the wearer’s, and keeps only ViDiHand2 outputs on those. '
          '</p>'
@@ -114,7 +116,10 @@ layer = ('<h2>Adding the Fenon layer</h2>'
          'ViDiHand2 adds the 3D hand.</p>'
          f'<p><b>What did not work.</b> Running ViDiHand2 again on a 2× zoom recovered {RT["recovered"]} of {RT["tried"]} missed hands as boxes. '
          f'But on {Z["both"]} HOT3D hands with 3D ground truth, zooming raised position error from {Z["position_mm"]["full"]:.0f} to '
-         f'{Z["position_mm"]["zoomed"]:.0f} mm, so we removed it.</p>')
+         f'{Z["position_mm"]["zoomed"]:.0f} mm, so we removed it.</p>'
+         f'<p><b>The layer does not transfer to another camera.</b> We then ran it once, unchanged, on EHLE’s 3600 clips. '
+         f'Wearer hands found fell from {100 * EB["wearer_recall"]:.0f}% to {100 * EL["wearer_recall"]:.0f}%. The rule for whose hand it is was learned from '
+         'box position and size on EgoHands, and EHLE’s much wider lens puts the wearer’s hands elsewhere. The EgoHands gains above hold only for that kind of camera.</p>')
 w = W("ViDiHand2")
 E = load(F / "FAH/results/hot3d/ensemble_summary.json")
 F_ = dict(pa_fah=E["fah_all"])
@@ -209,7 +214,7 @@ ul.limits{{padding:0;list-style:none;max-width:1000px}} ul.limits li{{border-top
 <h2>What this does not show</h2>
 <ul class=limits>
 <li>HART-21 was not run. Its numbers are its own.</li>
-<li>The Fenon layer has not been run on EHLE, so no number here compares it with HART-21 or other systems.</li>
+<li>The Fenon layer failed on EHLE. It is not an improvement over ViDiHand2 or HART-21.</li>
 <li>EgoHands is two people face to face, not coworkers side by side. The layer’s hand detector is FAH’s, for non-commercial research only.</li>
 <li>FAH’s released weights are for non-commercial research only.</li>
 <li>EHLE has 2D labels, so nothing here measures 3D error during an overlap.</li>

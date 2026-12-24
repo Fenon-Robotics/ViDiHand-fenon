@@ -1,0 +1,49 @@
+{
+ "Fenon layer on ViDiHand2": {
+  "events": 86,
+  "sessions": 29,
+  "kept": {
+   "pct": 1.2,
+   "ci95": [
+    0.0,
+    4.3
+   ]
+  },
+  "taken": {
+   "pct": 2.3,
+   "ci95": [
+    0.0,
+    6.6
+   ]
+  },
+  "lost": {
+   "pct": 96.5,
+   "ci95": [
+    91.3,
+    100.0
+   ]
+  },
+  "speed": [
+   {
+    "hands": 187617,
+    "recall": 9.1,
+    "side_error": 1.74
+   },
+   {
+    "hands": 196813,
+    "recall": 6.8,
+    "side_error": 0.68
+   },
+   {
+    "hands": 91030,
+    "recall": 6.5,
+    "side_error": 0.57
+   },
+   {
+    "hands": 50385,
+    "recall": 5.5,
+    "side_error": 0.51
+   }
+  ]
+ }
+}
