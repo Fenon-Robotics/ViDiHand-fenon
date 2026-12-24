@@ -95,14 +95,14 @@ def rates(key):
     return dict(found=100 * c["own_kept"] / c["own"], mine=100 * c["out_own"] / c["outputs"], other=100 * c["out_other"] / c["outputs"])
 LAYER = [(n, rates(k), ours, note) for n, k, ours, note in [
     ("ViDiHand2 alone", "ViDiHand2 alone", False, "our run"),
-    ("+ filter", "track, past frames only", True, "our layer"),
-    ("+ filter and retry", "strict filter + zoomed retry", True, "our layer"),
-    ("Layer alone", "layer alone (2D boxes)", False, "2D boxes, no 3D")]]
+    ("+ Fenon layer, filter", "track, past frames only", True, "our run"),
+    ("+ Fenon layer, filter and retry", "strict filter + zoomed retry", True, "our run"),
+    ("Fenon layer alone", "layer alone (2D boxes)", False, "2D boxes, no 3D")]]
 def layer_chart(label, tag, metric, top, caption):
     return figure(label, tag, bars([(n, r[metric], ours, note) for n, r, ours, note in LAYER], top, "%", 0), caption)
 RT = V["zoomed retries"]
-layer = ('<h2>Adding a wearer-tracking layer</h2>'
-         '<p>Fenon’s layer finds every hand with FAH’s detector, follows it over time, decides from box position and size whether it is the wearer’s, and keeps only ViDiHand2 outputs on those. '
+layer = ('<h2>Adding the Fenon layer</h2>'
+         '<p>The Fenon layer tracks the wearer’s hands on top of ViDiHand2. It finds every hand with FAH’s detector, follows it over time, decides from box position and size whether it is the wearer’s, and keeps only ViDiHand2 outputs on those. '
          f'Where ViDiHand2 missed one, it looks again on a 2× zoom; that recovered {RT["recovered"]} of {RT["tried"]}.</p>'
          + layer_chart("Outputs on the other person’s hands · EgoHands video", "lower is better", "other", 40,
                        "480 frames, ten from each of 48 videos of two people facing each other. A match is 0.3 box overlap.")
@@ -110,7 +110,7 @@ layer = ('<h2>Adding a wearer-tracking layer</h2>'
          + layer_chart("Outputs that are the wearer’s", "higher is better", "mine", 100, "The rest are on the other person or on no labelled hand.")
          + layer_chart("Wearer hands found", "higher is better", "found", 100, "Still slightly below ViDiHand2 alone.")
          + '</div>'
-         '<p><b>Read this as a development result.</b> We tried several versions on these same frames. The layer alone scores about as well on boxes; '
+         '<p><b>Read this as a development result.</b> We tried several versions on these same frames. The Fenon layer alone scores about as well on boxes; '
          'ViDiHand2 adds the 3D hand. EgoHands has no 3D labels, so the accuracy of retried hands is unmeasured.</p>')
 w = W("ViDiHand2")
 E = load(F / "FAH/results/hot3d/ensemble_summary.json")
@@ -206,7 +206,7 @@ ul.limits{{padding:0;list-style:none;max-width:1000px}} ul.limits li{{border-top
 <h2>What this does not show</h2>
 <ul class=limits>
 <li>HART-21 was not run. Its numbers are its own.</li>
-<li>The wearer-tracking layer has not been run on EHLE, so no number here compares it with HART-21 or other systems.</li>
+<li>The Fenon layer has not been run on EHLE, so no number here compares it with HART-21 or other systems.</li>
 <li>EgoHands is two people face to face, not coworkers side by side. The layer’s hand detector is FAH’s, for non-commercial research only.</li>
 <li>FAH’s released weights are for non-commercial research only.</li>
 <li>EHLE has 2D labels, so nothing here measures 3D error during an overlap.</li>
