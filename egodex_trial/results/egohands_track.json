@@ -1,0 +1,116 @@
+{
+ "each frame alone": {
+  "own": 5976,
+  "own_kept": 4027,
+  "own_kept_right_side": 3620,
+  "other": 9077,
+  "other_rejected": 8498,
+  "outputs": 4754,
+  "out_own": 4027,
+  "out_other": 579,
+  "out_nothing": 148,
+  "own_found_pct": 67.4,
+  "precision_pct": 84.7,
+  "on_other_pct": 12.2
+ },
+ "track, past frames only": {
+  "own": 5976,
+  "own_kept": 4220,
+  "own_kept_right_side": 3864,
+  "other": 9077,
+  "other_rejected": 8626,
+  "outputs": 4812,
+  "out_own": 4220,
+  "out_other": 451,
+  "out_nothing": 141,
+  "own_found_pct": 70.6,
+  "precision_pct": 87.7,
+  "on_other_pct": 9.4,
+  "videos_better_worse_than_single_frame": [
+   41,
+   4
+  ]
+ },
+ "track, whole video": {
+  "own": 5976,
+  "own_kept": 4212,
+  "own_kept_right_side": 3906,
+  "other": 9077,
+  "other_rejected": 8735,
+  "outputs": 4695,
+  "out_own": 4212,
+  "out_other": 342,
+  "out_nothing": 141,
+  "own_found_pct": 70.5,
+  "precision_pct": 89.7,
+  "on_other_pct": 7.3,
+  "videos_better_worse_than_single_frame": [
+   42,
+   3
+  ]
+ },
+ "track, whole video, gaps filled": {
+  "own": 5976,
+  "own_kept": 4447,
+  "own_kept_right_side": 4101,
+  "other": 9077,
+  "other_rejected": 8721,
+  "outputs": 5245,
+  "out_own": 4447,
+  "out_other": 356,
+  "out_nothing": 442,
+  "own_found_pct": 74.4,
+  "precision_pct": 84.8,
+  "on_other_pct": 6.8,
+  "videos_better_worse_than_single_frame": [
+   44,
+   4
+  ]
+ },
+ "same 480 frames as ViDiHand2": {
+  "each frame alone": {
+   "own": 595,
+   "own_kept": 396,
+   "own_kept_right_side": 357,
+   "other": 908,
+   "other_rejected": 840,
+   "outputs": 477,
+   "out_own": 396,
+   "out_other": 68,
+   "out_nothing": 13
+  },
+  "track, past frames only": {
+   "own": 595,
+   "own_kept": 415,
+   "own_kept_right_side": 381,
+   "other": 908,
+   "other_rejected": 863,
+   "outputs": 474,
+   "out_own": 415,
+   "out_other": 45,
+   "out_nothing": 14
+  },
+  "track, whole video": {
+   "own": 595,
+   "own_kept": 411,
+   "own_kept_right_side": 375,
+   "other": 908,
+   "other_rejected": 873,
+   "outputs": 459,
+   "out_own": 411,
+   "out_other": 35,
+   "out_nothing": 13
+  },
+  "track, whole video, gaps filled": {
+   "own": 595,
+   "own_kept": 436,
+   "own_kept_right_side": 395,
+   "other": 908,
+   "other_rejected": 872,
+   "outputs": 514,
+   "out_own": 436,
+   "out_other": 36,
+   "out_nothing": 42
+  }
+ }
+}

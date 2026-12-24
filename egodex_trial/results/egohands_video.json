@@ -1,0 +1,162 @@
+{
+ "ViDiHand2 alone, match IoU 0.5": {
+  "own": 595,
+  "own_kept": 308,
+  "own_kept_right_side": 308,
+  "other": 908,
+  "outputs": 932,
+  "out_own": 308,
+  "out_other": 88,
+  "out_nothing": 536
+ },
+ "ViDiHand2 alone, match IoU 0.3": {
+  "own": 595,
+  "own_kept": 408,
+  "own_kept_right_side": 408,
+  "other": 908,
+  "outputs": 932,
+  "out_own": 408,
+  "out_other": 268,
+  "out_nothing": 256
+ },
+ "each frame alone, match IoU 0.5": {
+  "own": 595,
+  "own_kept": 249,
+  "own_kept_right_side": 249,
+  "other": 908,
+  "outputs": 354,
+  "out_own": 249,
+  "out_other": 5,
+  "out_nothing": 100
+ },
+ "each frame alone, match IoU 0.3": {
+  "own": 595,
+  "own_kept": 320,
+  "own_kept_right_side": 320,
+  "other": 908,
+  "outputs": 354,
+  "out_own": 320,
+  "out_other": 23,
+  "out_nothing": 11
+ },
+ "track, past frames only, match IoU 0.5": {
+  "own": 595,
+  "own_kept": 264,
+  "own_kept_right_side": 264,
+  "other": 908,
+  "outputs": 368,
+  "out_own": 264,
+  "out_other": 3,
+  "out_nothing": 101
+ },
+ "track, past frames only, match IoU 0.3": {
+  "own": 595,
+  "own_kept": 340,
+  "own_kept_right_side": 340,
+  "other": 908,
+  "outputs": 368,
+  "out_own": 340,
+  "out_other": 17,
+  "out_nothing": 11
+ },
+ "track, whole video, match IoU 0.5": {
+  "own": 595,
+  "own_kept": 258,
+  "own_kept_right_side": 258,
+  "other": 908,
+  "outputs": 359,
+  "out_own": 258,
+  "out_other": 2,
+  "out_nothing": 99
+ },
+ "track, whole video, match IoU 0.3": {
+  "own": 595,
+  "own_kept": 335,
+  "own_kept_right_side": 335,
+  "other": 908,
+  "outputs": 359,
+  "out_own": 335,
+  "out_other": 14,
+  "out_nothing": 10
+ },
+ "track, whole video, gaps filled, match IoU 0.5": {
+  "own": 595,
+  "own_kept": 270,
+  "own_kept_right_side": 270,
+  "other": 908,
+  "outputs": 374,
+  "out_own": 270,
+  "out_other": 2,
+  "out_nothing": 102
+ },
+ "track, whole video, gaps filled, match IoU 0.3": {
+  "own": 595,
+  "own_kept": 349,
+  "own_kept_right_side": 349,
+  "other": 908,
+  "outputs": 374,
+  "out_own": 349,
+  "out_other": 14,
+  "out_nothing": 11
+ },
+ "drop others: each frame alone, match IoU 0.5": {
+  "own": 595,
+  "own_kept": 274,
+  "own_kept_right_side": 274,
+  "other": 908,
+  "outputs": 635,
+  "out_own": 274,
+  "out_other": 5,
+  "out_nothing": 356
+ },
+ "drop others: each frame alone, match IoU 0.3": {
+  "own": 595,
+  "own_kept": 359,
+  "own_kept_right_side": 359,
+  "other": 908,
+  "outputs": 635,
+  "out_own": 359,
+  "out_other": 37,
+  "out_nothing": 239
+ },
+ "drop others: track, past frames only, match IoU 0.5": {
+  "own": 595,
+  "own_kept": 289,
+  "own_kept_right_side": 289,
+  "other": 908,
+  "outputs": 649,
+  "out_own": 289,
+  "out_other": 3,
+  "out_nothing": 357
+ },
+ "drop others: track, past frames only, match IoU 0.3": {
+  "own": 595,
+  "own_kept": 379,
+  "own_kept_right_side": 379,
+  "other": 908,
+  "outputs": 649,
+  "out_own": 379,
+  "out_other": 31,
+  "out_nothing": 239
+ },
+ "drop others: track, whole video, match IoU 0.5": {
+  "own": 595,
+  "own_kept": 283,
+  "own_kept_right_side": 283,
+  "other": 908,
+  "outputs": 640,
+  "out_own": 283,
+  "out_other": 2,
+  "out_nothing": 355
+ },
+ "drop others: track, whole video, match IoU 0.3": {
+  "own": 595,
+  "own_kept": 374,
+  "own_kept_right_side": 374,
+  "other": 908,
+  "outputs": 640,
+  "out_own": 374,
+  "out_other": 28,
+  "out_nothing": 238
+ }
+}
