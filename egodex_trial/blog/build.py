@@ -89,6 +89,29 @@ if g_path.exists():
     gen += "<div class=clips>" + video("gen_1.mp4", "Kitchen.", "Both hands through fast, two-handed work.") + \
            video("gen_2.mp4", "Salon.", "Small hands holding a basket.") + "</div>" + \
            "<p class=mono>ViDiHand2’s 21 joints · blue left, orange right · clips drawn at random · Gen-HumanEgo by GenRobot, CC BY-SA 4.0</p>"
+V = load(R / "egohands_video.json")
+def rates(key):
+    c = V[f"{key}, match IoU 0.3"]
+    return dict(found=100 * c["own_kept"] / c["own"], mine=100 * c["out_own"] / c["outputs"], other=100 * c["out_other"] / c["outputs"])
+LAYER = [(n, rates(k), ours, note) for n, k, ours, note in [
+    ("ViDiHand2 alone", "ViDiHand2 alone", False, "our run"),
+    ("+ filter", "track, past frames only", True, "our layer"),
+    ("+ filter and retry", "strict filter + zoomed retry", True, "our layer"),
+    ("Layer alone", "layer alone (2D boxes)", False, "2D boxes, no 3D")]]
+def layer_chart(label, tag, metric, top, caption):
+    return figure(label, tag, bars([(n, r[metric], ours, note) for n, r, ours, note in LAYER], top, "%", 0), caption)
+RT = V["zoomed retries"]
+layer = ('<h2>Adding a wearer-tracking layer</h2>'
+         '<p>Fenon’s layer finds every hand with FAH’s detector, follows it over time, decides from box position and size whether it is the wearer’s, and keeps only ViDiHand2 outputs on those. '
+         f'Where ViDiHand2 missed one, it looks again on a 2× zoom; that recovered {RT["recovered"]} of {RT["tried"]}.</p>'
+         + layer_chart("Outputs on the other person’s hands · EgoHands video", "lower is better", "other", 40,
+                       "480 frames, ten from each of 48 videos of two people facing each other. A match is 0.3 box overlap.")
+         + '<div class=two>'
+         + layer_chart("Outputs that are the wearer’s", "higher is better", "mine", 100, "The rest are on the other person or on no labelled hand.")
+         + layer_chart("Wearer hands found", "higher is better", "found", 100, "Still slightly below ViDiHand2 alone.")
+         + '</div>'
+         '<p><b>Read this as a development result.</b> We tried several versions on these same frames. The layer alone scores about as well on boxes; '
+         'ViDiHand2 adds the 3D hand. EgoHands has no 3D labels, so the accuracy of retried hands is unmeasured.</p>')
 w = W("ViDiHand2")
 E = load(F / "FAH/results/hot3d/ensemble_summary.json")
 F_ = dict(pa_fah=E["fah_all"])
@@ -157,6 +180,8 @@ ul.limits{{padding:0;list-style:none;max-width:1000px}} ul.limits li{{border-top
 <h2>When hands move fast</h2>
 {figure("Wearer hands found, by on-screen speed", "box diagonals per second", lines(), "All systems drop at the highest speed. Speed includes head motion.")}
 
+{layer}
+
 <h2>Against HART-21, it is split</h2>
 {figure("EHLE hard cases", "published HART-21 figures", duel(), "HART-21 scored about 120 clips per case with its own copy of the rules; we scored ViDiHand2 on every clip. Not a controlled ranking.")}
 
@@ -176,11 +201,13 @@ ul.limits{{padding:0;list-style:none;max-width:1000px}} ul.limits li{{border-top
 
 <h2>Speed</h2>
 {figure("Compute for 100 minutes of 30 fps video", "one RTX 5090", bars([("480p", 40, True, "75 fps"), ("1080p", 73, True, "41 fps")], 80, " min", 0),
-        "Model inference only: no loading, decoding, saving or quality checks.")}
+        "ViDiHand2 alone, without our layer. Model inference only: no loading, decoding, saving or quality checks.")}
 
 <h2>What this does not show</h2>
 <ul class=limits>
 <li>HART-21 was not run. Its numbers are its own.</li>
+<li>The wearer-tracking layer has not been run on EHLE, so no number here compares it with HART-21 or other systems.</li>
+<li>EgoHands is two people face to face, not coworkers side by side. The layer’s hand detector is FAH’s, for non-commercial research only.</li>
 <li>FAH’s released weights are for non-commercial research only.</li>
 <li>EHLE has 2D labels, so nothing here measures 3D error during an overlap.</li>
 <li>No robot policy results.</li>
@@ -188,7 +215,7 @@ ul.limits{{padding:0;list-style:none;max-width:1000px}} ul.limits li{{border-top
 <li>ViDiHand2 (Wang et al.) has no licence; EHLE and HOT3D hand labels are non-commercial.</li>
 </ul>
 <h2>Credits and code</h2>
-<p>ViDiHand2 is by <a href="https://github.com/NTUYWANG103/ViDiHand">Wang et al.</a> and <a href="https://github.com/noahcao/FAH">FAH</a> by Cao et al., both used unchanged; FAH builds on SAM 3D Body (Meta), and its hand detector on Ultralytics YOLOv8; see <a href="https://github.com/noahcao/FAH/blob/main/WEIGHTS_LICENSE">FAH’s weights licence</a>. HART-21 figures are from <a href="https://humynlabs.ai/humyn-hart-21">Humyn Labs</a>. Data: <a href="https://github.com/Ropedia/EHLE">EHLE</a> (CC BY-NC 4.0), <a href="https://facebookresearch.github.io/hot3d/">HOT3D</a>, Gen-HumanEgo (CC BY-SA 4.0). Our scripts are on <a href="https://github.com/Fenon-Robotics/ViDiHand-fenon/tree/hand-tracking-trials/egodex_trial">GitHub</a>.</p>
+<p>ViDiHand2 is by <a href="https://github.com/NTUYWANG103/ViDiHand">Wang et al.</a> and <a href="https://github.com/noahcao/FAH">FAH</a> by Cao et al., both used unchanged; FAH builds on SAM 3D Body (Meta), and its hand detector on Ultralytics YOLOv8; see <a href="https://github.com/noahcao/FAH/blob/main/WEIGHTS_LICENSE">FAH’s weights licence</a>. HART-21 figures are from <a href="https://humynlabs.ai/humyn-hart-21">Humyn Labs</a>. Data: <a href="https://github.com/Ropedia/EHLE">EHLE</a> (CC BY-NC 4.0), <a href="https://facebookresearch.github.io/hot3d/">HOT3D</a>, Gen-HumanEgo (CC BY-SA 4.0), <a href="http://vision.soic.indiana.edu/projects/egohands/">EgoHands</a> (Bambach et al., ICCV 2015). Our scripts are on <a href="https://github.com/Fenon-Robotics/ViDiHand-fenon/tree/hand-tracking-trials/egodex_trial">GitHub</a>.</p>
 </main></body></html>'''
 (here / "index.html").write_text(page)
 single = re.sub(r'src="videos/([^"]+)"', lambda m: 'src="data:video/mp4;base64,' + base64.b64encode((here / "videos" / m[1]).read_bytes()).decode() + '"', page)
