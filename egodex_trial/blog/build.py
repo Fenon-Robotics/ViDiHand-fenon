@@ -96,14 +96,14 @@ def rates(key):
 LAYER = [(n, rates(k), ours, note) for n, k, ours, note in [
     ("ViDiHand2 alone", "ViDiHand2 alone", False, "our run"),
     ("+ Fenon layer, filter", "track, past frames only", True, "our run"),
-    ("+ Fenon layer, filter and retry", "strict filter + zoomed retry", True, "our run"),
     ("Fenon layer alone", "layer alone (2D boxes)", False, "2D boxes, no 3D")]]
 def layer_chart(label, tag, metric, top, caption):
     return figure(label, tag, bars([(n, r[metric], ours, note) for n, r, ours, note in LAYER], top, "%", 0), caption)
 RT = V["zoomed retries"]
+Z = load(R / "zoom_check.json")
 layer = ('<h2>Adding the Fenon layer</h2>'
          '<p>The Fenon layer tracks the wearer’s hands on top of ViDiHand2. It finds every hand with FAH’s detector, follows it over time, decides from box position and size whether it is the wearer’s, and keeps only ViDiHand2 outputs on those. '
-         f'Where ViDiHand2 missed one, it looks again on a 2× zoom; that recovered {RT["recovered"]} of {RT["tried"]}.</p>'
+         '</p>'
          + layer_chart("Outputs on the other person’s hands · EgoHands video", "lower is better", "other", 40,
                        "480 frames, ten from each of 48 videos of two people facing each other. A match is 0.3 box overlap.")
          + '<div class=two>'
@@ -111,7 +111,10 @@ layer = ('<h2>Adding the Fenon layer</h2>'
          + layer_chart("Wearer hands found", "higher is better", "found", 100, "Still slightly below ViDiHand2 alone.")
          + '</div>'
          '<p><b>Read this as a development result.</b> We tried several versions on these same frames. The Fenon layer alone scores about as well on boxes; '
-         'ViDiHand2 adds the 3D hand. EgoHands has no 3D labels, so the accuracy of retried hands is unmeasured.</p>')
+         'ViDiHand2 adds the 3D hand.</p>'
+         f'<p><b>What did not work.</b> Running ViDiHand2 again on a 2× zoom recovered {RT["recovered"]} of {RT["tried"]} missed hands as boxes. '
+         f'But on {Z["both"]} HOT3D hands with 3D ground truth, zooming raised position error from {Z["position_mm"]["full"]:.0f} to '
+         f'{Z["position_mm"]["zoomed"]:.0f} mm, so we removed it.</p>')
 w = W("ViDiHand2")
 E = load(F / "FAH/results/hot3d/ensemble_summary.json")
 F_ = dict(pa_fah=E["fah_all"])

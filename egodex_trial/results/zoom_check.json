@@ -1,0 +1,34 @@
+{
+ "hands": 223,
+ "full": 220,
+ "zoomed": 220,
+ "both": 220,
+ "clips": 26,
+ "median_zoom": 2.0,
+ "side_right_full": 220,
+ "side_right_zoomed": 220,
+ "position_mm": {
+  "full": 26.466618479415295,
+  "zoomed": 84.11767656332917,
+  "median_full": 18.604497957944105,
+  "median_zoomed": 65.37572999229846,
+  "hands_zoomed_better_pct": 9.545454545454547,
+  "clips_zoomed_better": 0
+ },
+ "root_relative_mm": {
+  "full": 14.638335406210208,
+  "zoomed": 44.9969383829461,
+  "median_full": 12.695825101402285,
+  "median_zoomed": 45.1896997109629,
+  "hands_zoomed_better_pct": 2.727272727272727,
+  "clips_zoomed_better": 0
+ },
+ "shape_mm": {
+  "full": 6.219102120025199,
+  "zoomed": 6.759585374772428,
+  "median_full": 5.352304512811538,
+  "median_zoomed": 5.958259190288242,
+  "hands_zoomed_better_pct": 31.818181818181817,
+  "clips_zoomed_better": 6
+ }
+}
