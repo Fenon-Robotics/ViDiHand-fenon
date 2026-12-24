@@ -33,3 +33,9 @@ reference, its camera pose, or how these scripts read them.
 The official evaluator reproduces the ViDiHand2 paper (Table S6): 23.03 mm absolute, 11.24 mm root-relative and 5.56 mm
 aligned joint error. Under the HART-21-style rules: 5.5 mm hand-shape error and 21.3 mm position error. This suggests the
 large EgoDex position error is specific to the EgoDex data or to how these scripts read it.
+
+## Owner rule: appearance and arm outline (EgoHands)
+
+Run in order: `egohands_track.py`, `arm_check.py`, `arm_detector.py` (FAH checkout), then `egohands_gate.py`, `egohands_clips.py OUT_DIR` (repository root).
+`identity_check.py` is the first try, appearance only, which missed its bar. Results are in `results/identity_check.json`, `arm_check.json`, `arm_detector.json` and `egohands_gate.json`.
+These are development results on EgoHands: not run on EHLE, not compared with HART-21.

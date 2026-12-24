@@ -1,0 +1,118 @@
+{
+ "normal view": {
+  "old: position and size": {
+   "all hands": {
+    "own_correct": 89.7,
+    "other_correct": 93.5,
+    "error": 8.0,
+    "hands": 15053
+   },
+   "touching another person's hand": {
+    "own_correct": 77.6,
+    "other_correct": 84.6,
+    "error": 18.8,
+    "hands": 1931
+   },
+   "videos_better_worse_than_old": [
+    0,
+    0
+   ]
+  },
+  "appearance + outline, each hand": {
+   "all hands": {
+    "own_correct": 94.6,
+    "other_correct": 96.8,
+    "error": 4.1,
+    "hands": 15053
+   },
+   "touching another person's hand": {
+    "own_correct": 83.8,
+    "other_correct": 91.8,
+    "error": 12.1,
+    "hands": 1931
+   },
+   "videos_better_worse_than_old": [
+    40,
+    6
+   ]
+  },
+  "appearance + outline, track average": {
+   "all hands": {
+    "own_correct": 96.1,
+    "other_correct": 98.2,
+    "error": 2.6,
+    "hands": 15053
+   },
+   "touching another person's hand": {
+    "own_correct": 88.9,
+    "other_correct": 94.2,
+    "error": 8.4,
+    "hands": 1931
+   },
+   "videos_better_worse_than_old": [
+    46,
+    2
+   ]
+  }
+ },
+ "wide view": {
+  "old: position and size": {
+   "all hands": {
+    "own_correct": 0.0,
+    "other_correct": 100.0,
+    "error": 39.7,
+    "hands": 15053
+   },
+   "touching another person's hand": {
+    "own_correct": 0.0,
+    "other_correct": 100.0,
+    "error": 48.5,
+    "hands": 1931
+   },
+   "videos_better_worse_than_old": [
+    0,
+    0
+   ]
+  },
+  "appearance + outline, each hand": {
+   "all hands": {
+    "own_correct": 94.5,
+    "other_correct": 96.9,
+    "error": 4.1,
+    "hands": 15053
+   },
+   "touching another person's hand": {
+    "own_correct": 84.7,
+    "other_correct": 89.6,
+    "error": 12.7,
+    "hands": 1931
+   },
+   "videos_better_worse_than_old": [
+    48,
+    0
+   ]
+  },
+  "appearance + outline, track average": {
+   "all hands": {
+    "own_correct": 96.4,
+    "other_correct": 98.4,
+    "error": 2.4,
+    "hands": 15053
+   },
+   "touching another person's hand": {
+    "own_correct": 91.0,
+    "other_correct": 93.4,
+    "error": 7.8,
+    "hands": 1931
+   },
+   "videos_better_worse_than_old": [
+    48,
+    0
+   ]
+  }
+ },
+ "pass": {
+  "halves_errors": true,
+  "wide_within_5_points": true
+ }
+}

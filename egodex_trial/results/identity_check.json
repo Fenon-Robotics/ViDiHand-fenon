@@ -1,0 +1,154 @@
+{
+ "normal view": {
+  "old: position and size": {
+   "all hands": {
+    "own_correct": 89.7,
+    "other_correct": 93.5,
+    "error": 8.0,
+    "hands": 15053
+   },
+   "touching another person's hand": {
+    "own_correct": 77.6,
+    "other_correct": 84.6,
+    "error": 18.8,
+    "hands": 1931
+   },
+   "videos_better_worse_than_old": [
+    0,
+    0
+   ]
+  },
+  "appearance, each hand": {
+   "all hands": {
+    "own_correct": 92.7,
+    "other_correct": 96.1,
+    "error": 5.2,
+    "hands": 15053
+   },
+   "touching another person's hand": {
+    "own_correct": 79.7,
+    "other_correct": 89.3,
+    "error": 15.3,
+    "hands": 1931
+   },
+   "videos_better_worse_than_old": [
+    35,
+    11
+   ]
+  },
+  "+ track average": {
+   "all hands": {
+    "own_correct": 94.6,
+    "other_correct": 97.9,
+    "error": 3.4,
+    "hands": 15053
+   },
+   "touching another person's hand": {
+    "own_correct": 85.5,
+    "other_correct": 93.6,
+    "error": 10.4,
+    "hands": 1931
+   },
+   "videos_better_worse_than_old": [
+    43,
+    4
+   ]
+  },
+  "+ learns the wearer's hands, two at most": {
+   "all hands": {
+    "own_correct": 93.9,
+    "other_correct": 98.4,
+    "error": 3.4,
+    "hands": 15053
+   },
+   "touching another person's hand": {
+    "own_correct": 79.9,
+    "other_correct": 96.0,
+    "error": 11.8,
+    "hands": 1931
+   },
+   "videos_better_worse_than_old": [
+    42,
+    3
+   ]
+  }
+ },
+ "wide view": {
+  "old: position and size": {
+   "all hands": {
+    "own_correct": 0.0,
+    "other_correct": 100.0,
+    "error": 39.7,
+    "hands": 15053
+   },
+   "touching another person's hand": {
+    "own_correct": 0.0,
+    "other_correct": 100.0,
+    "error": 48.5,
+    "hands": 1931
+   },
+   "videos_better_worse_than_old": [
+    0,
+    0
+   ]
+  },
+  "appearance, each hand": {
+   "all hands": {
+    "own_correct": 92.9,
+    "other_correct": 95.9,
+    "error": 5.3,
+    "hands": 15053
+   },
+   "touching another person's hand": {
+    "own_correct": 80.4,
+    "other_correct": 87.7,
+    "error": 15.8,
+    "hands": 1931
+   },
+   "videos_better_worse_than_old": [
+    48,
+    0
+   ]
+  },
+  "+ track average": {
+   "all hands": {
+    "own_correct": 94.7,
+    "other_correct": 97.7,
+    "error": 3.5,
+    "hands": 15053
+   },
+   "touching another person's hand": {
+    "own_correct": 86.0,
+    "other_correct": 92.5,
+    "error": 10.7,
+    "hands": 1931
+   },
+   "videos_better_worse_than_old": [
+    48,
+    0
+   ]
+  },
+  "+ learns the wearer's hands, two at most": {
+   "all hands": {
+    "own_correct": 93.6,
+    "other_correct": 98.5,
+    "error": 3.4,
+    "hands": 15053
+   },
+   "touching another person's hand": {
+    "own_correct": 78.2,
+    "other_correct": 96.0,
+    "error": 12.6,
+    "hands": 1931
+   },
+   "videos_better_worse_than_old": [
+    48,
+    0
+   ]
+  }
+ },
+ "pass": {
+  "halves_errors": false,
+  "wide_within_5_points": true
+ }
+}

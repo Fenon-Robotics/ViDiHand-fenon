@@ -1,0 +1,18 @@
+{
+ "old: position and size": {
+  "own_correct": 89.8,
+  "other_correct": 93.1,
+  "error": 8.1,
+  "hands": 12830,
+  "touching_error": 20.4,
+  "touching_hands": 1487
+ },
+ "appearance + outline, track average": {
+  "own_correct": 96.7,
+  "other_correct": 98.6,
+  "error": 2.1,
+  "hands": 12830,
+  "touching_error": 6.9,
+  "touching_hands": 1487
+ }
+}

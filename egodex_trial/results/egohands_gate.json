@@ -1,0 +1,53 @@
+{
+ "ViDiHand2 alone": {
+  "own": 595,
+  "own_kept": 408,
+  "own_kept_right_side": 408,
+  "other": 908,
+  "outputs": 932,
+  "out_own": 408,
+  "out_other": 268,
+  "out_nothing": 256,
+  "own_found_pct": 68.6,
+  "precision_pct": 43.8,
+  "on_other_pct": 28.8
+ },
+ "fail open": {
+  "own": 595,
+  "own_kept": 391,
+  "own_kept_right_side": 391,
+  "other": 908,
+  "outputs": 647,
+  "out_own": 391,
+  "out_other": 19,
+  "out_nothing": 237,
+  "own_found_pct": 65.7,
+  "precision_pct": 60.4,
+  "on_other_pct": 2.9
+ },
+ "wearer only": {
+  "own": 595,
+  "own_kept": 352,
+  "own_kept_right_side": 352,
+  "other": 908,
+  "outputs": 366,
+  "out_own": 352,
+  "out_other": 5,
+  "out_nothing": 9,
+  "own_found_pct": 59.2,
+  "precision_pct": 96.2,
+  "on_other_pct": 1.4
+ },
+ "frames better / same / worse than ViDiHand2 alone": {
+  "fail open": {
+   "better": 175,
+   "same": 295,
+   "worse": 10
+  },
+  "wearer only": {
+   "better": 176,
+   "same": 263,
+   "worse": 41
+  }
+ }
+}

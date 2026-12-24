@@ -9,7 +9,7 @@ import numpy as np
 here = Path(__file__).resolve().parent
 data = here / "data/humanego/datasets/gen_humanego_1h"
 OPENPOSE = [0, 13, 14, 15, 16, 1, 2, 3, 17, 4, 5, 6, 18, 10, 11, 12, 19, 7, 8, 9, 20]   # MANO order -> finger chains
-EDGES = [(a if a % 4 != 1 else 0, a) for a in range(1, 21)]
+EDGES = [(a - 1 if a % 4 != 1 else 0, a) for a in range(1, 21)]
 COLOR = ((255, 176, 40), (20, 130, 255))                                                # BGR: left blue, right orange
 
 names = sorted(p.stem for p in (here / "results/gen_humanego_1h").glob("*.npz"))

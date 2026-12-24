@@ -1,0 +1,50 @@
+[
+ {
+  "file": "eh_win_1.mp4",
+  "kind": "win",
+  "video": "CHESS_LIVINGROOM_B_S",
+  "frame": 525
+ },
+ {
+  "file": "eh_win_2.mp4",
+  "kind": "win",
+  "video": "PUZZLE_COURTYARD_B_S",
+  "frame": 561
+ },
+ {
+  "file": "eh_win_3.mp4",
+  "kind": "win",
+  "video": "CHESS_LIVINGROOM_H_T",
+  "frame": 1042
+ },
+ {
+  "file": "eh_win_4.mp4",
+  "kind": "win",
+  "video": "CHESS_OFFICE_S_B",
+  "frame": 1408
+ },
+ {
+  "file": "eh_tie_1.mp4",
+  "kind": "tie",
+  "video": "PUZZLE_COURTYARD_S_B",
+  "frame": 2245
+ },
+ {
+  "file": "eh_tie_2.mp4",
+  "kind": "tie",
+  "video": "JENGA_COURTYARD_T_S",
+  "frame": 2564
+ },
+ {
+  "file": "eh_fail_1.mp4",
+  "kind": "fail",
+  "video": "JENGA_LIVINGROOM_H_B",
+  "frame": 1204
+ },
+ {
+  "file": "eh_fail_2.mp4",
+  "kind": "fail",
+  "video": "JENGA_LIVINGROOM_B_H",
+  "frame": 2660
+ }
+]

@@ -89,37 +89,47 @@ if g_path.exists():
     gen += "<div class=clips>" + video("gen_1.mp4", "Kitchen.", "Both hands through fast, two-handed work.") + \
            video("gen_2.mp4", "Salon.", "Small hands holding a basket.") + "</div>" + \
            "<p class=mono>ViDiHand2’s 21 joints · blue left, orange right · clips drawn at random · Gen-HumanEgo by GenRobot, CC BY-SA 4.0</p>"
-V = load(R / "egohands_video.json")
-def rates(key):
-    c = V[f"{key}, match IoU 0.3"]
-    return dict(found=100 * c["own_kept"] / c["own"], mine=100 * c["out_own"] / c["outputs"], other=100 * c["out_other"] / c["outputs"])
-LAYER = [(n, rates(k), ours, note) for n, k, ours, note in [
-    ("ViDiHand2 alone", "ViDiHand2 alone", False, "our run"),
-    ("+ Fenon layer, filter", "track, past frames only", True, "our run"),
-    ("Fenon layer alone", "layer alone (2D boxes)", False, "2D boxes, no 3D")]]
+G = load(R / "egohands_gate.json")
+D = load(R / "arm_detector.json")
+T = G["frames better / same / worse than ViDiHand2 alone"]["fail open"]
+BASE, GATED, STRICT = G["ViDiHand2 alone"], G["fail open"], G["wearer only"]
+CUT = 100 * (1 - GATED["out_other"] / BASE["out_other"])
 def layer_chart(label, tag, metric, top, caption):
-    return figure(label, tag, bars([(n, r[metric], ours, note) for n, r, ours, note in LAYER], top, "%", 0), caption)
-RT = V["zoomed retries"]
+    return figure(label, tag, bars([("ViDiHand2 alone", BASE[metric], False, "our run"), ("+ Fenon layer", GATED[metric], True, "our run"),
+                                    ("+ Fenon layer, strict", STRICT[metric], True, "keeps wearer only")], top, "%", 0), caption)
 Z = load(R / "zoom_check.json")
+RT = load(R / "egohands_video.json")["zoomed retries"]
 EL = load(F / "EHLE/runs/fenon_layer/results.json")["views"]["left"]["groups"]["all"]
 EB = load(F / "EHLE/results/vidihand2.json")["views"]["left"]["groups"]["all"]
-layer = ('<h2>Adding the Fenon layer</h2>'
-         '<p>The Fenon layer tracks the wearer’s hands on top of ViDiHand2. It finds every hand with FAH’s detector, follows it over time, decides from box position and size whether it is the wearer’s, and keeps only ViDiHand2 outputs on those. '
-         '</p>'
-         + layer_chart("Outputs on the other person’s hands · EgoHands video", "lower is better", "other", 40,
-                       "480 frames, ten from each of 48 videos of two people facing each other. A match is 0.3 box overlap.")
+old, newr = D["old: position and size"], D["appearance + outline, track average"]
+clips = load(R / "egohands_clips.json")
+NOTE = dict(win=("Win.", "The layer removes hands drawn on the other person."), tie=("Tie.", "Both still get something wrong."),
+            fail=("Failure.", "The layer drops a hand the wearer needed."))
+def eh(kind):
+    return "".join(video(c["file"], NOTE[c["kind"]][0], NOTE[c["kind"]][1]) for c in clips if c["kind"] == kind)
+layer = ('<h2>Our contribution: the Fenon layer</h2>'
+         '<p>ViDiHand2 has one left and one right hand to give, and it is meant to give them to the wearer. With another person at the table it often draws them on that person. '
+         'The Fenon layer sits on top and asks of every hand it can see: is this the wearer’s? It answers from what the hand looks like and which way the arm behind it reaches, '
+         'averaged over the hand’s track, not from where it is on screen. It removes a ViDiHand2 hand only when it matches someone else’s.</p>'
+         + layer_chart("Outputs on the other person’s hands · EgoHands", "lower is better", "on_other_pct", 40,
+                       f'{BASE["out_other"]} outputs before, {GATED["out_other"]} after. 480 frames, ten from each of 48 videos of two people facing each other.')
          + '<div class=two>'
-         + layer_chart("Outputs that are the wearer’s", "higher is better", "mine", 100, "The rest are on the other person or on no labelled hand.")
-         + layer_chart("Wearer hands found", "higher is better", "found", 100, "Still slightly below ViDiHand2 alone.")
+         + layer_chart("Wearer hands found", "higher is better", "own_found_pct", 100,
+                       f'The cost: {BASE["own_kept"] - GATED["own_kept"]} of the {BASE["own_kept"]} wearer hands ViDiHand2 had found are lost.')
+         + layer_chart("Outputs that are the wearer’s", "higher is better", "precision_pct", 100, "The rest are on the other person or on no labelled hand.")
          + '</div>'
-         '<p><b>Read this as a development result.</b> We tried several versions on these same frames. The Fenon layer alone scores about as well on boxes; '
-         'ViDiHand2 adds the 3D hand.</p>'
-         f'<p><b>What did not work.</b> Running ViDiHand2 again on a 2× zoom recovered {RT["recovered"]} of {RT["tried"]} missed hands as boxes. '
-         f'But on {Z["both"]} HOT3D hands with 3D ground truth, zooming raised position error from {Z["position_mm"]["full"]:.0f} to '
-         f'{Z["position_mm"]["zoomed"]:.0f} mm, so we removed it.</p>'
-         f'<p><b>The layer does not transfer to another camera.</b> We then ran it once, unchanged, on EHLE’s 3600 clips. '
-         f'Wearer hands found fell from {100 * EB["wearer_recall"]:.0f}% to {100 * EL["wearer_recall"]:.0f}%. The rule for whose hand it is was learned from '
-         'box position and size on EgoHands, and EHLE’s much wider lens puts the wearer’s hands elsewhere. The EgoHands gains above hold only for that kind of camera.</p>')
+         f'<p>Frame by frame, counting missed wearer hands and hands on the other person, the layer was better on {T["better"]} frames, the same on {T["same"]} and worse on {T["worse"]}.</p>'
+         + figure("Wrong owner for hands touching another person’s · detected boxes", "lower is better",
+                  bars([("Position and size", old["touching_error"], False, "our first rule"), ("Appearance + arm", newr["touching_error"], True, "Fenon layer")], 30, "%", 1, 3),
+                  f'{newr["touching_hands"]} touching hands on all labelled frames. On every detected hand the error fell from {old["error"]}% to {newr["error"]}%.')
+         + '<div class="clips one">' + eh("win") + eh("tie") + eh("fail") + '</div>'
+         '<p class=mono>Left ViDiHand2, right with the Fenon layer · blue left, orange right · half speed · drawn at random within wins, ties and failures · EgoHands, Bambach et al., ICCV 2015</p>'
+         '<p><b>Read this as a development result.</b> We got here in three steps on the same videos: position and size, then appearance, which missed the target we set, then appearance plus arm, which met it. The layer was never fitted on the person wearing the camera, '
+         'but rooms and games repeat. It reads the whole video before deciding, so it is not live.</p>'
+         f'<p><b>What did not work.</b> Judging by position and size alone helped here, then failed on another camera: run unchanged on EHLE’s 3600 clips, wearer hands found fell from '
+         f'{100 * EB["wearer_recall"]:.0f}% to {100 * EL["wearer_recall"]:.0f}%. The new rule does not use position, but we have not run it on EHLE yet. '
+         f'Zooming in on missed hands recovered {RT["recovered"]} of {RT["tried"]} as boxes, but on {Z["both"]} HOT3D hands it raised 3D position error from '
+         f'{Z["position_mm"]["full"]:.0f} to {Z["position_mm"]["zoomed"]:.0f} mm, so we removed it.</p>')
 w = W("ViDiHand2")
 E = load(F / "FAH/results/hot3d/ensemble_summary.json")
 F_ = dict(pa_fah=E["fah_all"])
@@ -156,7 +166,7 @@ figcaption{{border-top:1px solid var(--line);padding-top:12px;margin-top:16px;fo
 .track i.taken{{text-shadow:0 0 3px #000,0 0 3px #000}}
 .big{{font:400 24px/1 var(--head);color:var(--mute);text-align:right}} .big small{{display:block;margin-top:4px;font-size:9px}} .ours .big{{color:var(--orange)}}
 .key{{margin-bottom:12px;display:flex;flex-wrap:wrap;align-items:center;gap:6px 8px}} .key span{{width:14px;height:10px;margin-left:16px}} .key span:first-child{{margin-left:0}}
-.clips{{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,460px),1fr));gap:20px;max-width:1000px}} .clip p{{margin:8px 0 0;font-size:13px;color:var(--mute)}} .clip b{{color:var(--ink);font-weight:500}}
+.clips{{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,460px),1fr));gap:20px;max-width:1000px}} .clip p{{margin:8px 0 0;font-size:13px;color:var(--mute)}} .clip b{{color:var(--ink);font-weight:500}} .clips.one{{grid-template-columns:1fr}}
 video{{width:100%;display:block;background:#000}}
 .duel{{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:0 32px}} .duel>div{{border-top:1px solid var(--line);padding:16px 0 20px}}
 .duel h4{{font-size:18px}} .duel p{{margin:4px 0 12px;font:11px var(--mono);color:var(--mute);text-transform:uppercase}}
@@ -167,12 +177,13 @@ ul.limits{{padding:0;list-style:none;max-width:1000px}} ul.limits li{{border-top
 </style></head><body>
 <header><div class=wrap><a href="https://fenon.ai" aria-label=Fenon>{logo}</a><a href="https://www.fenon.ai/blogs">Blogs</a></div></header>
 <div class=hero><div class=wrap><div class=mono>Research note · December 2026</div><h1>Whose hand is it?</h1>
-<p class=lead>A coworker reaches across. Does the tracker stay on the wearer’s hand? We tested the public ViDiHand2 model on exactly that.</p></div></div>
+<p class=lead>A coworker reaches across. Does the tracker stay on the wearer’s hand? We tested the public ViDiHand2 model on exactly that, then built a layer to keep it there.</p></div></div>
 <div class=wrap><div class=stats>
+<div><b>{CUT:.0f}%</b><span>fewer ViDiHand2 outputs on the other person’s hands with the Fenon layer (EgoHands development frames)</span></div>
 <div><b>{w["kept"]["pct"]:.0f}%</b><span>of coworker overlaps kept on the wearer’s hand, best of 7 public systems (small sample)</span></div>
 <div><b>99.9%</b><span>of hands found on footage the model never trained on</span></div>
 <div><b>{F_["pa_fah"]:.2f}</b><span>mm hand-shape error from the public FAH-H model on 98 HOT3D clips, level with HART-21’s 3.98</span></div>
-<div><b>75</b><span>frames per second on one RTX 5090, model only, 480p</span></div></div></div>
+</div></div>
 <main class=wrap>
 <h2>When hands overlap</h2>
 {figure(f"What happened in {w['events']} coworker overlaps · EHLE", "our measure", outcomes(),
@@ -214,8 +225,8 @@ ul.limits{{padding:0;list-style:none;max-width:1000px}} ul.limits li{{border-top
 <h2>What this does not show</h2>
 <ul class=limits>
 <li>HART-21 was not run. Its numbers are its own.</li>
-<li>The Fenon layer failed on EHLE. It is not an improvement over ViDiHand2 or HART-21.</li>
-<li>EgoHands is two people face to face, not coworkers side by side. The layer’s hand detector is FAH’s, for non-commercial research only.</li>
+<li>The Fenon layer is shown to help only on EgoHands. It has not been run on EHLE and has not been compared with HART-21.</li>
+<li>EgoHands is two people face to face, not coworkers side by side. The layer’s hand detector is FAH’s, for non-commercial research only, and the EgoHands release states no formal licence.</li>
 <li>FAH’s released weights are for non-commercial research only.</li>
 <li>EHLE has 2D labels, so nothing here measures 3D error during an overlap.</li>
 <li>No robot policy results.</li>
