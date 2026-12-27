@@ -39,3 +39,17 @@ large EgoDex position error is specific to the EgoDex data or to how these scrip
 Run in order: `egohands_track.py`, `arm_check.py`, `arm_detector.py` (FAH checkout), then `egohands_gate.py`, `egohands_clips.py OUT_DIR` (repository root).
 `identity_check.py` is the first try, appearance only, which missed its bar. Results are in `results/identity_check.json`, `arm_check.json`, `arm_detector.json` and `egohands_gate.json`.
 `ehle_arm.py` ran this rule once, unchanged, on EHLE and it failed: wearer hands found 88% to 66% (`results/ehle_arm_*.json`). Not compared with HART-21.
+
+## Block-by-block inference (not yet run on the real weights)
+
+`vidihand_v2/layerwise.py` opens the 16 transformer blocks: time each one, stop after any of them, or leave any out. The sweep
+runs all 31 variants on the HOT3D test split and scores them:
+
+    .venv/bin/python egodex_trial/fetch_hot3d.py
+    .venv/bin/python egodex_trial/layer_sweep.py 1     # one clip first; a second run resumes
+    .venv/bin/python egodex_trial/layer_sweep.py
+    .venv/bin/python egodex_trial/layer_score.py       # results/layers/scores.json
+
+The variant, or average of variants, is chosen on half of the recordings and reported on the other half. Its shape error is not
+comparable with HART-21's 3.98 mm, which is on 98 other HOT3D clips: a winner has to be rerun there with `run_fah98.py`'s protocol.
+Tests run on CPU with a tiny random tower: `PYTHONPATH=.:egodex_trial .venv/bin/python -m pytest tests`.
