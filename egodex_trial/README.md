@@ -53,3 +53,14 @@ runs all 31 variants on the HOT3D test split and scores them:
 The variant, or average of variants, is chosen on half of the recordings and reported on the other half. Its shape error is not
 comparable with HART-21's 3.98 mm, which is on 98 other HOT3D clips: a winner has to be rerun there with `run_fah98.py`'s protocol.
 Tests run on CPU with a tiny random tower: `PYTHONPATH=.:egodex_trial .venv/bin/python -m pytest tests`.
+
+## Evidence filter (not yet run on real data)
+
+`evidence_filter.py` removes a ViDiHand2 hand only when the detector sees no hand there in nearby frames either; it does not judge
+whose hand it is. It targets false boxes on empty frames (EHLE: ViDiHand2 0.12 per frame, HART-21 0.012 published). It needs no GPU,
+only the files cached by `egohands_track.py`, `egohands_gate.py` and `ehle_layer.py`:
+
+    .venv/bin/python egodex_trial/evidence_filter.py egohands    # chooses and freezes the settings: results/evidence_filter.json
+    cd ../EHLE && PYTHON_WITH_EHLE ../ViDiHand-fenon/egodex_trial/evidence_filter.py ehle    # once; do not tune on EHLE
+
+EgoHands has few empty frames, so there it measures outputs on no labelled hand, some of which are real hands with a poor box.
