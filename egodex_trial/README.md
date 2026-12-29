@@ -54,7 +54,7 @@ The variant, or average of variants, is chosen on half of the recordings and rep
 comparable with HART-21's 3.98 mm, which is on 98 other HOT3D clips: a winner has to be rerun there with `run_fah98.py`'s protocol.
 Tests run on CPU with a tiny random tower: `PYTHONPATH=.:egodex_trial .venv/bin/python -m pytest tests`.
 
-## Evidence filter (not yet run on real data)
+## Evidence filter
 
 `evidence_filter.py` removes a ViDiHand2 hand only when the detector sees no hand there in nearby frames either; it does not judge
 whose hand it is. It targets false boxes on empty frames (EHLE: ViDiHand2 0.12 per frame, HART-21 0.012 published). It needs no GPU,
@@ -64,3 +64,17 @@ only the files cached by `egohands_track.py`, `egohands_gate.py` and `ehle_layer
     cd ../EHLE && PYTHON_WITH_EHLE ../ViDiHand-fenon/egodex_trial/evidence_filter.py ehle    # once; do not tune on EHLE
 
 EgoHands has few empty frames, so there it measures outputs on no labelled hand, some of which are real hands with a poor box.
+
+**Result** (settings chosen on EgoHands, then one EHLE run over all 3,600 clips; `results/evidence_filter*.json`). Chosen: overlap 0.1,
+15 frames each way. On the EgoHands reporting half it removed 21 of 116 outputs on no labelled hand and no wearer hands.
+
+| EHLE, all clips | ViDiHand2 | Filtered |
+|---|---|---|
+| False boxes per frame with no hands | 0.123 | 0.020 |
+| Precision | 84.5% | 89.6% |
+| Wearer recall | 88.2% | 86.5% |
+| Wearer AP50 | 84.3 | 82.9 |
+| Others taken as wearer | 3.4% | 3.4% |
+
+It removes most empty-frame false boxes but loses 1.7 points of wearer recall, more than the 1% allowed when choosing on EgoHands.
+It uses later frames, so it is for recorded video only. The detector is for non-commercial research only.

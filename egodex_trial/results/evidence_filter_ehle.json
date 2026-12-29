@@ -1,0 +1,25 @@
+{
+ "setting": {
+  "min_iou": 0.1,
+  "window": 15
+ },
+ "clips": 3600,
+ "hands_before": 566725,
+ "hands_after": 523731,
+ "vidihand2": {
+  "wearer_recall": 0.8817359983049651,
+  "precision": 0.845459787960786,
+  "others_as_wearer": 0.03449080634137396,
+  "fp_per_image_no_hands_window": 0.1228125492669084,
+  "side_error": 0.0030943633263140757,
+  "wearer_ap50": 0.8432315610491709
+ },
+ "filtered": {
+  "wearer_recall": 0.8650216897565618,
+  "precision": 0.8955969324318888,
+  "others_as_wearer": 0.03439078467001184,
+  "fp_per_image_no_hands_window": 0.020022071574964526,
+  "side_error": 0.0030789526833943093,
+  "wearer_ap50": 0.829385589147088
+ }
+}
