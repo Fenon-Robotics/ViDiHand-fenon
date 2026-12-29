@@ -60,6 +60,7 @@ ul.limits{padding:0;list-style:none;max-width:1000px} ul.limits li{border-top:1p
 <p class=mono>Left ViDiHand2, right HaMeR · thin green: wearer · thin red: others · thick blue and orange: predicted left and right · half speed · EHLE by Ropedia, CC BY-NC 4.0</p>
 
 <p>We tried deleting hands that look like someone else’s. It worked on a small two-person dataset, but on EHLE it also deleted many of the wearer’s own hands (found fell from 88% to 66%). So the next attempt has to learn the owner from better examples.</p>
+<p><b>Next try: follow the hand’s path. It did not work.</b> Of the 28 overlaps ViDiHand2 gets wrong, another public model still sees the wearer’s hand in most of the missed frames in 20, so the hand is usually visible. We kept ViDiHand2’s box while it moved smoothly and switched to HaMeR’s or WiLoR’s when it jumped. On all 86 overlaps it kept 57, against 58 without the rule. The reason: the wrong box usually does not jump. The two hands are so close that moving onto the coworker’s looks like normal motion. Position and motion are not enough; the next step is to compare what the hands look like.</p>
 <h3>Finds the most hands, places fingers worse</h3>
 <p>This is why we are trying a close-up reader on top of ViDiHand2.</p>
 <div class=two>
