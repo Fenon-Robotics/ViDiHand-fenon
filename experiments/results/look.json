@@ -1,0 +1,401 @@
+{
+ "chosen": {
+  "donor": "hamer",
+  "margin": 0.05,
+  "arm": 0.0,
+  "learn": "alone"
+ },
+ "can_looks_tell": {
+  "memory alone, arm weight 0.0": {
+   "pairs": 144,
+   "right one looks more like the wearer": 26
+  },
+  "memory alone, arm weight 0.5": {
+   "pairs": 144,
+   "right one looks more like the wearer": 29
+  },
+  "memory alone, arm weight 2.0": {
+   "pairs": 144,
+   "right one looks more like the wearer": 32
+  },
+  "memory clear, arm weight 0.0": {
+   "pairs": 144,
+   "right one looks more like the wearer": 43
+  },
+  "memory clear, arm weight 0.5": {
+   "pairs": 144,
+   "right one looks more like the wearer": 45
+  },
+  "memory clear, arm weight 2.0": {
+   "pairs": 144,
+   "right one looks more like the wearer": 50
+  }
+ },
+ "choosing": {
+  "vidihand2": {
+   "events": 45,
+   "kept": 27,
+   "taken": 14,
+   "lost": 4,
+   "kept_pct": 60.0,
+   "wearer_found_pct": 88.34,
+   "boxes": 291852,
+   "on_other": 1367
+  },
+  "chosen": {
+   "events": 45,
+   "kept": 28,
+   "taken": 13,
+   "lost": 4,
+   "kept_pct": 62.2,
+   "wearer_found_pct": 88.33,
+   "boxes": 291851,
+   "on_other": 1366
+  },
+  "grid": [
+   {
+    "setting": null,
+    "events": 45,
+    "kept": 27,
+    "taken": 14,
+    "lost": 4,
+    "kept_pct": 60.0,
+    "wearer_found_pct": 88.34,
+    "boxes": 291852,
+    "on_other": 1367
+   },
+   {
+    "setting": {
+     "donor": "hamer",
+     "margin": 0.0,
+     "arm": 0.0,
+     "learn": "alone"
+    },
+    "events": 45,
+    "kept": 27,
+    "taken": 15,
+    "lost": 3,
+    "kept_pct": 60.0,
+    "wearer_found_pct": 88.27,
+    "boxes": 291851,
+    "on_other": 1371
+   },
+   {
+    "setting": {
+     "donor": "hamer",
+     "margin": 0.0,
+     "arm": 0.5,
+     "learn": "alone"
+    },
+    "events": 45,
+    "kept": 28,
+    "taken": 14,
+    "lost": 3,
+    "kept_pct": 62.2,
+    "wearer_found_pct": 88.27,
+    "boxes": 291852,
+    "on_other": 1374
+   },
+   {
+    "setting": {
+     "donor": "hamer",
+     "margin": 0.0,
+     "arm": 2.0,
+     "learn": "alone"
+    },
+    "events": 45,
+    "kept": 28,
+    "taken": 14,
+    "lost": 3,
+    "kept_pct": 62.2,
+    "wearer_found_pct": 88.25,
+    "boxes": 291851,
+    "on_other": 1373
+   },
+   {
+    "setting": {
+     "donor": "hamer",
+     "margin": 0.05,
+     "arm": 0.0,
+     "learn": "alone"
+    },
+    "events": 45,
+    "kept": 28,
+    "taken": 13,
+    "lost": 4,
+    "kept_pct": 62.2,
+    "wearer_found_pct": 88.33,
+    "boxes": 291851,
+    "on_other": 1366
+   },
+   {
+    "setting": {
+     "donor": "hamer",
+     "margin": 0.05,
+     "arm": 0.5,
+     "learn": "alone"
+    },
+    "events": 45,
+    "kept": 28,
+    "taken": 13,
+    "lost": 4,
+    "kept_pct": 62.2,
+    "wearer_found_pct": 88.32,
+    "boxes": 291852,
+    "on_other": 1367
+   },
+   {
+    "setting": {
+     "donor": "hamer",
+     "margin": 0.05,
+     "arm": 2.0,
+     "learn": "alone"
+    },
+    "events": 45,
+    "kept": 28,
+    "taken": 13,
+    "lost": 4,
+    "kept_pct": 62.2,
+    "wearer_found_pct": 88.29,
+    "boxes": 291852,
+    "on_other": 1366
+   },
+   {
+    "setting": {
+     "donor": "hamer",
+     "margin": 0.15,
+     "arm": 0.0,
+     "learn": "alone"
+    },
+    "events": 45,
+    "kept": 27,
+    "taken": 14,
+    "lost": 4,
+    "kept_pct": 60.0,
+    "wearer_found_pct": 88.34,
+    "boxes": 291851,
+    "on_other": 1368
+   },
+   {
+    "setting": {
+     "donor": "hamer",
+     "margin": 0.15,
+     "arm": 0.5,
+     "learn": "alone"
+    },
+    "events": 45,
+    "kept": 27,
+    "taken": 14,
+    "lost": 4,
+    "kept_pct": 60.0,
+    "wearer_found_pct": 88.34,
+    "boxes": 291852,
+    "on_other": 1362
+   },
+   {
+    "setting": {
+     "donor": "hamer",
+     "margin": 0.15,
+     "arm": 2.0,
+     "learn": "alone"
+    },
+    "events": 45,
+    "kept": 27,
+    "taken": 14,
+    "lost": 4,
+    "kept_pct": 60.0,
+    "wearer_found_pct": 88.33,
+    "boxes": 291852,
+    "on_other": 1367
+   },
+   {
+    "setting": {
+     "donor": "hamer",
+     "margin": 0.0,
+     "arm": 0.0,
+     "learn": "clear"
+    },
+    "events": 45,
+    "kept": 26,
+    "taken": 16,
+    "lost": 3,
+    "kept_pct": 57.8,
+    "wearer_found_pct": 88.26,
+    "boxes": 291851,
+    "on_other": 1384
+   },
+   {
+    "setting": {
+     "donor": "hamer",
+     "margin": 0.0,
+     "arm": 0.5,
+     "learn": "clear"
+    },
+    "events": 45,
+    "kept": 28,
+    "taken": 14,
+    "lost": 3,
+    "kept_pct": 62.2,
+    "wearer_found_pct": 88.28,
+    "boxes": 291852,
+    "on_other": 1370
+   },
+   {
+    "setting": {
+     "donor": "hamer",
+     "margin": 0.0,
+     "arm": 2.0,
+     "learn": "clear"
+    },
+    "events": 45,
+    "kept": 28,
+    "taken": 14,
+    "lost": 3,
+    "kept_pct": 62.2,
+    "wearer_found_pct": 88.27,
+    "boxes": 291851,
+    "on_other": 1370
+   },
+   {
+    "setting": {
+     "donor": "hamer",
+     "margin": 0.05,
+     "arm": 0.0,
+     "learn": "clear"
+    },
+    "events": 45,
+    "kept": 28,
+    "taken": 14,
+    "lost": 3,
+    "kept_pct": 62.2,
+    "wearer_found_pct": 88.32,
+    "boxes": 291851,
+    "on_other": 1368
+   },
+   {
+    "setting": {
+     "donor": "hamer",
+     "margin": 0.05,
+     "arm": 0.5,
+     "learn": "clear"
+    },
+    "events": 45,
+    "kept": 28,
+    "taken": 14,
+    "lost": 3,
+    "kept_pct": 62.2,
+    "wearer_found_pct": 88.31,
+    "boxes": 291852,
+    "on_other": 1367
+   },
+   {
+    "setting": {
+     "donor": "hamer",
+     "margin": 0.05,
+     "arm": 2.0,
+     "learn": "clear"
+    },
+    "events": 45,
+    "kept": 28,
+    "taken": 13,
+    "lost": 4,
+    "kept_pct": 62.2,
+    "wearer_found_pct": 88.3,
+    "boxes": 291851,
+    "on_other": 1368
+   },
+   {
+    "setting": {
+     "donor": "hamer",
+     "margin": 0.15,
+     "arm": 0.0,
+     "learn": "clear"
+    },
+    "events": 45,
+    "kept": 27,
+    "taken": 14,
+    "lost": 4,
+    "kept_pct": 60.0,
+    "wearer_found_pct": 88.33,
+    "boxes": 291851,
+    "on_other": 1367
+   },
+   {
+    "setting": {
+     "donor": "hamer",
+     "margin": 0.15,
+     "arm": 0.5,
+     "learn": "clear"
+    },
+    "events": 45,
+    "kept": 27,
+    "taken": 14,
+    "lost": 4,
+    "kept_pct": 60.0,
+    "wearer_found_pct": 88.34,
+    "boxes": 291852,
+    "on_other": 1362
+   },
+   {
+    "setting": {
+     "donor": "hamer",
+     "margin": 0.15,
+     "arm": 2.0,
+     "learn": "clear"
+    },
+    "events": 45,
+    "kept": 27,
+    "taken": 14,
+    "lost": 4,
+    "kept_pct": 60.0,
+    "wearer_found_pct": 88.33,
+    "boxes": 291852,
+    "on_other": 1365
+   }
+  ]
+ },
+ "reporting": {
+  "vidihand2": {
+   "events": 41,
+   "kept": 31,
+   "taken": 8,
+   "lost": 2,
+   "kept_pct": 75.6,
+   "wearer_found_pct": 88.0,
+   "boxes": 273152,
+   "on_other": 702
+  },
+  "chosen": {
+   "events": 41,
+   "kept": 29,
+   "taken": 10,
+   "lost": 2,
+   "kept_pct": 70.7,
+   "wearer_found_pct": 87.93,
+   "boxes": 273151,
+   "on_other": 760
+  }
+ },
+ "all": {
+  "vidihand2": {
+   "events": 86,
+   "kept": 58,
+   "taken": 22,
+   "lost": 6,
+   "kept_pct": 67.4,
+   "wearer_found_pct": 88.17,
+   "boxes": 565004,
+   "on_other": 2069
+  },
+  "chosen": {
+   "events": 86,
+   "kept": 57,
+   "taken": 23,
+   "lost": 6,
+   "kept_pct": 66.3,
+   "wearer_found_pct": 88.13,
+   "boxes": 565002,
+   "on_other": 2126
+  }
+ }
+}

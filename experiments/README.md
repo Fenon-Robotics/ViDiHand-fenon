@@ -12,6 +12,8 @@ own unless a line says it used the official scorer.
 | `overlap.py` | In failed coworker overlaps, does another model still see the wearer's hand? | `results/overlap.json` |
 | `follow.py` | Does following the hand's path fix those overlaps? No | `results/follow.json` |
 | `why.py` | Why not | prints counts |
+| `look.py` | Does picking the box that looks like the wearer's hand fix them? Not yet: 57 of 86, plain ViDiHand2 58 | `results/look.json` |
+| `look_confirmed_memory.py` | Can looks tell the hands apart if the memory is right (uses labels)? Yes, 122 of 143 | prints counts |
 | `filter_vids.py`, `finger_vids.py` | Videos for the research note | |
 
 Set `FFMPEG` to an ffmpeg binary for `finger_vids.py` if none is on the path.
