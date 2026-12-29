@@ -1,0 +1,17 @@
+# Experiments
+
+Scripts behind the numbers on the [research note](https://fenon-robotics.github.io/ViDiHand-fenon/). They expect an
+[EHLE](https://github.com/Ropedia/EHLE) checkout at `~/fenon/EHLE`; run the EHLE ones from inside it. All scores here are our
+own unless a line says it used the official scorer.
+
+| Script | Question | Result |
+|---|---|---|
+| `stronger.py` | Do close-up models read fingers better inside ViDiHand2's boxes? | `results/stronger.json` (150 hands) |
+| `bysize.py` | The same, split by hand size | not finished |
+| `res.py` | Does higher input resolution help? Needs a GPU | not run yet |
+| `overlap.py` | In failed coworker overlaps, does another model still see the wearer's hand? | `results/overlap.json` |
+| `follow.py` | Does following the hand's path fix those overlaps? No | `results/follow.json` |
+| `why.py` | Why not | prints counts |
+| `filter_vids.py`, `finger_vids.py` | Videos for the research note | |
+
+Set `FFMPEG` to an ffmpeg binary for `finger_vids.py` if none is on the path.

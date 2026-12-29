@@ -1,0 +1,758 @@
+{
+ "events": {
+  "kept": 58,
+  "taken": 22,
+  "lost": 6
+ },
+ "rows": [
+  {
+   "clip": "06daac30",
+   "side": "R",
+   "outcome": "kept",
+   "missed": 1,
+   "seen_by_another": 1,
+   "frames": 13
+  },
+  {
+   "clip": "06daac30",
+   "side": "R",
+   "outcome": "kept",
+   "missed": 0,
+   "seen_by_another": 0,
+   "frames": 11
+  },
+  {
+   "clip": "0a998896",
+   "side": "R",
+   "outcome": "kept",
+   "missed": 0,
+   "seen_by_another": 0,
+   "frames": 15
+  },
+  {
+   "clip": "0e04f06e",
+   "side": "L",
+   "outcome": "taken",
+   "missed": 6,
+   "seen_by_another": 4,
+   "frames": 6
+  },
+  {
+   "clip": "181720d1",
+   "side": "L",
+   "outcome": "kept",
+   "missed": 0,
+   "seen_by_another": 0,
+   "frames": 9
+  },
+  {
+   "clip": "181720d1",
+   "side": "L",
+   "outcome": "kept",
+   "missed": 0,
+   "seen_by_another": 0,
+   "frames": 15
+  },
+  {
+   "clip": "181720d1",
+   "side": "L",
+   "outcome": "kept",
+   "missed": 0,
+   "seen_by_another": 0,
+   "frames": 8
+  },
+  {
+   "clip": "181720d1",
+   "side": "L",
+   "outcome": "kept",
+   "missed": 0,
+   "seen_by_another": 0,
+   "frames": 8
+  },
+  {
+   "clip": "181720d1",
+   "side": "L",
+   "outcome": "kept",
+   "missed": 0,
+   "seen_by_another": 0,
+   "frames": 13
+  },
+  {
+   "clip": "181720d1",
+   "side": "R",
+   "outcome": "kept",
+   "missed": 0,
+   "seen_by_another": 0,
+   "frames": 11
+  },
+  {
+   "clip": "181720d1",
+   "side": "R",
+   "outcome": "kept",
+   "missed": 10,
+   "seen_by_another": 10,
+   "frames": 44
+  },
+  {
+   "clip": "19eddbba",
+   "side": "R",
+   "outcome": "kept",
+   "missed": 0,
+   "seen_by_another": 0,
+   "frames": 11
+  },
+  {
+   "clip": "1bcbc5b5",
+   "side": "R",
+   "outcome": "kept",
+   "missed": 1,
+   "seen_by_another": 1,
+   "frames": 11
+  },
+  {
+   "clip": "1bcbc5b5",
+   "side": "R",
+   "outcome": "lost",
+   "missed": 12,
+   "seen_by_another": 11,
+   "frames": 16
+  },
+  {
+   "clip": "1bcbc5b5",
+   "side": "R",
+   "outcome": "kept",
+   "missed": 2,
+   "seen_by_another": 2,
+   "frames": 3
+  },
+  {
+   "clip": "1bcbc5b5",
+   "side": "R",
+   "outcome": "kept",
+   "missed": 0,
+   "seen_by_another": 0,
+   "frames": 11
+  },
+  {
+   "clip": "266e4408",
+   "side": "R",
+   "outcome": "kept",
+   "missed": 2,
+   "seen_by_another": 2,
+   "frames": 11
+  },
+  {
+   "clip": "266e4408",
+   "side": "R",
+   "outcome": "kept",
+   "missed": 1,
+   "seen_by_another": 1,
+   "frames": 11
+  },
+  {
+   "clip": "266e4408",
+   "side": "R",
+   "outcome": "kept",
+   "missed": 0,
+   "seen_by_another": 0,
+   "frames": 11
+  },
+  {
+   "clip": "28f3f16e",
+   "side": "R",
+   "outcome": "kept",
+   "missed": 0,
+   "seen_by_another": 0,
+   "frames": 9
+  },
+  {
+   "clip": "2d1351ab",
+   "side": "R",
+   "outcome": "taken",
+   "missed": 14,
+   "seen_by_another": 5,
+   "frames": 15
+  },
+  {
+   "clip": "2d1351ab",
+   "side": "R",
+   "outcome": "taken",
+   "missed": 10,
+   "seen_by_another": 1,
+   "frames": 12
+  },
+  {
+   "clip": "2d1351ab",
+   "side": "R",
+   "outcome": "taken",
+   "missed": 9,
+   "seen_by_another": 2,
+   "frames": 17
+  },
+  {
+   "clip": "32569ce4",
+   "side": "R",
+   "outcome": "kept",
+   "missed": 0,
+   "seen_by_another": 0,
+   "frames": 7
+  },
+  {
+   "clip": "3e2504d6",
+   "side": "L",
+   "outcome": "lost",
+   "missed": 9,
+   "seen_by_another": 4,
+   "frames": 11
+  },
+  {
+   "clip": "3e2504d6",
+   "side": "L",
+   "outcome": "lost",
+   "missed": 8,
+   "seen_by_another": 3,
+   "frames": 11
+  },
+  {
+   "clip": "3e51b39b",
+   "side": "L",
+   "outcome": "taken",
+   "missed": 6,
+   "seen_by_another": 1,
+   "frames": 13
+  },
+  {
+   "clip": "3f980849",
+   "side": "R",
+   "outcome": "kept",
+   "missed": 16,
+   "seen_by_another": 16,
+   "frames": 51
+  },
+  {
+   "clip": "3f980849",
+   "side": "R",
+   "outcome": "kept",
+   "missed": 0,
+   "seen_by_another": 0,
+   "frames": 16
+  },
+  {
+   "clip": "3f980849",
+   "side": "R",
+   "outcome": "kept",
+   "missed": 0,
+   "seen_by_another": 0,
+   "frames": 11
+  },
+  {
+   "clip": "3f980849",
+   "side": "L",
+   "outcome": "taken",
+   "missed": 10,
+   "seen_by_another": 0,
+   "frames": 10
+  },
+  {
+   "clip": "3f980849",
+   "side": "L",
+   "outcome": "taken",
+   "missed": 2,
+   "seen_by_another": 0,
+   "frames": 2
+  },
+  {
+   "clip": "50f5be01",
+   "side": "L",
+   "outcome": "kept",
+   "missed": 0,
+   "seen_by_another": 0,
+   "frames": 11
+  },
+  {
+   "clip": "50f5be01",
+   "side": "R",
+   "outcome": "kept",
+   "missed": 0,
+   "seen_by_another": 0,
+   "frames": 12
+  },
+  {
+   "clip": "51c4c7df",
+   "side": "R",
+   "outcome": "taken",
+   "missed": 11,
+   "seen_by_another": 11,
+   "frames": 11
+  },
+  {
+   "clip": "51c4c7df",
+   "side": "R",
+   "outcome": "taken",
+   "missed": 11,
+   "seen_by_another": 7,
+   "frames": 11
+  },
+  {
+   "clip": "63eb502a",
+   "side": "L",
+   "outcome": "taken",
+   "missed": 8,
+   "seen_by_another": 8,
+   "frames": 11
+  },
+  {
+   "clip": "63eb502a",
+   "side": "L",
+   "outcome": "taken",
+   "missed": 20,
+   "seen_by_another": 20,
+   "frames": 24
+  },
+  {
+   "clip": "63eb502a",
+   "side": "L",
+   "outcome": "lost",
+   "missed": 10,
+   "seen_by_another": 9,
+   "frames": 10
+  },
+  {
+   "clip": "63eb502a",
+   "side": "L",
+   "outcome": "taken",
+   "missed": 12,
+   "seen_by_another": 12,
+   "frames": 19
+  },
+  {
+   "clip": "6596dc4b",
+   "side": "L",
+   "outcome": "lost",
+   "missed": 9,
+   "seen_by_another": 7,
+   "frames": 10
+  },
+  {
+   "clip": "684979c6",
+   "side": "R",
+   "outcome": "taken",
+   "missed": 4,
+   "seen_by_another": 4,
+   "frames": 12
+  },
+  {
+   "clip": "7df8b0fe",
+   "side": "R",
+   "outcome": "kept",
+   "missed": 0,
+   "seen_by_another": 0,
+   "frames": 12
+  },
+  {
+   "clip": "7e5d96e1",
+   "side": "L",
+   "outcome": "taken",
+   "missed": 13,
+   "seen_by_another": 9,
+   "frames": 13
+  },
+  {
+   "clip": "8232905f",
+   "side": "R",
+   "outcome": "taken",
+   "missed": 2,
+   "seen_by_another": 2,
+   "frames": 11
+  },
+  {
+   "clip": "949471bd",
+   "side": "R",
+   "outcome": "taken",
+   "missed": 11,
+   "seen_by_another": 8,
+   "frames": 12
+  },
+  {
+   "clip": "949471bd",
+   "side": "R",
+   "outcome": "taken",
+   "missed": 18,
+   "seen_by_another": 10,
+   "frames": 19
+  },
+  {
+   "clip": "9689c787",
+   "side": "R",
+   "outcome": "kept",
+   "missed": 0,
+   "seen_by_another": 0,
+   "frames": 39
+  },
+  {
+   "clip": "986219da",
+   "side": "R",
+   "outcome": "kept",
+   "missed": 0,
+   "seen_by_another": 0,
+   "frames": 13
+  },
+  {
+   "clip": "a415b2c8",
+   "side": "L",
+   "outcome": "kept",
+   "missed": 1,
+   "seen_by_another": 0,
+   "frames": 11
+  },
+  {
+   "clip": "a415b2c8",
+   "side": "L",
+   "outcome": "kept",
+   "missed": 1,
+   "seen_by_another": 0,
+   "frames": 12
+  },
+  {
+   "clip": "a415b2c8",
+   "side": "L",
+   "outcome": "kept",
+   "missed": 1,
+   "seen_by_another": 0,
+   "frames": 8
+  },
+  {
+   "clip": "a415b2c8",
+   "side": "L",
+   "outcome": "kept",
+   "missed": 0,
+   "seen_by_another": 0,
+   "frames": 4
+  },
+  {
+   "clip": "a88cd749",
+   "side": "L",
+   "outcome": "kept",
+   "missed": 0,
+   "seen_by_another": 0,
+   "frames": 27
+  },
+  {
+   "clip": "ae530f8c",
+   "side": "R",
+   "outcome": "taken",
+   "missed": 3,
+   "seen_by_another": 3,
+   "frames": 13
+  },
+  {
+   "clip": "ae530f8c",
+   "side": "R",
+   "outcome": "kept",
+   "missed": 0,
+   "seen_by_another": 0,
+   "frames": 46
+  },
+  {
+   "clip": "ae530f8c",
+   "side": "R",
+   "outcome": "kept",
+   "missed": 0,
+   "seen_by_another": 0,
+   "frames": 11
+  },
+  {
+   "clip": "ae530f8c",
+   "side": "R",
+   "outcome": "kept",
+   "missed": 0,
+   "seen_by_another": 0,
+   "frames": 12
+  },
+  {
+   "clip": "ae530f8c",
+   "side": "R",
+   "outcome": "kept",
+   "missed": 0,
+   "seen_by_another": 0,
+   "frames": 13
+  },
+  {
+   "clip": "ae530f8c",
+   "side": "R",
+   "outcome": "kept",
+   "missed": 0,
+   "seen_by_another": 0,
+   "frames": 11
+  },
+  {
+   "clip": "ba4a538d",
+   "side": "R",
+   "outcome": "kept",
+   "missed": 0,
+   "seen_by_another": 0,
+   "frames": 6
+  },
+  {
+   "clip": "ba63c6f2",
+   "side": "L",
+   "outcome": "kept",
+   "missed": 3,
+   "seen_by_another": 3,
+   "frames": 11
+  },
+  {
+   "clip": "c80bb3c2",
+   "side": "R",
+   "outcome": "taken",
+   "missed": 4,
+   "seen_by_another": 4,
+   "frames": 14
+  },
+  {
+   "clip": "d78cb925",
+   "side": "L",
+   "outcome": "taken",
+   "missed": 1,
+   "seen_by_another": 1,
+   "frames": 14
+  },
+  {
+   "clip": "dd150f07",
+   "side": "L",
+   "outcome": "lost",
+   "missed": 7,
+   "seen_by_another": 7,
+   "frames": 8
+  },
+  {
+   "clip": "e56afee7",
+   "side": "R",
+   "outcome": "kept",
+   "missed": 0,
+   "seen_by_another": 0,
+   "frames": 11
+  },
+  {
+   "clip": "e5705369",
+   "side": "R",
+   "outcome": "taken",
+   "missed": 1,
+   "seen_by_another": 1,
+   "frames": 16
+  },
+  {
+   "clip": "e5705369",
+   "side": "R",
+   "outcome": "taken",
+   "missed": 4,
+   "seen_by_another": 4,
+   "frames": 18
+  },
+  {
+   "clip": "ece56a5e",
+   "side": "R",
+   "outcome": "kept",
+   "missed": 1,
+   "seen_by_another": 1,
+   "frames": 11
+  },
+  {
+   "clip": "efbbeebc",
+   "side": "R",
+   "outcome": "kept",
+   "missed": 2,
+   "seen_by_another": 1,
+   "frames": 8
+  },
+  {
+   "clip": "efc0b60e",
+   "side": "R",
+   "outcome": "kept",
+   "missed": 0,
+   "seen_by_another": 0,
+   "frames": 15
+  },
+  {
+   "clip": "efc0b60e",
+   "side": "R",
+   "outcome": "kept",
+   "missed": 0,
+   "seen_by_another": 0,
+   "frames": 26
+  },
+  {
+   "clip": "efc0b60e",
+   "side": "R",
+   "outcome": "kept",
+   "missed": 0,
+   "seen_by_another": 0,
+   "frames": 36
+  },
+  {
+   "clip": "efc0b60e",
+   "side": "R",
+   "outcome": "kept",
+   "missed": 0,
+   "seen_by_another": 0,
+   "frames": 18
+  },
+  {
+   "clip": "efc0b60e",
+   "side": "L",
+   "outcome": "kept",
+   "missed": 0,
+   "seen_by_another": 0,
+   "frames": 36
+  },
+  {
+   "clip": "efc0b60e",
+   "side": "L",
+   "outcome": "kept",
+   "missed": 0,
+   "seen_by_another": 0,
+   "frames": 23
+  },
+  {
+   "clip": "efc0b60e",
+   "side": "L",
+   "outcome": "kept",
+   "missed": 0,
+   "seen_by_another": 0,
+   "frames": 15
+  },
+  {
+   "clip": "efc0b60e",
+   "side": "L",
+   "outcome": "kept",
+   "missed": 0,
+   "seen_by_another": 0,
+   "frames": 11
+  },
+  {
+   "clip": "efc0b60e",
+   "side": "L",
+   "outcome": "kept",
+   "missed": 1,
+   "seen_by_another": 1,
+   "frames": 5
+  },
+  {
+   "clip": "efc0b60e",
+   "side": "L",
+   "outcome": "kept",
+   "missed": 0,
+   "seen_by_another": 0,
+   "frames": 6
+  },
+  {
+   "clip": "efc0b60e",
+   "side": "L",
+   "outcome": "kept",
+   "missed": 0,
+   "seen_by_another": 0,
+   "frames": 8
+  },
+  {
+   "clip": "efc0b60e",
+   "side": "L",
+   "outcome": "kept",
+   "missed": 0,
+   "seen_by_another": 0,
+   "frames": 7
+  },
+  {
+   "clip": "efc0b60e",
+   "side": "L",
+   "outcome": "kept",
+   "missed": 0,
+   "seen_by_another": 0,
+   "frames": 4
+  },
+  {
+   "clip": "efc0b60e",
+   "side": "L",
+   "outcome": "kept",
+   "missed": 0,
+   "seen_by_another": 0,
+   "frames": 3
+  },
+  {
+   "clip": "f09f16f5",
+   "side": "R",
+   "outcome": "kept",
+   "missed": 2,
+   "seen_by_another": 2,
+   "frames": 11
+  },
+  {
+   "clip": "f09f16f5",
+   "side": "R",
+   "outcome": "kept",
+   "missed": 3,
+   "seen_by_another": 3,
+   "frames": 15
+  }
+ ],
+ "frames": {
+  "kept:frames": 48,
+  "kept:any": 44,
+  "kept:wilor": 39,
+  "kept:rtmw": 28,
+  "kept:wilor_detector": 39,
+  "kept:hands23": 24,
+  "kept:hamer": 34,
+  "taken:frames": 180,
+  "taken:any": 117,
+  "taken:hamer": 68,
+  "taken:wilor": 56,
+  "taken:wilor_detector": 56,
+  "taken:mint": 12,
+  "taken:rtmw": 53,
+  "kept:hawor": 28,
+  "kept:mediapipe_hands": 18,
+  "kept:ace_ego_hand": 7,
+  "lost:frames": 55,
+  "lost:any": 41,
+  "lost:wilor": 20,
+  "lost:wilor_detector": 20,
+  "lost:hawor": 15,
+  "lost:mint": 13,
+  "lost:hamer": 31,
+  "lost:ace_ego_hand": 8,
+  "lost:egohand": 15,
+  "kept:egohand": 19,
+  "kept:rtdetr_per_frame": 6,
+  "kept:rtdetr_raw": 6,
+  "taken:hawor": 43,
+  "taken:hands23": 51,
+  "lost:hands23": 22,
+  "lost:rtdetr_per_frame": 15,
+  "lost:rtmw": 23,
+  "lost:rtdetr_raw": 16,
+  "taken:ace_ego_hand": 18,
+  "kept:mint": 23,
+  "taken:rtdetr_per_frame": 20,
+  "taken:mediapipe_hands": 12,
+  "taken:rtdetr_raw": 20,
+  "taken:egohand": 24,
+  "lost:mediapipe_hands": 13,
+  "lost:interformer_egohos": 4
+ },
+ "systems": [
+  "ace_ego_hand",
+  "egohand",
+  "hamer",
+  "hands23",
+  "hawor",
+  "interformer_egohos",
+  "mediapipe_hands",
+  "mint",
+  "rtdetr_per_frame",
+  "rtdetr_raw",
+  "rtmw",
+  "vidihand2",
+  "wilor",
+  "wilor_detector"
+ ]
+}

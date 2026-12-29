@@ -1,0 +1,17 @@
+{
+ "clips": 138,
+ "hands": 150,
+ "minutes": 23.2,
+ "hands_hamer_found": 129,
+ "hands_wilor_found": 112,
+ "pct_correct": {
+  "ViDiHand2": 50.2,
+  "ViDiHand2 tips": 44.5,
+  "FAH-H": 70.1,
+  "FAH-H tips": 65.5,
+  "HaMeR": 65.6,
+  "HaMeR tips": 60.9,
+  "WiLoR": 58.7,
+  "WiLoR tips": 53.9
+ }
+}

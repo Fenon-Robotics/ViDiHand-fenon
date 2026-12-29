@@ -1,0 +1,357 @@
+{
+ "chosen": {
+  "donor": "hamer",
+  "gate": 1.5,
+  "memory": 15
+ },
+ "sessions": 1078,
+ "choosing": {
+  "vidihand2": {
+   "events": 45,
+   "kept": 27,
+   "taken": 14,
+   "lost": 4,
+   "kept_pct": 60.0,
+   "wearer_found_pct": 88.34,
+   "boxes": 291852,
+   "on_other": 1367
+  },
+  "chosen": {
+   "events": 45,
+   "kept": 27,
+   "taken": 14,
+   "lost": 4,
+   "kept_pct": 60.0,
+   "wearer_found_pct": 88.47,
+   "boxes": 293761,
+   "on_other": 1375
+  },
+  "grid": [
+   {
+    "setting": null,
+    "events": 45,
+    "kept": 27,
+    "taken": 14,
+    "lost": 4,
+    "kept_pct": 60.0,
+    "wearer_found_pct": 88.34,
+    "boxes": 291852,
+    "on_other": 1367
+   },
+   {
+    "setting": {
+     "donor": "hamer",
+     "gate": 0.4,
+     "memory": 5
+    },
+    "events": 45,
+    "kept": 27,
+    "taken": 14,
+    "lost": 4,
+    "kept_pct": 60.0,
+    "wearer_found_pct": 88.37,
+    "boxes": 291905,
+    "on_other": 1373
+   },
+   {
+    "setting": {
+     "donor": "hamer",
+     "gate": 0.4,
+     "memory": 15
+    },
+    "events": 45,
+    "kept": 27,
+    "taken": 14,
+    "lost": 4,
+    "kept_pct": 60.0,
+    "wearer_found_pct": 88.36,
+    "boxes": 291905,
+    "on_other": 1384
+   },
+   {
+    "setting": {
+     "donor": "hamer",
+     "gate": 0.4,
+     "memory": 45
+    },
+    "events": 45,
+    "kept": 27,
+    "taken": 14,
+    "lost": 4,
+    "kept_pct": 60.0,
+    "wearer_found_pct": 88.35,
+    "boxes": 291918,
+    "on_other": 1360
+   },
+   {
+    "setting": {
+     "donor": "hamer",
+     "gate": 0.8,
+     "memory": 5
+    },
+    "events": 45,
+    "kept": 27,
+    "taken": 14,
+    "lost": 4,
+    "kept_pct": 60.0,
+    "wearer_found_pct": 88.4,
+    "boxes": 292185,
+    "on_other": 1360
+   },
+   {
+    "setting": {
+     "donor": "hamer",
+     "gate": 0.8,
+     "memory": 15
+    },
+    "events": 45,
+    "kept": 27,
+    "taken": 14,
+    "lost": 4,
+    "kept_pct": 60.0,
+    "wearer_found_pct": 88.4,
+    "boxes": 292289,
+    "on_other": 1375
+   },
+   {
+    "setting": {
+     "donor": "hamer",
+     "gate": 0.8,
+     "memory": 45
+    },
+    "events": 45,
+    "kept": 27,
+    "taken": 14,
+    "lost": 4,
+    "kept_pct": 60.0,
+    "wearer_found_pct": 88.41,
+    "boxes": 292403,
+    "on_other": 1385
+   },
+   {
+    "setting": {
+     "donor": "hamer",
+     "gate": 1.5,
+     "memory": 5
+    },
+    "events": 45,
+    "kept": 27,
+    "taken": 14,
+    "lost": 4,
+    "kept_pct": 60.0,
+    "wearer_found_pct": 88.45,
+    "boxes": 293507,
+    "on_other": 1356
+   },
+   {
+    "setting": {
+     "donor": "hamer",
+     "gate": 1.5,
+     "memory": 15
+    },
+    "events": 45,
+    "kept": 27,
+    "taken": 14,
+    "lost": 4,
+    "kept_pct": 60.0,
+    "wearer_found_pct": 88.47,
+    "boxes": 293761,
+    "on_other": 1375
+   },
+   {
+    "setting": {
+     "donor": "hamer",
+     "gate": 1.5,
+     "memory": 45
+    },
+    "events": 45,
+    "kept": 27,
+    "taken": 14,
+    "lost": 4,
+    "kept_pct": 60.0,
+    "wearer_found_pct": 88.45,
+    "boxes": 294111,
+    "on_other": 1374
+   },
+   {
+    "setting": {
+     "donor": "wilor",
+     "gate": 0.4,
+     "memory": 5
+    },
+    "events": 45,
+    "kept": 27,
+    "taken": 14,
+    "lost": 4,
+    "kept_pct": 60.0,
+    "wearer_found_pct": 88.37,
+    "boxes": 292016,
+    "on_other": 1367
+   },
+   {
+    "setting": {
+     "donor": "wilor",
+     "gate": 0.4,
+     "memory": 15
+    },
+    "events": 45,
+    "kept": 27,
+    "taken": 14,
+    "lost": 4,
+    "kept_pct": 60.0,
+    "wearer_found_pct": 88.36,
+    "boxes": 292018,
+    "on_other": 1382
+   },
+   {
+    "setting": {
+     "donor": "wilor",
+     "gate": 0.4,
+     "memory": 45
+    },
+    "events": 45,
+    "kept": 27,
+    "taken": 14,
+    "lost": 4,
+    "kept_pct": 60.0,
+    "wearer_found_pct": 88.34,
+    "boxes": 292007,
+    "on_other": 1356
+   },
+   {
+    "setting": {
+     "donor": "wilor",
+     "gate": 0.8,
+     "memory": 5
+    },
+    "events": 45,
+    "kept": 27,
+    "taken": 14,
+    "lost": 4,
+    "kept_pct": 60.0,
+    "wearer_found_pct": 88.39,
+    "boxes": 292334,
+    "on_other": 1390
+   },
+   {
+    "setting": {
+     "donor": "wilor",
+     "gate": 0.8,
+     "memory": 15
+    },
+    "events": 45,
+    "kept": 27,
+    "taken": 14,
+    "lost": 4,
+    "kept_pct": 60.0,
+    "wearer_found_pct": 88.39,
+    "boxes": 292471,
+    "on_other": 1405
+   },
+   {
+    "setting": {
+     "donor": "wilor",
+     "gate": 0.8,
+     "memory": 45
+    },
+    "events": 45,
+    "kept": 27,
+    "taken": 14,
+    "lost": 4,
+    "kept_pct": 60.0,
+    "wearer_found_pct": 88.38,
+    "boxes": 292528,
+    "on_other": 1360
+   },
+   {
+    "setting": {
+     "donor": "wilor",
+     "gate": 1.5,
+     "memory": 5
+    },
+    "events": 45,
+    "kept": 27,
+    "taken": 14,
+    "lost": 4,
+    "kept_pct": 60.0,
+    "wearer_found_pct": 88.38,
+    "boxes": 293573,
+    "on_other": 1358
+   },
+   {
+    "setting": {
+     "donor": "wilor",
+     "gate": 1.5,
+     "memory": 15
+    },
+    "events": 45,
+    "kept": 27,
+    "taken": 14,
+    "lost": 4,
+    "kept_pct": 60.0,
+    "wearer_found_pct": 88.37,
+    "boxes": 293916,
+    "on_other": 1358
+   },
+   {
+    "setting": {
+     "donor": "wilor",
+     "gate": 1.5,
+     "memory": 45
+    },
+    "events": 45,
+    "kept": 27,
+    "taken": 14,
+    "lost": 4,
+    "kept_pct": 60.0,
+    "wearer_found_pct": 88.35,
+    "boxes": 294242,
+    "on_other": 1366
+   }
+  ]
+ },
+ "reporting": {
+  "vidihand2": {
+   "events": 41,
+   "kept": 31,
+   "taken": 8,
+   "lost": 2,
+   "kept_pct": 75.6,
+   "wearer_found_pct": 88.0,
+   "boxes": 273152,
+   "on_other": 702
+  },
+  "chosen": {
+   "events": 41,
+   "kept": 30,
+   "taken": 8,
+   "lost": 3,
+   "kept_pct": 73.2,
+   "wearer_found_pct": 88.12,
+   "boxes": 274487,
+   "on_other": 721
+  }
+ },
+ "all": {
+  "vidihand2": {
+   "events": 86,
+   "kept": 58,
+   "taken": 22,
+   "lost": 6,
+   "kept_pct": 67.4,
+   "wearer_found_pct": 88.17,
+   "boxes": 565004,
+   "on_other": 2069
+  },
+  "chosen": {
+   "events": 86,
+   "kept": 57,
+   "taken": 22,
+   "lost": 7,
+   "kept_pct": 66.3,
+   "wearer_found_pct": 88.3,
+   "boxes": 568248,
+   "on_other": 2096
+  }
+ }
+}
