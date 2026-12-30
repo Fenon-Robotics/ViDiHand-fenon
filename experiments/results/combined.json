@@ -1,0 +1,3153 @@
+{
+ "benchmark_version": "1.0.0",
+ "system": {
+  "name": "keep",
+  "score_threshold": 0.05,
+  "box_source": "21 projected joints + 15 %",
+  "outputs": {
+   "score": true,
+   "side": true,
+   "owner": "wearer_only",
+   "track_id": true,
+   "kp2d": true
+  }
+ },
+ "criterion": "iou50",
+ "kp_reference": "reviewed",
+ "window": "clip",
+ "views": {
+  "left": {
+   "missing_clips": [],
+   "groups": {
+    "all": {
+     "clips": 3600,
+     "clips_missing": 0,
+     "frames": 363600,
+     "frames_missing": 0,
+     "wearer_boxes": 538042,
+     "other_boxes": 59987,
+     "wearer_recall": 0.8773014002624331,
+     "all_hand_recall": 0.7927608861777606,
+     "precision": 0.8982778841981807,
+     "partly_hidden_recall": 0.8755967156769142,
+     "small_recall": 0.7667096774193548,
+     "small_boxes": 23250,
+     "unmatched_per_100_frames": 14.765401540154015,
+     "fp_per_image_empty": 0.0537639405204461,
+     "empty_frames": 43040,
+     "fp_per_image_no_hands_window": 0.01947028220085133,
+     "no_hands_frames": 12686,
+     "unmatched_output_rate": 0.17280887396920383,
+     "one_wearer_frames": 82218,
+     "distractor_false_per_image": 0.045073078736445074,
+     "not_a_hand_boxes": 413,
+     "not_a_hand_hit_rate": 0.021791767554479417,
+     "side_accuracy": 0.9970171071447487,
+     "side_output_coverage": 1.0,
+     "others_output_share": 0.03449080634137396,
+     "side_error": 0.002982892855251329,
+     "owner_accuracy": 0.9956358865541433,
+     "others_as_wearer": 0.03449080634137396,
+     "side_flips_per_100": 0.17936621067885697,
+     "flip_pairs": 464413,
+     "dropouts_per_track": 0.9349572086899276,
+     "never_matched_track_share": 0.12388972199792364,
+     "never_matched_frame_share": 0.028953130053044188,
+     "lead_in_share": 0.019463164585664317,
+     "trailing_share": 0.019782842231647342,
+     "internal_gap_share": 0.05449946286721111,
+     "tracks": 8669,
+     "id_switches_per_100": 0.18280472837671985,
+     "id_pairs": 464430,
+     "wearer_ap50": 0.8374359249054456,
+     "all_hand_ap50": 0.7610560637006006,
+     "small_ap50": 0.7071583386347817,
+     "partly_hidden_ap50": 0.8218726023715394,
+     "size_recall": {
+      "<4.5": 0.29506437768240346,
+      "4.5-8": 0.754723207656134,
+      "8-12": 0.8722004723336133,
+      "12-16": 0.9226955517622252,
+      "16-24": 0.9472169451807023,
+      ">=24": 0.9504877097151775
+     },
+     "size_boxes": {
+      "<4.5": 932,
+      "4.5-8": 24242,
+      "8-12": 63091,
+      "12-16": 79672,
+      "16-24": 87907,
+      ">=24": 25630
+     },
+     "kp_reference_hands": 77389,
+     "kp_coverage": 0.7916758195609195,
+     "kp_recall@0.05": 0.27381890744900994,
+     "kp_recall@0.1": 0.46389206291776425,
+     "kp_recall@0.15": 0.5639721161306916,
+     "kp_recall@0.2": 0.625891215005947,
+     "pck@0.05": 0.34587251584982825,
+     "pck@0.1": 0.5859621469493015,
+     "pck@0.15": 0.7123775947122937,
+     "pck@0.2": 0.7905902890315379,
+     "pck_corrected@0.05": 0.23171929294455357,
+     "pck_corrected@0.1": 0.4619565608385672,
+     "pck_corrected@0.15": 0.6127292282678293,
+     "pck_corrected@0.2": 0.7133882258145742,
+     "ci95": {
+      "wearer_recall": [
+       0.8684942209611896,
+       0.8865871633909027
+      ],
+      "precision": [
+       0.8923053531746079,
+       0.9048199077543558
+      ],
+      "side_accuracy": [
+       0.996050450341254,
+       0.997868464760691
+      ],
+      "unmatched_output_rate": [
+       0.1606446535911141,
+       0.1859210851287773
+      ],
+      "others_output_share": [
+       0.021642800005184003,
+       0.048768807925075784
+      ],
+      "never_matched_track_share": [
+       0.11325078434910238,
+       0.1350501656950472
+      ],
+      "dropouts_per_track": [
+       0.885892197927417,
+       0.9839671302157839
+      ],
+      "kp_recall@0.1": [
+       0.446010623849306,
+       0.48191117310100823
+      ],
+      "small_recall": [
+       0.7333240415599865,
+       0.8010450803654497
+      ],
+      "partly_hidden_recall": [
+       0.8657222237876617,
+       0.8852163862145362
+      ],
+      "owner_accuracy": [
+       0.9932368695518765,
+       0.9975939593700409
+      ],
+      "others_as_wearer": [
+       0.021642800005184003,
+       0.048768807925075784
+      ],
+      "wearer_ap50": [
+       0.8073926516319466,
+       0.8308151505986779
+      ]
+     },
+     "sessions": 1078,
+     "ranked": true
+    },
+    "source=xperience10m": {
+     "clips": 1507,
+     "clips_missing": 0,
+     "frames": 152207,
+     "frames_missing": 0,
+     "wearer_boxes": 187954,
+     "other_boxes": 57557,
+     "wearer_recall": 0.8213605456654288,
+     "all_hand_recall": 0.6370793976644631,
+     "precision": 0.8595939722353511,
+     "partly_hidden_recall": 0.8180210060807076,
+     "small_recall": 0.7667096774193548,
+     "small_boxes": 23250,
+     "unmatched_per_100_frames": 16.78503616785036,
+     "fp_per_image_empty": 0.05056716665974156,
+     "empty_frames": 24067,
+     "fp_per_image_no_hands_window": 0.02317705577309768,
+     "no_hands_frames": 9449,
+     "unmatched_output_rate": 0.1831353919239905,
+     "one_wearer_frames": 50520,
+     "distractor_false_per_image": 0.07075585607341221,
+     "not_a_hand_boxes": 327,
+     "not_a_hand_hit_rate": 0.027522935779816515,
+     "side_accuracy": 0.9921685732423013,
+     "side_output_coverage": 1.0,
+     "others_output_share": 0.03530413329395208,
+     "side_error": 0.007831426757698656,
+     "owner_accuracy": 0.9870085032926283,
+     "others_as_wearer": 0.03530413329395208,
+     "side_flips_per_100": 0.43021855102392015,
+     "flip_pairs": 151086,
+     "dropouts_per_track": 0.8163514338010982,
+     "never_matched_track_share": 0.15797585409709736,
+     "never_matched_frame_share": 0.05196484246145333,
+     "lead_in_share": 0.03217808612745672,
+     "trailing_share": 0.03272609255456122,
+     "internal_gap_share": 0.06177043319109995,
+     "tracks": 3893,
+     "id_switches_per_100": 0.4387822634017207,
+     "id_pairs": 151100,
+     "wearer_ap50": 0.786565006807943,
+     "all_hand_ap50": 0.6071417638583261,
+     "small_ap50": 0.7071583386347817,
+     "partly_hidden_ap50": 0.7646665840906801,
+     "size_recall": {
+      "<4.5": 0.2976190476190476,
+      "4.5-8": 0.7667096774193548,
+      "8-12": 0.8756891634980989,
+      "12-16": 0.9194947209653092,
+      "16-24": 0.9492301290054099,
+      ">=24": 0.9347599164926931
+     },
+     "size_boxes": {
+      "<4.5": 924,
+      "4.5-8": 23250,
+      "8-12": 42080,
+      "12-16": 26520,
+      "16-24": 14418,
+      ">=24": 1916
+     },
+     "kp_reference_hands": 52890,
+     "kp_coverage": 0.7715447154471544,
+     "kp_recall@0.05": 0.266057135654413,
+     "kp_recall@0.1": 0.4468960736118989,
+     "kp_recall@0.15": 0.5414886241885675,
+     "kp_recall@0.2": 0.6003322259136212,
+     "pck@0.05": 0.34483696191246366,
+     "pck@0.1": 0.579222519012261,
+     "pck@0.15": 0.7018240334583119,
+     "pck@0.2": 0.7780912938606471,
+     "pck_corrected@0.05": 0.22889538634710155,
+     "pck_corrected@0.1": 0.45788686186495353,
+     "pck_corrected@0.15": 0.6055265000205905,
+     "pck_corrected@0.2": 0.7030460267127895,
+     "ci95": {
+      "wearer_recall": [
+       0.8081984523874365,
+       0.8354546988910762
+      ],
+      "precision": [
+       0.848959449652234,
+       0.8703274047284096
+      ],
+      "side_accuracy": [
+       0.9897926712621213,
+       0.9943195278795016
+      ],
+      "unmatched_output_rate": [
+       0.16728104850319425,
+       0.1999883275469891
+      ],
+      "others_output_share": [
+       0.022164299212604,
+       0.0496796491286907
+      ],
+      "never_matched_track_share": [
+       0.14148748119492802,
+       0.1727769657342123
+      ],
+      "dropouts_per_track": [
+       0.7369887399662335,
+       0.8951281724928535
+      ],
+      "kp_recall@0.1": [
+       0.4252752786584596,
+       0.4684037460599491
+      ],
+      "small_recall": [
+       0.7316054264739872,
+       0.7985325733294915
+      ],
+      "partly_hidden_recall": [
+       0.7956310717169394,
+       0.840144485943871
+      ],
+      "owner_accuracy": [
+       0.9806399107467951,
+       0.9924117962365774
+      ],
+      "others_as_wearer": [
+       0.022164299212604,
+       0.0496796491286907
+      ],
+      "wearer_ap50": [
+       0.7421149733599807,
+       0.7800737870058453
+      ]
+     },
+     "sessions": 79,
+     "ranked": true
+    },
+    "condition=hand_overlap": {
+     "clips": 333,
+     "clips_missing": 0,
+     "frames": 33633,
+     "frames_missing": 0,
+     "wearer_boxes": 64230,
+     "other_boxes": 3512,
+     "wearer_recall": 0.9011832477035653,
+     "all_hand_recall": 0.8574591833722063,
+     "precision": 0.9215757825762744,
+     "partly_hidden_recall": 0.8854690852350302,
+     "small_recall": 0.8307545822423232,
+     "small_boxes": 4201,
+     "unmatched_per_100_frames": 14.696875092914697,
+     "fp_per_image_empty": 0.11893203883495146,
+     "empty_frames": 412,
+     "fp_per_image_no_hands_window": 0.20454545454545456,
+     "no_hands_frames": 44,
+     "unmatched_output_rate": 0.34365781710914456,
+     "one_wearer_frames": 2034,
+     "distractor_false_per_image": 0.07700770077007701,
+     "not_a_hand_boxes": 8,
+     "not_a_hand_hit_rate": 0.625,
+     "side_accuracy": 0.9843304597204706,
+     "side_output_coverage": 1.0,
+     "others_output_share": 0.05780182232346241,
+     "side_error": 0.01566954027952938,
+     "owner_accuracy": 0.9965051819715595,
+     "others_as_wearer": 0.05780182232346241,
+     "side_flips_per_100": 1.0810337275514674,
+     "flip_pairs": 57075,
+     "dropouts_per_track": 1.150124069478908,
+     "never_matched_track_share": 0.059509918319719954,
+     "never_matched_frame_share": 0.012906741398100576,
+     "lead_in_share": 0.011832477035653122,
+     "trailing_share": 0.01373190098085007,
+     "internal_gap_share": 0.06034563288183092,
+     "tracks": 857,
+     "id_switches_per_100": 1.0827478669166215,
+     "id_pairs": 57077,
+     "wearer_ap50": 0.8560995319604889,
+     "all_hand_ap50": 0.8180760345535697,
+     "small_ap50": 0.7716163198017605,
+     "partly_hidden_ap50": 0.8281534803432539,
+     "size_recall": {
+      "<4.5": 0.5130434782608696,
+      "4.5-8": 0.8301304863582444,
+      "8-12": 0.9046304814474088,
+      "12-16": 0.9290893449674327,
+      "16-24": 0.9626368664634835,
+      ">=24": 0.9812188577999233
+     },
+     "size_boxes": {
+      "<4.5": 115,
+      "4.5-8": 4215,
+      "8-12": 9783,
+      "12-16": 8137,
+      "16-24": 8859,
+      ">=24": 2609
+     },
+     "kp_reference_hands": 13079,
+     "kp_coverage": 0.8915054667788057,
+     "kp_recall@0.05": 0.33247408604851836,
+     "kp_recall@0.1": 0.5630581921582762,
+     "kp_recall@0.15": 0.6755140009976006,
+     "kp_recall@0.2": 0.7394587470281331,
+     "pck@0.05": 0.3729355550110267,
+     "pck@0.1": 0.631581311769991,
+     "pck@0.15": 0.7577227803642897,
+     "pck@0.2": 0.8294494813362738,
+     "pck_corrected@0.05": 0.275681907378336,
+     "pck_corrected@0.1": 0.5317978152799582,
+     "pck_corrected@0.15": 0.682733189429618,
+     "pck_corrected@0.2": 0.7735069989534276,
+     "ci95": {
+      "wearer_recall": [
+       0.8845675444235999,
+       0.9184541727367456
+      ],
+      "precision": [
+       0.9107885652514469,
+       0.9336584914173978
+      ],
+      "side_accuracy": [
+       0.9788424274980336,
+       0.9890449682416669
+      ],
+      "unmatched_output_rate": [
+       0.2544430116966126,
+       0.4214901768728651
+      ],
+      "others_output_share": [
+       0.00707606456482923,
+       0.14260681949089718
+      ],
+      "never_matched_track_share": [
+       0.038306801066900015,
+       0.08195145606610237
+      ],
+      "dropouts_per_track": [
+       0.999969696969697,
+       1.309216957855428
+      ],
+      "kp_recall@0.1": [
+       0.5198600816586386,
+       0.6046805851065179
+      ],
+      "small_recall": [
+       0.7605860715504219,
+       0.8922416263775143
+      ],
+      "partly_hidden_recall": [
+       0.8635309281564354,
+       0.9075258848374986
+      ],
+      "owner_accuracy": [
+       0.9920954725214906,
+       0.9996601947363681
+      ],
+      "others_as_wearer": [
+       0.00707606456482923,
+       0.14260681949089718
+      ],
+      "wearer_ap50": [
+       0.8213284773819882,
+       0.8657784820672709
+      ]
+     },
+     "sessions": 173,
+     "ranked": true
+    },
+    "condition=frame_boundary": {
+     "clips": 1328,
+     "clips_missing": 0,
+     "frames": 134128,
+     "frames_missing": 0,
+     "wearer_boxes": 186203,
+     "other_boxes": 23176,
+     "wearer_recall": 0.874760342207161,
+     "all_hand_recall": 0.7814393993666987,
+     "precision": 0.8822273386570617,
+     "partly_hidden_recall": 0.873154295907244,
+     "small_recall": 0.7536271186440678,
+     "small_boxes": 7375,
+     "unmatched_per_100_frames": 16.284444709531193,
+     "fp_per_image_empty": 0.0790215792054929,
+     "empty_frames": 16312,
+     "fp_per_image_no_hands_window": 0.019471488178025034,
+     "no_hands_frames": 1438,
+     "unmatched_output_rate": 0.20665006226650062,
+     "one_wearer_frames": 40150,
+     "distractor_false_per_image": 0.05108010801080108,
+     "not_a_hand_boxes": 203,
+     "not_a_hand_hit_rate": 0.0,
+     "side_accuracy": 0.9982011627978364,
+     "side_output_coverage": 1.0,
+     "others_output_share": 0.03167069382119434,
+     "side_error": 0.0017988372021635612,
+     "owner_accuracy": 0.995513913590886,
+     "others_as_wearer": 0.03167069382119434,
+     "side_flips_per_100": 0.09391435011269722,
+     "flip_pairs": 159720,
+     "dropouts_per_track": 0.8466898954703833,
+     "never_matched_track_share": 0.1326923076923077,
+     "never_matched_frame_share": 0.02489755804149235,
+     "lead_in_share": 0.021707491286391732,
+     "trailing_share": 0.022083425079080357,
+     "internal_gap_share": 0.05655118338587456,
+     "tracks": 3640,
+     "id_switches_per_100": 0.09766725517448631,
+     "id_pairs": 159726,
+     "wearer_ap50": 0.8301547053771745,
+     "all_hand_ap50": 0.7450587269160526,
+     "small_ap50": 0.7034798949370422,
+     "partly_hidden_ap50": 0.8157515497798804,
+     "size_recall": {
+      "<4.5": 0.24324324324324326,
+      "4.5-8": 0.7515923566878981,
+      "8-12": 0.8924645952229973,
+      "12-16": 0.9423023578363384,
+      "16-24": 0.9709678732847429,
+      ">=24": 0.9832809137560007
+     },
+     "size_boxes": {
+      "<4.5": 370,
+      "4.5-8": 7536,
+      "8-12": 18924,
+      "12-16": 21630,
+      "16-24": 24559,
+      ">=24": 6041
+     },
+     "kp_reference_hands": 27856,
+     "kp_coverage": 0.7766010913268236,
+     "kp_recall@0.05": 0.24426472197149968,
+     "kp_recall@0.1": 0.42425159322775635,
+     "kp_recall@0.15": 0.5243001422280572,
+     "kp_recall@0.2": 0.5883899510407264,
+     "pck@0.05": 0.3145304902342761,
+     "pck@0.1": 0.5462928110272446,
+     "pck@0.15": 0.6751215625158213,
+     "pck@0.2": 0.7576475974756379,
+     "pck_corrected@0.05": 0.2069582810323551,
+     "pck_corrected@0.1": 0.425022906504388,
+     "pck_corrected@0.15": 0.5736847959070182,
+     "pck_corrected@0.2": 0.676856750930825,
+     "ci95": {
+      "wearer_recall": [
+       0.862007029418615,
+       0.8875640054858177
+      ],
+      "precision": [
+       0.8719835428603032,
+       0.892350141491883
+      ],
+      "side_accuracy": [
+       0.9972557191089105,
+       0.9990150279777863
+      ],
+      "unmatched_output_rate": [
+       0.18945880897909334,
+       0.22272325876517154
+      ],
+      "others_output_share": [
+       0.01574164627041288,
+       0.04956731086732838
+      ],
+      "never_matched_track_share": [
+       0.1168964175666843,
+       0.14692513611615246
+      ],
+      "dropouts_per_track": [
+       0.7896547035806185,
+       0.9094638506612104
+      ],
+      "kp_recall@0.1": [
+       0.4001793663658302,
+       0.45139225951984024
+      ],
+      "small_recall": [
+       0.7058252431817306,
+       0.7940004817789471
+      ],
+      "partly_hidden_recall": [
+       0.859453303325472,
+       0.8871696955345294
+      ],
+      "owner_accuracy": [
+       0.9925592312199157,
+       0.9979775966408512
+      ],
+      "others_as_wearer": [
+       0.01574164627041288,
+       0.04956731086732838
+      ],
+      "wearer_ap50": [
+       0.7940235560862547,
+       0.8233523973429648
+      ]
+     },
+     "sessions": 625,
+     "ranked": true
+    },
+    "condition=hand_object": {
+     "clips": 782,
+     "clips_missing": 0,
+     "frames": 78982,
+     "frames_missing": 0,
+     "wearer_boxes": 141280,
+     "other_boxes": 4698,
+     "wearer_recall": 0.8819507361268403,
+     "all_hand_recall": 0.8547041334995684,
+     "precision": 0.8945225121881273,
+     "partly_hidden_recall": 0.8630703012912482,
+     "small_recall": 0.8024740622505986,
+     "small_boxes": 2506,
+     "unmatched_per_100_frames": 18.627028943303536,
+     "fp_per_image_empty": 0.11473477406679765,
+     "empty_frames": 2545,
+     "fp_per_image_no_hands_window": 0.08796296296296297,
+     "no_hands_frames": 216,
+     "unmatched_output_rate": 0.20075270791261246,
+     "one_wearer_frames": 10894,
+     "distractor_false_per_image": 0.03349483884558668,
+     "not_a_hand_boxes": 54,
+     "not_a_hand_hit_rate": 0.0,
+     "side_accuracy": 0.9993017768575143,
+     "side_output_coverage": 1.0,
+     "others_output_share": 0.035334184759472115,
+     "side_error": 0.0006982231424856877,
+     "owner_accuracy": 0.9986695306488843,
+     "others_as_wearer": 0.035334184759472115,
+     "side_flips_per_100": 0.06427519546981914,
+     "flip_pairs": 122909,
+     "dropouts_per_track": 1.3144208037825058,
+     "never_matched_track_share": 0.08639308855291576,
+     "never_matched_frame_share": 0.013115798414496036,
+     "lead_in_share": 0.017398074745186863,
+     "trailing_share": 0.01584088335220838,
+     "internal_gap_share": 0.07169450736126841,
+     "tracks": 1852,
+     "id_switches_per_100": 0.06508827597429014,
+     "id_pairs": 122910,
+     "wearer_ap50": 0.8360783319099074,
+     "all_hand_ap50": 0.8080939633593557,
+     "small_ap50": 0.7381082694600518,
+     "partly_hidden_ap50": 0.8009046220864069,
+     "size_recall": {
+      "<4.5": 0.2358490566037736,
+      "4.5-8": 0.7646632874728457,
+      "8-12": 0.8543871252204586,
+      "12-16": 0.9098726461304016,
+      "16-24": 0.9617591640972936,
+      ">=24": 0.9811878109452736
+     },
+     "size_boxes": {
+      "<4.5": 106,
+      "4.5-8": 2762,
+      "8-12": 9072,
+      "12-16": 18374,
+      "16-24": 23352,
+      ">=24": 6432
+     },
+     "kp_reference_hands": 13438,
+     "kp_coverage": 0.8272808453638935,
+     "kp_recall@0.05": 0.2597644207258733,
+     "kp_recall@0.1": 0.4536247599203396,
+     "kp_recall@0.15": 0.5620982430775555,
+     "kp_recall@0.2": 0.6336118611754867,
+     "pck@0.05": 0.3139978668448579,
+     "pck@0.1": 0.5483322410550979,
+     "pck@0.15": 0.6794527471868481,
+     "pck@0.2": 0.7658969317690195,
+     "pck_corrected@0.05": 0.21261487050960734,
+     "pck_corrected@0.1": 0.4314289511657933,
+     "pck_corrected@0.15": 0.5809030151135415,
+     "pck_corrected@0.2": 0.6866123642439432,
+     "ci95": {
+      "wearer_recall": [
+       0.8701006605471474,
+       0.8930314385666677
+      ],
+      "precision": [
+       0.8845552629386875,
+       0.9047370042442613
+      ],
+      "side_accuracy": [
+       0.9988352087037594,
+       0.9997098274583686
+      ],
+      "unmatched_output_rate": [
+       0.1678038700866079,
+       0.2415496664846121
+      ],
+      "others_output_share": [
+       0.004912538014387005,
+       0.07436633476943344
+      ],
+      "never_matched_track_share": [
+       0.06638084140163664,
+       0.10668628208786274
+      ],
+      "dropouts_per_track": [
+       1.210909517303226,
+       1.4298674914894396
+      ],
+      "kp_recall@0.1": [
+       0.4152722818752319,
+       0.494452343398137
+      ],
+      "small_recall": [
+       0.7428106723881371,
+       0.854656774919692
+      ],
+      "partly_hidden_recall": [
+       0.8481388035533031,
+       0.8767117415926294
+      ],
+      "owner_accuracy": [
+       0.9971310457642651,
+       0.9998128168914191
+      ],
+      "others_as_wearer": [
+       0.004912538014387005,
+       0.07436633476943344
+      ],
+      "wearer_ap50": [
+       0.7947692894395171,
+       0.8283218243099857
+      ]
+     },
+     "sessions": 558,
+     "ranked": true
+    },
+    "sublabel=edge_cut": {
+     "clips": 475,
+     "clips_missing": 0,
+     "frames": 47975,
+     "frames_missing": 0,
+     "wearer_boxes": 76418,
+     "other_boxes": 9036,
+     "wearer_recall": 0.8904184877908347,
+     "all_hand_recall": 0.798687012895827,
+     "precision": 0.903400442097182,
+     "partly_hidden_recall": 0.8948114630467572,
+     "small_recall": 0.7468146321413892,
+     "small_boxes": 2433,
+     "unmatched_per_100_frames": 15.212089630015633,
+     "fp_per_image_empty": 0.10150943396226415,
+     "empty_frames": 2650,
+     "fp_per_image_no_hands_window": 0.0040650406504065045,
+     "no_hands_frames": 246,
+     "unmatched_output_rate": 0.2254497586660816,
+     "one_wearer_frames": 11395,
+     "distractor_false_per_image": 0.05358182877111241,
+     "not_a_hand_boxes": 23,
+     "not_a_hand_hit_rate": 0.0,
+     "side_accuracy": 0.9976779730762447,
+     "side_output_coverage": 1.0,
+     "others_output_share": 0.022908366533864542,
+     "side_error": 0.0023220269237552715,
+     "owner_accuracy": 0.9969670774054593,
+     "others_as_wearer": 0.022908366533864542,
+     "side_flips_per_100": 0.06125162466199561,
+     "flip_pairs": 66937,
+     "dropouts_per_track": 0.8074141048824593,
+     "never_matched_track_share": 0.1059013742926435,
+     "never_matched_frame_share": 0.022036692925750476,
+     "lead_in_share": 0.018725954618021932,
+     "trailing_share": 0.018752126462351804,
+     "internal_gap_share": 0.05006673820304117,
+     "tracks": 1237,
+     "id_switches_per_100": 0.06274462935851086,
+     "id_pairs": 66938,
+     "wearer_ap50": 0.8536233561104413,
+     "all_hand_ap50": 0.7592377444974935,
+     "small_ap50": 0.6899981898589662,
+     "partly_hidden_ap50": 0.8415470400044107,
+     "size_recall": {
+      "<4.5": 0.07142857142857142,
+      "4.5-8": 0.7409347300564061,
+      "8-12": 0.8738045738045738,
+      "12-16": 0.9548468582254499,
+      "16-24": 0.9793689320388349,
+      ">=24": 0.9870580808080808
+     },
+     "size_boxes": {
+      "<4.5": 140,
+      "4.5-8": 2482,
+      "8-12": 4810,
+      "12-16": 6334,
+      "16-24": 9888,
+      ">=24": 3168
+     },
+     "kp_reference_hands": 10681,
+     "kp_coverage": 0.7757700589832413,
+     "kp_recall@0.05": 0.24920530893754375,
+     "kp_recall@0.1": 0.43183935871886436,
+     "kp_recall@0.15": 0.5296454318081506,
+     "kp_recall@0.2": 0.5917450211991921,
+     "pck@0.05": 0.32123604933163225,
+     "pck@0.1": 0.5566589657827891,
+     "pck@0.15": 0.6827350781007552,
+     "pck@0.2": 0.7627840419295886,
+     "pck_corrected@0.05": 0.20817827590735957,
+     "pck_corrected@0.1": 0.425112735869708,
+     "pck_corrected@0.15": 0.5707134830640807,
+     "pck_corrected@0.2": 0.6738467375917575,
+     "ci95": {
+      "wearer_recall": [
+       0.8731778265888662,
+       0.9092725099024669
+      ],
+      "precision": [
+       0.8905928083440207,
+       0.9173661599897239
+      ],
+      "side_accuracy": [
+       0.9959197736833999,
+       0.9991223805811938
+      ],
+      "unmatched_output_rate": [
+       0.19541715529217513,
+       0.2568220970434691
+      ],
+      "others_output_share": [
+       0.003147010765112741,
+       0.051579072165360514
+      ],
+      "never_matched_track_share": [
+       0.08027647071818322,
+       0.1310735998584375
+      ],
+      "dropouts_per_track": [
+       0.7150617359788685,
+       0.909488255108315
+      ],
+      "kp_recall@0.1": [
+       0.38712951430871606,
+       0.48632142238688164
+      ],
+      "small_recall": [
+       0.6564149950800393,
+       0.8335371792075702
+      ],
+      "partly_hidden_recall": [
+       0.8767900930871473,
+       0.9132588848402188
+      ],
+      "owner_accuracy": [
+       0.9921622478897247,
+       0.9996288162564105
+      ],
+      "others_as_wearer": [
+       0.003147010765112741,
+       0.051579072165360514
+      ],
+      "wearer_ap50": [
+       0.8103155423099374,
+       0.854074854828366
+      ]
+     },
+     "sessions": 334,
+     "ranked": true
+    },
+    "reference=random": {
+     "clips": 91,
+     "clips_missing": 0,
+     "frames": 9191,
+     "frames_missing": 0,
+     "wearer_boxes": 11265,
+     "other_boxes": 4619,
+     "wearer_recall": 0.8496227252552153,
+     "all_hand_recall": 0.6087257617728532,
+     "precision": 0.8816449348044132,
+     "partly_hidden_recall": 0.8135698723934018,
+     "small_recall": 0.8857677902621723,
+     "small_boxes": 1602,
+     "unmatched_per_100_frames": 14.122511152214123,
+     "fp_per_image_empty": 0.025727069351230425,
+     "empty_frames": 894,
+     "fp_per_image_no_hands_window": 0.0,
+     "no_hands_frames": 124,
+     "unmatched_output_rate": 0.144372574385511,
+     "one_wearer_frames": 3865,
+     "distractor_false_per_image": 0.06188118811881188,
+     "not_a_hand_boxes": 42,
+     "not_a_hand_hit_rate": 0.0,
+     "side_accuracy": 0.9941489917458991,
+     "side_output_coverage": 1.0,
+     "others_output_share": 0.021216713574366747,
+     "side_error": 0.005851008254100898,
+     "owner_accuracy": 0.9898645154617851,
+     "others_as_wearer": 0.021216713574366747,
+     "side_flips_per_100": 0.19146899266035527,
+     "flip_pairs": 9401,
+     "dropouts_per_track": 0.7823529411764706,
+     "never_matched_track_share": 0.1625615763546798,
+     "never_matched_frame_share": 0.04997780736795384,
+     "lead_in_share": 0.015268530847758545,
+     "trailing_share": 0.02334664891256103,
+     "internal_gap_share": 0.06178428761651132,
+     "tracks": 203,
+     "id_switches_per_100": 0.19146899266035527,
+     "id_pairs": 9401,
+     "wearer_ap50": 0.8172086096612097,
+     "all_hand_ap50": 0.5866452556487874,
+     "small_ap50": 0.8387004112234318,
+     "partly_hidden_ap50": 0.782816471769822,
+     "size_recall": {
+      "<4.5": 0.05813953488372093,
+      "4.5-8": 0.8857677902621723,
+      "8-12": 0.9436920883820384,
+      "12-16": 0.9335664335664335,
+      "16-24": 0.9514388489208633,
+      ">=24": 0.926829268292683
+     },
+     "size_boxes": {
+      "<4.5": 86,
+      "4.5-8": 1602,
+      "8-12": 2806,
+      "12-16": 1716,
+      "16-24": 556,
+      ">=24": 41
+     },
+     "kp_reference_hands": 2865,
+     "kp_coverage": 0.7204188481675393,
+     "kp_recall@0.05": 0.23585140862627774,
+     "kp_recall@0.1": 0.3940330757084684,
+     "kp_recall@0.15": 0.4880578409374221,
+     "kp_recall@0.2": 0.5507022355189894,
+     "pck@0.05": 0.3273809523809524,
+     "pck@0.1": 0.5469499815430048,
+     "pck@0.15": 0.6774640088593576,
+     "pck@0.2": 0.7644195275009229,
+     "pck_corrected@0.05": 0.1806366745593265,
+     "pck_corrected@0.1": 0.3764798737174428,
+     "pck_corrected@0.15": 0.5349118652986057,
+     "pck_corrected@0.2": 0.6534596158905551,
+     "ci95": {
+      "wearer_recall": [
+       0.8021198820985275,
+       0.8928483775754481
+      ],
+      "precision": [
+       0.8421914014539328,
+       0.9139622721560774
+      ],
+      "side_accuracy": [
+       0.9860663920800237,
+       0.9993023313046608
+      ],
+      "unmatched_output_rate": [
+       0.09391458065784229,
+       0.20089700620238798
+      ],
+      "others_output_share": [
+       0.0024064164170820804,
+       0.053207203887348065
+      ],
+      "never_matched_track_share": [
+       0.09604305769560006,
+       0.23336734693877548
+      ],
+      "dropouts_per_track": [
+       0.5293343653250774,
+       1.06373881558993
+      ],
+      "kp_recall@0.1": [
+       0.30986389745163373,
+       0.47926335704899
+      ],
+      "small_recall": [
+       0.7730400100902538,
+       0.9587174299647422
+      ],
+      "partly_hidden_recall": [
+       0.7215364158888709,
+       0.8911533371607038
+      ],
+      "owner_accuracy": [
+       0.9755397618115557,
+       0.9989547630019153
+      ],
+      "others_as_wearer": [
+       0.0024064164170820804,
+       0.053207203887348065
+      ],
+      "wearer_ap50": [
+       0.7459535612571411,
+       0.8550538642151484
+      ]
+     },
+     "sessions": 44,
+     "ranked": true
+    },
+    "source=ropedia": {
+     "clips": 2093,
+     "clips_missing": 0,
+     "frames": 211393,
+     "frames_missing": 0,
+     "wearer_boxes": 350088,
+     "other_boxes": 2430,
+     "wearer_recall": 0.9073347272685724,
+     "all_hand_recall": 0.9011851877067271,
+     "precision": 0.9186317856244379,
+     "partly_hidden_recall": 0.8988693748044867,
+     "small_recall": null,
+     "small_boxes": 0,
+     "unmatched_per_100_frames": 13.311226010322008,
+     "fp_per_image_empty": 0.05781900595583197,
+     "empty_frames": 18973,
+     "fp_per_image_no_hands_window": 0.008649984553599012,
+     "no_hands_frames": 3237,
+     "unmatched_output_rate": 0.1563505583948514,
+     "one_wearer_frames": 31698,
+     "distractor_false_per_image": 0.028620049504950496,
+     "not_a_hand_boxes": 86,
+     "not_a_hand_hit_rate": 0.0,
+     "side_accuracy": 0.9993735184025034,
+     "side_output_coverage": 1.0,
+     "others_output_share": 0.015226337448559672,
+     "side_error": 0.0006264815974965643,
+     "owner_accuracy": 0.9998835320633082,
+     "others_as_wearer": 0.015226337448559672,
+     "side_flips_per_100": 0.05840543585455451,
+     "flip_pairs": 313327,
+     "dropouts_per_track": 1.0250173731758165,
+     "never_matched_track_share": 0.09610552763819095,
+     "never_matched_frame_share": 0.016598683759511894,
+     "lead_in_share": 0.012636822741710655,
+     "trailing_share": 0.012833916043966088,
+     "internal_gap_share": 0.05059585018623889,
+     "tracks": 4776,
+     "id_switches_per_100": 0.05936233364184725,
+     "id_pairs": 313330,
+     "wearer_ap50": 0.8669935071870012,
+     "all_hand_ap50": 0.8667889282337934,
+     "small_ap50": null,
+     "partly_hidden_ap50": 0.8409842093421361,
+     "size_recall": {
+      "<4.5": 0.0,
+      "4.5-8": 0.4737903225806452,
+      "8-12": 0.8652134596163914,
+      "12-16": 0.9242925948223961,
+      "16-24": 0.9468219733565567,
+      ">=24": 0.9517584549211436
+     },
+     "size_boxes": {
+      "<4.5": 8,
+      "4.5-8": 992,
+      "8-12": 21011,
+      "12-16": 53152,
+      "16-24": 73489,
+      ">=24": 23714
+     },
+     "kp_reference_hands": 24499,
+     "kp_coverage": 0.8351361280052247,
+     "kp_recall@0.05": 0.29057551425811357,
+     "kp_recall@0.1": 0.5005840860365535,
+     "kp_recall@0.15": 0.6125109090944432,
+     "kp_recall@0.2": 0.681069586902478,
+     "pck@0.05": 0.34793790438951727,
+     "pck@0.1": 0.5994041800493414,
+     "pck@0.15": 0.7334264302006237,
+     "pck@0.2": 0.8155192477773123,
+     "pck_corrected@0.05": 0.23708350934284567,
+     "pck_corrected@0.1": 0.46968725065319084,
+     "pck_corrected@0.15": 0.6264113355341041,
+     "pck_corrected@0.2": 0.733033986784945,
+     "ci95": {
+      "wearer_recall": [
+       0.8977322393637603,
+       0.916160993706826
+      ],
+      "precision": [
+       0.9116889210092142,
+       0.9247871203683019
+      ],
+      "side_accuracy": [
+       0.9990437462338366,
+       0.9996514216828747
+      ],
+      "unmatched_output_rate": [
+       0.13747901058890732,
+       0.17376834501598604
+      ],
+      "others_output_share": [
+       0.0,
+       0.04947133242011538
+      ],
+      "never_matched_track_share": [
+       0.08061668201071444,
+       0.1101196156941673
+      ],
+      "dropouts_per_track": [
+       0.9569239391123804,
+       1.0945808596063047
+      ],
+      "kp_recall@0.1": [
+       0.46896338353578,
+       0.5327329206894775
+      ],
+      "partly_hidden_recall": [
+       0.8894178203718259,
+       0.9084218537080883
+      ],
+      "owner_accuracy": [
+       0.9996393198493269,
+       1.0
+      ],
+      "others_as_wearer": [
+       0.0,
+       0.04947133242011538
+      ],
+      "wearer_ap50": [
+       0.8370896590684983,
+       0.862373038643219
+      ]
+     },
+     "sessions": 999,
+     "ranked": true
+    },
+    "condition=low_quality": {
+     "clips": 346,
+     "clips_missing": 0,
+     "frames": 34946,
+     "frames_missing": 0,
+     "wearer_boxes": 60184,
+     "other_boxes": 733,
+     "wearer_recall": 0.9104246975940449,
+     "all_hand_recall": 0.9001428172759657,
+     "precision": 0.9399040109701748,
+     "partly_hidden_recall": 0.8996209701460756,
+     "small_recall": 0.6777251184834123,
+     "small_boxes": 844,
+     "unmatched_per_100_frames": 10.032621759285755,
+     "fp_per_image_empty": 0.10909090909090909,
+     "empty_frames": 1595,
+     "fp_per_image_no_hands_window": null,
+     "no_hands_frames": 0,
+     "unmatched_output_rate": 0.15625491738788355,
+     "one_wearer_frames": 6355,
+     "distractor_false_per_image": 0.054746651135701804,
+     "not_a_hand_boxes": 83,
+     "not_a_hand_hit_rate": 0.0,
+     "side_accuracy": 0.9999269979741938,
+     "side_output_coverage": 1.0,
+     "others_output_share": 0.05593451568894952,
+     "side_error": 7.30020258061792e-05,
+     "owner_accuracy": 0.9992522887259729,
+     "others_as_wearer": 0.05593451568894952,
+     "side_flips_per_100": 0.01110453064850459,
+     "flip_pairs": 54032,
+     "dropouts_per_track": 0.8186596583442839,
+     "never_matched_track_share": 0.11201866977829639,
+     "never_matched_frame_share": 0.020852718330453275,
+     "lead_in_share": 0.016532633258008772,
+     "trailing_share": 0.01566861624351987,
+     "internal_gap_share": 0.03652133457397315,
+     "tracks": 857,
+     "id_switches_per_100": 0.01110453064850459,
+     "id_pairs": 54032,
+     "wearer_ap50": 0.8917177818637706,
+     "all_hand_ap50": 0.8820043534856027,
+     "small_ap50": 0.6131518204386244,
+     "partly_hidden_ap50": 0.8578119366258653,
+     "size_recall": {
+      "<4.5": 0.027522935779816515,
+      "4.5-8": 0.6711864406779661,
+      "8-12": 0.8635394456289979,
+      "12-16": 0.948614261761515,
+      "16-24": 0.9507159243730717,
+      ">=24": 0.9848617176128093
+     },
+     "size_boxes": {
+      "<4.5": 109,
+      "4.5-8": 885,
+      "8-12": 4221,
+      "12-16": 10139,
+      "16-24": 12641,
+      ">=24": 3435
+     },
+     "kp_reference_hands": 4856,
+     "kp_coverage": 0.7427924217462932,
+     "kp_recall@0.05": 0.20974543029732487,
+     "kp_recall@0.1": 0.37613752255432653,
+     "kp_recall@0.15": 0.47840668392562957,
+     "kp_recall@0.2": 0.5455303208598101,
+     "pck@0.05": 0.28237421944103397,
+     "pck@0.1": 0.5063830910795147,
+     "pck@0.15": 0.6440651114895639,
+     "pck@0.2": 0.734431726669043,
+     "pck_corrected@0.05": 0.19635435221470135,
+     "pck_corrected@0.1": 0.4047322170763567,
+     "pck_corrected@0.15": 0.5501128132050825,
+     "pck_corrected@0.2": 0.6539603372521078,
+     "ci95": {
+      "wearer_recall": [
+       0.8878899333995348,
+       0.9302099469361588
+      ],
+      "precision": [
+       0.9262507564720378,
+       0.9515584209303433
+      ],
+      "side_accuracy": [
+       0.9997713291881206,
+       1.0
+      ],
+      "unmatched_output_rate": [
+       0.11754374695279775,
+       0.1997722682772884
+      ],
+      "others_output_share": [
+       0.0,
+       0.1443859043517944
+      ],
+      "never_matched_track_share": [
+       0.07938400846930235,
+       0.15019613918118538
+      ],
+      "dropouts_per_track": [
+       0.6814123581567421,
+       0.961541095890411
+      ],
+      "kp_recall@0.1": [
+       0.3225923728477384,
+       0.44043307784474656
+      ],
+      "small_recall": [
+       0.574883818328473,
+       0.7657210311383359
+      ],
+      "partly_hidden_recall": [
+       0.8700084638676996,
+       0.9282547954453838
+      ],
+      "owner_accuracy": [
+       0.9982725908770137,
+       1.0
+      ],
+      "others_as_wearer": [
+       0.0,
+       0.1443859043517944
+      ],
+      "wearer_ap50": [
+       0.848112007773642,
+       0.9004229483295344
+      ]
+     },
+     "sessions": 229,
+     "ranked": true
+    },
+    "sublabel=overexposed": {
+     "clips": 147,
+     "clips_missing": 0,
+     "frames": 14847,
+     "frames_missing": 0,
+     "wearer_boxes": 26551,
+     "other_boxes": 0,
+     "wearer_recall": 0.9734096644194192,
+     "all_hand_recall": 0.9734096644194192,
+     "precision": 0.9709230249070213,
+     "partly_hidden_recall": 0.9634919038519562,
+     "small_recall": null,
+     "small_boxes": 0,
+     "unmatched_per_100_frames": 5.213174378662356,
+     "fp_per_image_empty": 0.057692307692307696,
+     "empty_frames": 364,
+     "fp_per_image_no_hands_window": null,
+     "no_hands_frames": 0,
+     "unmatched_output_rate": 0.11527257594673325,
+     "one_wearer_frames": 2403,
+     "distractor_false_per_image": 0.04785478547854786,
+     "not_a_hand_boxes": 4,
+     "not_a_hand_hit_rate": 0.0,
+     "side_accuracy": 1.0,
+     "side_output_coverage": 1.0,
+     "others_output_share": null,
+     "side_error": 0.0,
+     "owner_accuracy": 1.0,
+     "others_as_wearer": null,
+     "side_flips_per_100": 0.0,
+     "flip_pairs": 25553,
+     "dropouts_per_track": 0.5136986301369864,
+     "never_matched_track_share": 0.033112582781456956,
+     "never_matched_frame_share": 0.005197544348612105,
+     "lead_in_share": 0.005536514632217242,
+     "trailing_share": 0.002259801890700915,
+     "internal_gap_share": 0.013596474709050507,
+     "tracks": 302,
+     "id_switches_per_100": 0.0,
+     "id_pairs": 25553,
+     "wearer_ap50": 0.9574798988129086,
+     "all_hand_ap50": 0.9574798988129086,
+     "small_ap50": null,
+     "partly_hidden_ap50": 0.9359248804101081,
+     "size_recall": {
+      "<4.5": null,
+      "4.5-8": 0.625,
+      "8-12": 0.9759896171317326,
+      "12-16": 0.9792767167817961,
+      "16-24": 0.9884393063583815,
+      ">=24": 0.9994321408290744
+     },
+     "size_boxes": {
+      "<4.5": 0,
+      "4.5-8": 16,
+      "8-12": 1541,
+      "12-16": 4922,
+      "16-24": 5882,
+      ">=24": 1761
+     },
+     "kp_reference_hands": 720,
+     "kp_coverage": 0.9,
+     "kp_recall@0.05": 0.36964285714285716,
+     "kp_recall@0.1": 0.5533068783068783,
+     "kp_recall@0.15": 0.6351190476190476,
+     "kp_recall@0.2": 0.6886904761904762,
+     "pck@0.05": 0.4107142857142857,
+     "pck@0.1": 0.6147854203409759,
+     "pck@0.15": 0.7056878306878307,
+     "pck@0.2": 0.7652116402116402,
+     "pck_corrected@0.05": 0.27511842433308403,
+     "pck_corrected@0.1": 0.46110695587135375,
+     "pck_corrected@0.15": 0.5618299675891298,
+     "pck_corrected@0.2": 0.6388681126901022,
+     "ci95": {
+      "wearer_recall": [
+       0.9553299280732169,
+       0.9851270947908641
+      ],
+      "precision": [
+       0.9594699815861902,
+       0.9802294038999853
+      ],
+      "side_accuracy": [
+       1.0,
+       1.0
+      ],
+      "unmatched_output_rate": [
+       0.054192111139943974,
+       0.19740366545457083
+      ],
+      "never_matched_track_share": [
+       0.009932955216051406,
+       0.06603844410448184
+      ],
+      "dropouts_per_track": [
+       0.3905109489051095,
+       0.647660389438361
+      ],
+      "kp_recall@0.1": [
+       0.4206727042349978,
+       0.7027542794643156
+      ],
+      "partly_hidden_recall": [
+       0.9415407912638143,
+       0.9797630015595095
+      ],
+      "owner_accuracy": [
+       1.0,
+       1.0
+      ],
+      "wearer_ap50": [
+       0.9312206387045068,
+       0.9673806729452781
+      ]
+     },
+     "sessions": 125,
+     "ranked": true
+    },
+    "condition=walking": {
+     "clips": 404,
+     "clips_missing": 0,
+     "frames": 40804,
+     "frames_missing": 0,
+     "wearer_boxes": 41872,
+     "other_boxes": 2134,
+     "wearer_recall": 0.8609333205961024,
+     "all_hand_recall": 0.8195473344543925,
+     "precision": 0.8703574100441634,
+     "partly_hidden_recall": 0.8664439720619496,
+     "small_recall": 0.6189664963089154,
+     "small_boxes": 1761,
+     "unmatched_per_100_frames": 13.165375943534947,
+     "fp_per_image_empty": 0.04972046216921357,
+     "empty_frames": 13415,
+     "fp_per_image_no_hands_window": 0.0168314186481432,
+     "no_hands_frames": 3743,
+     "unmatched_output_rate": 0.18540452765307097,
+     "one_wearer_frames": 10469,
+     "distractor_false_per_image": 0.06694955209806695,
+     "not_a_hand_boxes": 33,
+     "not_a_hand_hit_rate": 0.15151515151515152,
+     "side_accuracy": 0.9981691586451774,
+     "side_output_coverage": 1.0,
+     "others_output_share": 0.007497656982193065,
+     "side_error": 0.0018308413548225877,
+     "owner_accuracy": 0.9995563565784001,
+     "others_as_wearer": 0.007497656982193065,
+     "side_flips_per_100": 0.08507742045261188,
+     "flip_pairs": 35262,
+     "dropouts_per_track": 0.826530612244898,
+     "never_matched_track_share": 0.19008264462809918,
+     "never_matched_frame_share": 0.038975926633549866,
+     "lead_in_share": 0.020777607948032097,
+     "trailing_share": 0.021398547955674436,
+     "internal_gap_share": 0.057914596866641195,
+     "tracks": 968,
+     "id_switches_per_100": 0.09074152842761946,
+     "id_pairs": 35265,
+     "wearer_ap50": 0.8165345953684516,
+     "all_hand_ap50": 0.7702435016732166,
+     "small_ap50": 0.559443292125172,
+     "partly_hidden_ap50": 0.80796925595654,
+     "size_recall": {
+      "<4.5": 0.10734463276836158,
+      "4.5-8": 0.6269146608315098,
+      "8-12": 0.8749743379182919,
+      "12-16": 0.9669834111773232,
+      "16-24": 0.971007248187953,
+      ">=24": 0.8251533742331288
+     },
+     "size_boxes": {
+      "<4.5": 177,
+      "4.5-8": 1828,
+      "8-12": 4871,
+      "12-16": 6209,
+      "16-24": 4001,
+      ">=24": 326
+     },
+     "kp_reference_hands": 5528,
+     "kp_coverage": 0.7027858176555717,
+     "kp_recall@0.05": 0.18603990076493696,
+     "kp_recall@0.1": 0.34414409758114534,
+     "kp_recall@0.15": 0.438046998828475,
+     "kp_recall@0.2": 0.5013438081455448,
+     "pck@0.05": 0.2647177790034933,
+     "pck@0.1": 0.4896856039713183,
+     "pck@0.15": 0.6233008518722805,
+     "pck@0.2": 0.713366427652142,
+     "pck_corrected@0.05": 0.16513885508774775,
+     "pck_corrected@0.1": 0.36794570184689435,
+     "pck_corrected@0.15": 0.5144263270328007,
+     "pck_corrected@0.2": 0.6224818149860739,
+     "ci95": {
+      "wearer_recall": [
+       0.8288631220434776,
+       0.8883539089831056
+      ],
+      "precision": [
+       0.8458018484447459,
+       0.892430754397869
+      ],
+      "side_accuracy": [
+       0.9965653534591113,
+       0.9994540270428358
+      ],
+      "unmatched_output_rate": [
+       0.15433302154854325,
+       0.21639435522479067
+      ],
+      "others_output_share": [
+       0.0,
+       0.022674130728282026
+      ],
+      "never_matched_track_share": [
+       0.1488948857893673,
+       0.23406565778222066
+      ],
+      "dropouts_per_track": [
+       0.7293655306982761,
+       0.9344535958447577
+      ],
+      "kp_recall@0.1": [
+       0.26582785824267047,
+       0.4290754066629092
+      ],
+      "small_recall": [
+       0.4948029097428849,
+       0.7248759449116919
+      ],
+      "partly_hidden_recall": [
+       0.828359593473386,
+       0.8991637016401394
+      ],
+      "owner_accuracy": [
+       0.9986522863226015,
+       1.0
+      ],
+      "others_as_wearer": [
+       0.0,
+       0.022674130728282026
+      ],
+      "wearer_ap50": [
+       0.7580771691672697,
+       0.8285311673696254
+      ]
+     },
+     "sessions": 276,
+     "ranked": true
+    },
+    "condition=no_hands": {
+     "clips": 221,
+     "clips_missing": 0,
+     "frames": 22321,
+     "frames_missing": 0,
+     "wearer_boxes": 3669,
+     "other_boxes": 586,
+     "wearer_recall": 0.7219950940310711,
+     "all_hand_recall": 0.6289071680376028,
+     "precision": 0.6725307866298065,
+     "partly_hidden_recall": 0.5211038961038961,
+     "small_recall": 0.6565096952908587,
+     "small_boxes": 361,
+     "unmatched_per_100_frames": 5.837552080999955,
+     "fp_per_image_empty": 0.02026956430884965,
+     "empty_frames": 19142,
+     "fp_per_image_no_hands_window": 0.01947028220085133,
+     "no_hands_frames": 12686,
+     "unmatched_output_rate": 0.26659230340211937,
+     "one_wearer_frames": 1793,
+     "distractor_false_per_image": 0.052805280528052806,
+     "not_a_hand_boxes": 1,
+     "not_a_hand_hit_rate": 0.0,
+     "side_accuracy": 0.9992449981124952,
+     "side_output_coverage": 1.0,
+     "others_output_share": 0.04607508532423208,
+     "side_error": 0.0007550018875047693,
+     "owner_accuracy": 0.9899103139013453,
+     "others_as_wearer": 0.04607508532423208,
+     "side_flips_per_100": 0.0,
+     "flip_pairs": 2475,
+     "dropouts_per_track": 0.3620689655172414,
+     "never_matched_track_share": 0.30120481927710846,
+     "never_matched_frame_share": 0.13082583810302534,
+     "lead_in_share": 0.03733987462523849,
+     "trailing_share": 0.0485145816298719,
+     "internal_gap_share": 0.06132461161079313,
+     "tracks": 249,
+     "id_switches_per_100": 0.0,
+     "id_pairs": 2475,
+     "wearer_ap50": 0.6548633800305841,
+     "all_hand_ap50": 0.5661474693042772,
+     "small_ap50": 0.5889799880770236,
+     "partly_hidden_ap50": 0.4235135421870967,
+     "size_recall": {
+      "<4.5": 0.5333333333333333,
+      "4.5-8": 0.6565096952908587,
+      "8-12": 0.8466850828729282,
+      "12-16": 0.9689578713968958,
+      "16-24": 0.9523809523809523,
+      ">=24": 0.9696969696969697
+     },
+     "size_boxes": {
+      "<4.5": 15,
+      "4.5-8": 361,
+      "8-12": 724,
+      "12-16": 451,
+      "16-24": 252,
+      ">=24": 66
+     },
+     "kp_reference_hands": 814,
+     "kp_coverage": 0.6461916461916462,
+     "kp_recall@0.05": 0.13636363636363635,
+     "kp_recall@0.1": 0.25857025857025856,
+     "kp_recall@0.15": 0.33707733707733706,
+     "kp_recall@0.2": 0.39206739206739205,
+     "pck@0.05": 0.21102661596958175,
+     "pck@0.1": 0.4001448488140503,
+     "pck@0.15": 0.5216367915987687,
+     "pck@0.2": 0.6067354698533406,
+     "pck_corrected@0.05": 0.17322291235334714,
+     "pck_corrected@0.1": 0.35955831608005523,
+     "pck_corrected@0.15": 0.48740510697032435,
+     "pck_corrected@0.2": 0.5769496204278813,
+     "ci95": {
+      "wearer_recall": [
+       0.6457323499685058,
+       0.7868180790665337
+      ],
+      "precision": [
+       0.6064345065740528,
+       0.7338829834439371
+      ],
+      "side_accuracy": [
+       0.9979046596186031,
+       1.0
+      ],
+      "unmatched_output_rate": [
+       0.21124584363304078,
+       0.3272808295374311
+      ],
+      "others_output_share": [
+       0.0,
+       0.1459591417819266
+      ],
+      "never_matched_track_share": [
+       0.22379464285714287,
+       0.37607260726072606
+      ],
+      "dropouts_per_track": [
+       0.267320582989976,
+       0.472981981981982
+      ],
+      "kp_recall@0.1": [
+       0.18825939128641309,
+       0.34409260361811955
+      ],
+      "small_recall": [
+       0.4743992797630998,
+       0.8200516014234874
+      ],
+      "partly_hidden_recall": [
+       0.3507948699220765,
+       0.6784239649867125
+      ],
+      "owner_accuracy": [
+       0.9647944582482918,
+       1.0
+      ],
+      "others_as_wearer": [
+       0.0,
+       0.1459591417819266
+      ],
+      "wearer_ap50": [
+       0.5060923260259128,
+       0.6860124809727365
+      ]
+     },
+     "sessions": 117,
+     "ranked": true
+    },
+    "sublabel=edge_inout": {
+     "clips": 1077,
+     "clips_missing": 0,
+     "frames": 108777,
+     "frames_missing": 0,
+     "wearer_boxes": 140693,
+     "other_boxes": 19846,
+     "wearer_recall": 0.8583867001201196,
+     "all_hand_recall": 0.7567257800285289,
+     "precision": 0.8647348153209905,
+     "partly_hidden_recall": 0.8500089351309493,
+     "small_recall": 0.7478340173278614,
+     "small_boxes": 6579,
+     "unmatched_per_100_frames": 17.469685687231674,
+     "fp_per_image_empty": 0.07717487095555835,
+     "empty_frames": 15886,
+     "fp_per_image_no_hands_window": 0.020158387329013677,
+     "no_hands_frames": 1389,
+     "unmatched_output_rate": 0.20968852413869077,
+     "one_wearer_frames": 36311,
+     "distractor_false_per_image": 0.05343261598887161,
+     "not_a_hand_boxes": 203,
+     "not_a_hand_hit_rate": 0.0,
+     "side_accuracy": 0.9980292955973801,
+     "side_output_coverage": 1.0,
+     "others_output_share": 0.036027411065202054,
+     "side_error": 0.001970704402619927,
+     "owner_accuracy": 0.994114451285766,
+     "others_as_wearer": 0.036027411065202054,
+     "side_flips_per_100": 0.11679869997968718,
+     "flip_pairs": 118152,
+     "dropouts_per_track": 0.8832312404287902,
+     "never_matched_track_share": 0.149185667752443,
+     "never_matched_frame_share": 0.028736326611842805,
+     "lead_in_share": 0.024080800039802976,
+     "trailing_share": 0.025822180207970547,
+     "internal_gap_share": 0.06297399302026398,
+     "tracks": 3070,
+     "id_switches_per_100": 0.12102541533722082,
+     "id_pairs": 118157,
+     "wearer_ap50": 0.8058887304341578,
+     "all_hand_ap50": 0.7121315638885912,
+     "small_ap50": 0.6963147173620474,
+     "partly_hidden_ap50": 0.7785085449319921,
+     "size_recall": {
+      "<4.5": 0.24022346368715083,
+      "4.5-8": 0.747244563598451,
+      "8-12": 0.8920644216691069,
+      "12-16": 0.9373834850312535,
+      "16-24": 0.9645255725848114,
+      ">=24": 0.9751976015263014
+     },
+     "size_boxes": {
+      "<4.5": 358,
+      "4.5-8": 6714,
+      "8-12": 17075,
+      "12-16": 18238,
+      "16-24": 17421,
+      ">=24": 3669
+     },
+     "kp_reference_hands": 23428,
+     "kp_coverage": 0.7720676114051562,
+     "kp_recall@0.05": 0.23909119734627673,
+     "kp_recall@0.1": 0.41661178727936454,
+     "kp_recall@0.15": 0.5169130141385562,
+     "kp_recall@0.2": 0.5811381578412481,
+     "pck@0.05": 0.3096765021798193,
+     "pck@0.1": 0.5396053158105347,
+     "pck@0.15": 0.6695178071228491,
+     "pck@0.2": 0.752703713064173,
+     "pck_corrected@0.05": 0.2055158245634436,
+     "pck_corrected@0.1": 0.423177058097693,
+     "pck_corrected@0.15": 0.5727270965366204,
+     "pck_corrected@0.2": 0.6749617225807703,
+     "ci95": {
+      "wearer_recall": [
+       0.8451134850694692,
+       0.8729060387335543
+      ],
+      "precision": [
+       0.8535944327155406,
+       0.8752441885852015
+      ],
+      "side_accuracy": [
+       0.996972582402469,
+       0.9989308503922351
+      ],
+      "unmatched_output_rate": [
+       0.19377791331990574,
+       0.2265827609241802
+      ],
+      "others_output_share": [
+       0.017284756494783695,
+       0.05569454593582368
+      ],
+      "never_matched_track_share": [
+       0.13319367089387038,
+       0.16520481903046186
+      ],
+      "dropouts_per_track": [
+       0.8216244608835509,
+       0.9556446269086718
+      ],
+      "kp_recall@0.1": [
+       0.39359130169359824,
+       0.44055065912935526
+      ],
+      "small_recall": [
+       0.7004389638285798,
+       0.7940300479123669
+      ],
+      "partly_hidden_recall": [
+       0.8328743497973368,
+       0.8662723717593864
+      ],
+      "owner_accuracy": [
+       0.9897853006438366,
+       0.9974196648059114
+      ],
+      "others_as_wearer": [
+       0.017284756494783695,
+       0.05569454593582368
+      ],
+      "wearer_ap50": [
+       0.7672057484350848,
+       0.8031265084437199
+      ]
+     },
+     "sessions": 512,
+     "ranked": true
+    },
+    "condition=gloves": {
+     "clips": 202,
+     "clips_missing": 0,
+     "frames": 20402,
+     "frames_missing": 0,
+     "wearer_boxes": 37790,
+     "other_boxes": 476,
+     "wearer_recall": 0.7499867689865044,
+     "all_hand_recall": 0.7416244185438771,
+     "precision": 0.8298923850742776,
+     "partly_hidden_recall": 0.7036496350364964,
+     "small_recall": 0.0,
+     "small_boxes": 6,
+     "unmatched_per_100_frames": 28.511910597000295,
+     "fp_per_image_empty": 0.12195121951219512,
+     "empty_frames": 369,
+     "fp_per_image_no_hands_window": null,
+     "no_hands_frames": 0,
+     "unmatched_output_rate": 0.2620755619320899,
+     "one_wearer_frames": 2091,
+     "distractor_false_per_image": 0.12871287128712872,
+     "not_a_hand_boxes": 11,
+     "not_a_hand_hit_rate": 0.0,
+     "side_accuracy": 0.9994001834732905,
+     "side_output_coverage": 1.0,
+     "others_output_share": 0.07773109243697479,
+     "side_error": 0.0005998165267094846,
+     "owner_accuracy": 0.9986962190352021,
+     "others_as_wearer": 0.07773109243697479,
+     "side_flips_per_100": 0.0574341302318903,
+     "flip_pairs": 27858,
+     "dropouts_per_track": 1.6107660455486543,
+     "never_matched_track_share": 0.24883359253499224,
+     "never_matched_frame_share": 0.08335538502249272,
+     "lead_in_share": 0.03680867954485314,
+     "trailing_share": 0.051495104525006614,
+     "internal_gap_share": 0.07835406192114316,
+     "tracks": 643,
+     "id_switches_per_100": 0.06102157292077964,
+     "id_pairs": 27859,
+     "wearer_ap50": 0.7031423827341365,
+     "all_hand_ap50": 0.7021458929542979,
+     "small_ap50": 0.0,
+     "partly_hidden_ap50": 0.6037094275162196,
+     "size_recall": {
+      "<4.5": 0.0,
+      "4.5-8": 0.43843283582089554,
+      "8-12": 0.575187969924812,
+      "12-16": 0.7348475181829782,
+      "16-24": 0.8014725689144294,
+      ">=24": 0.842355336840319
+     },
+     "size_boxes": {
+      "<4.5": 4,
+      "4.5-8": 536,
+      "8-12": 3990,
+      "12-16": 7837,
+      "16-24": 11137,
+      ">=24": 5893
+     },
+     "kp_reference_hands": 7722,
+     "kp_coverage": 0.7492877492877493,
+     "kp_recall@0.05": 0.23748473748473747,
+     "kp_recall@0.1": 0.4344359344359344,
+     "kp_recall@0.15": 0.5408542075208742,
+     "kp_recall@0.2": 0.6065416065416065,
+     "pck@0.05": 0.3169473112438892,
+     "pck@0.1": 0.57979852846773,
+     "pck@0.15": 0.721824436653334,
+     "pck@0.2": 0.8094908893387981,
+     "pck_corrected@0.05": 0.2193768672641912,
+     "pck_corrected@0.1": 0.4639351259069569,
+     "pck_corrected@0.15": 0.6358758612279739,
+     "pck_corrected@0.2": 0.7506452858565534,
+     "ci95": {
+      "wearer_recall": [
+       0.6912984558401087,
+       0.8002000561559701
+      ],
+      "precision": [
+       0.7906456256019545,
+       0.8607724382345512
+      ],
+      "side_accuracy": [
+       0.9984505849099344,
+       1.0
+      ],
+      "unmatched_output_rate": [
+       0.18106618201662925,
+       0.3590900034444259
+      ],
+      "others_output_share": [
+       0.0,
+       0.22025453091684433
+      ],
+      "never_matched_track_share": [
+       0.18779045143311368,
+       0.3120212290502793
+      ],
+      "dropouts_per_track": [
+       1.3435546737213404,
+       1.9195694292875898
+      ],
+      "kp_recall@0.1": [
+       0.3653918474955112,
+       0.5041628586568668
+      ],
+      "small_recall": [
+       0.0,
+       0.0
+      ],
+      "partly_hidden_recall": [
+       0.5159865702479339,
+       0.8428537058535989
+      ],
+      "owner_accuracy": [
+       0.9957264542068582,
+       1.0
+      ],
+      "others_as_wearer": [
+       0.0,
+       0.22025453091684433
+      ],
+      "wearer_ap50": [
+       0.6269439881140346,
+       0.7455094368359998
+      ]
+     },
+     "sessions": 102,
+     "ranked": true
+    },
+    "condition=bystander": {
+     "clips": 751,
+     "clips_missing": 0,
+     "frames": 75851,
+     "frames_missing": 0,
+     "wearer_boxes": 90824,
+     "other_boxes": 54986,
+     "wearer_recall": 0.7886902140403418,
+     "all_hand_recall": 0.504396131952541,
+     "precision": 0.8282207207207207,
+     "partly_hidden_recall": 0.7707662588538313,
+     "small_recall": 0.7172908216206019,
+     "small_boxes": 10601,
+     "unmatched_per_100_frames": 20.11047975636445,
+     "fp_per_image_empty": 0.08178191489361702,
+     "empty_frames": 7520,
+     "fp_per_image_no_hands_window": 0.0028089887640449437,
+     "no_hands_frames": 356,
+     "unmatched_output_rate": 0.22115418974450599,
+     "one_wearer_frames": 27985,
+     "distractor_false_per_image": 0.08310831083108311,
+     "not_a_hand_boxes": 100,
+     "not_a_hand_hit_rate": 0.08,
+     "side_accuracy": 0.9937597721688631,
+     "side_output_coverage": 1.0,
+     "others_output_share": 0.034808860437202195,
+     "side_error": 0.006240227831136869,
+     "owner_accuracy": 0.9739754711337122,
+     "others_as_wearer": 0.034808860437202195,
+     "side_flips_per_100": 0.2043178213719299,
+     "flip_pairs": 69989,
+     "dropouts_per_track": 0.8349633251833741,
+     "never_matched_track_share": 0.14390371533228677,
+     "never_matched_frame_share": 0.056868228662027655,
+     "lead_in_share": 0.04275301682374703,
+     "trailing_share": 0.0426979652955166,
+     "internal_gap_share": 0.06899057517836694,
+     "tracks": 1911,
+     "id_switches_per_100": 0.21286930681753244,
+     "id_pairs": 69996,
+     "wearer_ap50": 0.7376362886016827,
+     "all_hand_ap50": 0.47652023690956413,
+     "small_ap50": 0.643903167648795,
+     "partly_hidden_ap50": 0.7082018474498117,
+     "size_recall": {
+      "<4.5": 0.19954128440366972,
+      "4.5-8": 0.7174630100838753,
+      "8-12": 0.8542294207693447,
+      "12-16": 0.9139497980380843,
+      "16-24": 0.9364603626554773,
+      ">=24": 0.9273827534039334
+     },
+     "size_boxes": {
+      "<4.5": 436,
+      "4.5-8": 10611,
+      "8-12": 20251,
+      "12-16": 13864,
+      "16-24": 6673,
+      ">=24": 661
+     },
+     "kp_reference_hands": 28206,
+     "kp_coverage": 0.7340636743955187,
+     "kp_recall@0.05": 0.24409868889766784,
+     "kp_recall@0.1": 0.4143360244189855,
+     "kp_recall@0.15": 0.5046528431978337,
+     "kp_recall@0.2": 0.561932111708755,
+     "pck@0.05": 0.3325306746702545,
+     "pck@0.1": 0.56444153126114,
+     "pck@0.15": 0.6874782948678143,
+     "pck@0.2": 0.7655086763031704,
+     "pck_corrected@0.05": 0.22119023047815617,
+     "pck_corrected@0.1": 0.44639376218323584,
+     "pck_corrected@0.15": 0.5913312693498453,
+     "pck_corrected@0.2": 0.6891848357276634,
+     "ci95": {
+      "wearer_recall": [
+       0.7633524356505476,
+       0.8132793450173905
+      ],
+      "precision": [
+       0.808874805307026,
+       0.8466755339026104
+      ],
+      "side_accuracy": [
+       0.9903567318673381,
+       0.9964221613237694
+      ],
+      "unmatched_output_rate": [
+       0.19608647687687525,
+       0.24677450469771417
+      ],
+      "others_output_share": [
+       0.021877872014170466,
+       0.050028552403052706
+      ],
+      "never_matched_track_share": [
+       0.12102010736548889,
+       0.16484554093682763
+      ],
+      "dropouts_per_track": [
+       0.7301276534710269,
+       0.9545384576176155
+      ],
+      "kp_recall@0.1": [
+       0.3834324411008896,
+       0.4458496939314057
+      ],
+      "small_recall": [
+       0.6754587204127075,
+       0.7641550557653995
+      ],
+      "partly_hidden_recall": [
+       0.7334675265071221,
+       0.8074634560802665
+      ],
+      "owner_accuracy": [
+       0.9625059636897897,
+       0.984442688674259
+      ],
+      "others_as_wearer": [
+       0.021877872014170466,
+       0.050028552403052706
+      ],
+      "wearer_ap50": [
+       0.6839790414346583,
+       0.7487683207017121
+      ]
+     },
+     "sessions": 164,
+     "ranked": true
+    },
+    "condition=one_wearer_hand": {
+     "clips": 347,
+     "clips_missing": 0,
+     "frames": 35047,
+     "frames_missing": 0,
+     "wearer_boxes": 34049,
+     "other_boxes": 10137,
+     "wearer_recall": 0.8980293106992864,
+     "all_hand_recall": 0.6987281039243199,
+     "precision": 0.8976043726014653,
+     "partly_hidden_recall": 0.8618923449431924,
+     "small_recall": 0.9117748026089941,
+     "small_boxes": 2913,
+     "unmatched_per_100_frames": 10.049362284931663,
+     "fp_per_image_empty": 0.06672158154859967,
+     "empty_frames": 2428,
+     "fp_per_image_no_hands_window": 0.01818181818181818,
+     "no_hands_frames": 275,
+     "unmatched_output_rate": 0.08159831756046267,
+     "one_wearer_frames": 28530,
+     "distractor_false_per_image": 0.06105610561056106,
+     "not_a_hand_boxes": 44,
+     "not_a_hand_hit_rate": 0.0,
+     "side_accuracy": 0.9949635346829316,
+     "side_output_coverage": 1.0,
+     "others_output_share": 0.02929860905593371,
+     "side_error": 0.0050364653170683615,
+     "owner_accuracy": 0.9903802552309386,
+     "others_as_wearer": 0.02929860905593371,
+     "side_flips_per_100": 0.06331855900289933,
+     "flip_pairs": 30007,
+     "dropouts_per_track": 0.46045694200351495,
+     "never_matched_track_share": 0.13657056145675264,
+     "never_matched_frame_share": 0.03421539545948486,
+     "lead_in_share": 0.01917824312020911,
+     "trailing_share": 0.01950130693999824,
+     "internal_gap_share": 0.029075743781021467,
+     "tracks": 659,
+     "id_switches_per_100": 0.06664889362836576,
+     "id_pairs": 30008,
+     "wearer_ap50": 0.8689429251015095,
+     "all_hand_ap50": 0.6759853917108534,
+     "small_ap50": 0.8921041587715741,
+     "partly_hidden_ap50": 0.8309466774129962,
+     "size_recall": {
+      "<4.5": 0.6779661016949152,
+      "4.5-8": 0.9085324232081912,
+      "8-12": 0.95662100456621,
+      "12-16": 0.9617858494135452,
+      "16-24": 0.9713337356668679,
+      ">=24": 0.9834123222748815
+     },
+     "size_boxes": {
+      "<4.5": 59,
+      "4.5-8": 2930,
+      "8-12": 5694,
+      "12-16": 5286,
+      "16-24": 3314,
+      ">=24": 844
+     },
+     "kp_reference_hands": 7440,
+     "kp_coverage": 0.8349462365591398,
+     "kp_recall@0.05": 0.34858550947260625,
+     "kp_recall@0.1": 0.5416090629800308,
+     "kp_recall@0.15": 0.6335061443932412,
+     "kp_recall@0.2": 0.6853814644137225,
+     "pck@0.05": 0.41749455738509184,
+     "pck@0.1": 0.6486753748505197,
+     "pck@0.15": 0.7587388464722656,
+     "pck@0.2": 0.8208689786281544,
+     "pck_corrected@0.05": 0.2701094583216391,
+     "pck_corrected@0.1": 0.5116849097202731,
+     "pck_corrected@0.15": 0.6555898587332772,
+     "pck_corrected@0.2": 0.7438862381887922,
+     "ci95": {
+      "wearer_recall": [
+       0.8718065721797795,
+       0.9216914080218411
+      ],
+      "precision": [
+       0.878808189096011,
+       0.9127215534163674
+      ],
+      "side_accuracy": [
+       0.9889469439858255,
+       0.9995393742571206
+      ],
+      "unmatched_output_rate": [
+       0.06661133946351411,
+       0.10048876159144701
+      ],
+      "others_output_share": [
+       0.01001298609452295,
+       0.04980785359125223
+      ],
+      "never_matched_track_share": [
+       0.09941074059193786,
+       0.1725229236870458
+      ],
+      "dropouts_per_track": [
+       0.3806143263757116,
+       0.5502508249075292
+      ],
+      "kp_recall@0.1": [
+       0.48265948668264624,
+       0.6003059473537211
+      ],
+      "small_recall": [
+       0.8574739270591377,
+       0.9538525963149079
+      ],
+      "partly_hidden_recall": [
+       0.8232157206266328,
+       0.8993074285986126
+      ],
+      "owner_accuracy": [
+       0.9825354935019,
+       0.9971617307865368
+      ],
+      "others_as_wearer": [
+       0.01001298609452295,
+       0.04980785359125223
+      ],
+      "wearer_ap50": [
+       0.8251314657725344,
+       0.8835394866220657
+      ]
+     },
+     "sessions": 173,
+     "ranked": true
+    },
+    "condition=distractor": {
+     "clips": 210,
+     "clips_missing": 0,
+     "frames": 21210,
+     "frames_missing": 0,
+     "wearer_boxes": 27121,
+     "other_boxes": 1600,
+     "wearer_recall": 0.8570849157479444,
+     "all_hand_recall": 0.8102781936562098,
+     "precision": 0.8898065305498203,
+     "partly_hidden_recall": 0.868065362114182,
+     "small_recall": 0.5562356541698547,
+     "small_boxes": 1307,
+     "unmatched_per_100_frames": 13.587930221593588,
+     "fp_per_image_empty": 0.054972513743128434,
+     "empty_frames": 4002,
+     "fp_per_image_no_hands_window": 0.024834437086092714,
+     "no_hands_frames": 604,
+     "unmatched_output_rate": 0.15984107579462103,
+     "one_wearer_frames": 6544,
+     "distractor_false_per_image": 0.045073078736445074,
+     "not_a_hand_boxes": 413,
+     "not_a_hand_hit_rate": 0.021791767554479417,
+     "side_accuracy": 0.998881479888148,
+     "side_output_coverage": 1.0,
+     "others_output_share": 0.016875,
+     "side_error": 0.0011185201118519839,
+     "owner_accuracy": 0.9988398074939842,
+     "others_as_wearer": 0.016875,
+     "side_flips_per_100": 0.017558491725560774,
+     "flip_pairs": 22781,
+     "dropouts_per_track": 0.8401727861771058,
+     "never_matched_track_share": 0.17025089605734767,
+     "never_matched_frame_share": 0.04207072010619078,
+     "lead_in_share": 0.02131189852881531,
+     "trailing_share": 0.028096309133144058,
+     "internal_gap_share": 0.05143615648390546,
+     "tracks": 558,
+     "id_switches_per_100": 0.02194715125976648,
+     "id_pairs": 22782,
+     "wearer_ap50": 0.8220719224606026,
+     "all_hand_ap50": 0.7833445602996434,
+     "small_ap50": 0.4832969577313586,
+     "partly_hidden_ap50": 0.8179655011440303,
+     "size_recall": {
+      "<4.5": 0.04,
+      "4.5-8": 0.5720555961960497,
+      "8-12": 0.850581568744408,
+      "12-16": 0.9579295674781375,
+      "16-24": 0.9680232558139535,
+      ">=24": 0.9677966101694915
+     },
+     "size_boxes": {
+      "<4.5": 100,
+      "4.5-8": 1367,
+      "8-12": 3353,
+      "12-16": 4231,
+      "16-24": 4128,
+      ">=24": 590
+     },
+     "kp_reference_hands": 3966,
+     "kp_coverage": 0.7357539082198689,
+     "kp_recall@0.05": 0.21055159330499723,
+     "kp_recall@0.1": 0.3830535744302764,
+     "kp_recall@0.15": 0.4800446653699301,
+     "kp_recall@0.2": 0.5424200946137406,
+     "pck@0.05": 0.2861712196873266,
+     "pck@0.1": 0.5206273050687032,
+     "pck@0.15": 0.6524527562910016,
+     "pck@0.2": 0.7372303273605535,
+     "pck_corrected@0.05": 0.21199522654656042,
+     "pck_corrected@0.1": 0.4305731993686723,
+     "pck_corrected@0.15": 0.5698502521461293,
+     "pck_corrected@0.2": 0.6663202063363745,
+     "ci95": {
+      "wearer_recall": [
+       0.8222644574015124,
+       0.8916943241542339
+      ],
+      "precision": [
+       0.8684078617734952,
+       0.9120921284201734
+      ],
+      "side_accuracy": [
+       0.9972955886838636,
+       1.0
+      ],
+      "unmatched_output_rate": [
+       0.1265686889756418,
+       0.1953626300649777
+      ],
+      "others_output_share": [
+       0.0,
+       0.04083296650893217
+      ],
+      "never_matched_track_share": [
+       0.12589493202343346,
+       0.21323836352722905
+      ],
+      "dropouts_per_track": [
+       0.7103856480351477,
+       0.9696655701754385
+      ],
+      "kp_recall@0.1": [
+       0.3131815570406974,
+       0.45919464980091684
+      ],
+      "small_recall": [
+       0.4028671304329199,
+       0.72136875580599
+      ],
+      "partly_hidden_recall": [
+       0.8358092206039349,
+       0.9011992660687151
+      ],
+      "owner_accuracy": [
+       0.9970521790357202,
+       1.0
+      ],
+      "others_as_wearer": [
+       0.0,
+       0.04083296650893217
+      ],
+      "wearer_ap50": [
+       0.757536910166439,
+       0.8419643342979571
+      ]
+     },
+     "sessions": 168,
+     "ranked": true
+    },
+    "condition=crossing": {
+     "clips": 295,
+     "clips_missing": 0,
+     "frames": 29795,
+     "frames_missing": 0,
+     "wearer_boxes": 57304,
+     "other_boxes": 2035,
+     "wearer_recall": 0.9038112522686026,
+     "all_hand_recall": 0.8758657880988895,
+     "precision": 0.9278573213839397,
+     "partly_hidden_recall": 0.8845007804001325,
+     "small_recall": 0.8097145718577867,
+     "small_boxes": 1997,
+     "unmatched_per_100_frames": 13.562678301728479,
+     "fp_per_image_empty": 0.10471204188481675,
+     "empty_frames": 191,
+     "fp_per_image_no_hands_window": null,
+     "no_hands_frames": 0,
+     "unmatched_output_rate": 0.3050351288056206,
+     "one_wearer_frames": 1708,
+     "distractor_false_per_image": 0.07072135785007072,
+     "not_a_hand_boxes": 8,
+     "not_a_hand_hit_rate": 0.625,
+     "side_accuracy": 0.9939179796107507,
+     "side_output_coverage": 1.0,
+     "others_output_share": 0.08894348894348894,
+     "side_error": 0.006082020389249321,
+     "owner_accuracy": 0.9965174225078406,
+     "others_as_wearer": 0.08894348894348894,
+     "side_flips_per_100": 0.4050246536745715,
+     "flip_pairs": 51108,
+     "dropouts_per_track": 1.1686217008797655,
+     "never_matched_track_share": 0.0644718792866941,
+     "never_matched_frame_share": 0.016002373307273488,
+     "lead_in_share": 0.0177300013960631,
+     "trailing_share": 0.009824794080692447,
+     "internal_gap_share": 0.05263157894736842,
+     "tracks": 729,
+     "id_switches_per_100": 0.40892193308550184,
+     "id_pairs": 51110,
+     "wearer_ap50": 0.8742444121021892,
+     "all_hand_ap50": 0.8456042558736037,
+     "small_ap50": 0.7546228221459753,
+     "partly_hidden_ap50": 0.8369740493319658,
+     "size_recall": {
+      "<4.5": 0.5888888888888889,
+      "4.5-8": 0.8058589870903674,
+      "8-12": 0.8810852713178294,
+      "12-16": 0.9251668255481411,
+      "16-24": 0.9755813953488373,
+      ">=24": 0.9820496083550914
+     },
+     "size_boxes": {
+      "<4.5": 90,
+      "4.5-8": 2014,
+      "8-12": 6450,
+      "12-16": 8392,
+      "16-24": 11180,
+      ">=24": 3064
+     },
+     "kp_reference_hands": 9137,
+     "kp_coverage": 0.8513735361716099,
+     "kp_recall@0.05": 0.34459575665660813,
+     "kp_recall@0.1": 0.5563824741891941,
+     "kp_recall@0.15": 0.654492200732761,
+     "kp_recall@0.2": 0.7113723896037566,
+     "pck@0.05": 0.4047527225313573,
+     "pck@0.1": 0.6535115910356943,
+     "pck@0.15": 0.7687485844061239,
+     "pck@0.2": 0.8355584938693308,
+     "pck_corrected@0.05": 0.30561818865088314,
+     "pck_corrected@0.1": 0.5443442314919203,
+     "pck_corrected@0.15": 0.6790545981639555,
+     "pck_corrected@0.2": 0.7627771514468245,
+     "ci95": {
+      "wearer_recall": [
+       0.8861032123780092,
+       0.92130702049089
+      ],
+      "precision": [
+       0.9162338449979176,
+       0.9394888022367472
+      ],
+      "side_accuracy": [
+       0.9907030520087527,
+       0.9966248497653029
+      ],
+      "unmatched_output_rate": [
+       0.23230769810705756,
+       0.3979418915343658
+      ],
+      "others_output_share": [
+       0.0,
+       0.2249987381794121
+      ],
+      "never_matched_track_share": [
+       0.043787686448746435,
+       0.08684933681388458
+      ],
+      "dropouts_per_track": [
+       1.0346990657703885,
+       1.3241497093023256
+      ],
+      "kp_recall@0.1": [
+       0.5050456831219358,
+       0.6067923458199342
+      ],
+      "small_recall": [
+       0.6888037790697675,
+       0.9069226757578852
+      ],
+      "partly_hidden_recall": [
+       0.8611986849647177,
+       0.9083216536678712
+      ],
+      "owner_accuracy": [
+       0.9918304806390515,
+       1.0
+      ],
+      "others_as_wearer": [
+       0.0,
+       0.2249987381794121
+      ],
+      "wearer_ap50": [
+       0.8322132735556766,
+       0.8807207772834271
+      ]
+     },
+     "sessions": 236,
+     "ranked": true
+    },
+    "sublabel=low_light": {
+     "clips": 184,
+     "clips_missing": 0,
+     "frames": 18584,
+     "frames_missing": 0,
+     "wearer_boxes": 31379,
+     "other_boxes": 170,
+     "wearer_recall": 0.8712833423627266,
+     "all_hand_recall": 0.8670322355700656,
+     "precision": 0.9214444519302027,
+     "partly_hidden_recall": 0.85708648989899,
+     "small_recall": 0.7315233785822021,
+     "small_boxes": 663,
+     "unmatched_per_100_frames": 12.54842875591907,
+     "fp_per_image_empty": 0.13590449954086317,
+     "empty_frames": 1089,
+     "fp_per_image_no_hands_window": null,
+     "no_hands_frames": 0,
+     "unmatched_output_rate": 0.15568181818181817,
+     "one_wearer_frames": 3520,
+     "distractor_false_per_image": 0.05850585058505851,
+     "not_a_hand_boxes": 79,
+     "not_a_hand_hit_rate": 0.0,
+     "side_accuracy": 0.9998536942209217,
+     "side_output_coverage": 1.0,
+     "others_output_share": 0.08235294117647059,
+     "side_error": 0.0001463057790782596,
+     "owner_accuracy": 0.999488191854939,
+     "others_as_wearer": 0.08235294117647059,
+     "side_flips_per_100": 0.022296544035674472,
+     "flip_pairs": 26910,
+     "dropouts_per_track": 0.9953488372093023,
+     "never_matched_track_share": 0.14,
+     "never_matched_frame_share": 0.027789285828101598,
+     "lead_in_share": 0.024857388699448677,
+     "trailing_share": 0.02202109691194748,
+     "internal_gap_share": 0.054048886197775585,
+     "tracks": 500,
+     "id_switches_per_100": 0.022296544035674472,
+     "id_pairs": 26910,
+     "wearer_ap50": 0.8466555712482492,
+     "all_hand_ap50": 0.8372692829415557,
+     "small_ap50": 0.6717665517803225,
+     "partly_hidden_ap50": 0.8110594100381082,
+     "size_recall": {
+      "<4.5": 0.5,
+      "4.5-8": 0.7223837209302325,
+      "8-12": 0.8080357142857143,
+      "12-16": 0.9172300758041385,
+      "16-24": 0.9162868429048922,
+      ">=24": 0.969258589511754
+     },
+     "size_boxes": {
+      "<4.5": 4,
+      "4.5-8": 688,
+      "8-12": 2464,
+      "12-16": 4881,
+      "16-24": 6582,
+      ">=24": 1659
+     },
+     "kp_reference_hands": 3276,
+     "kp_coverage": 0.7619047619047619,
+     "kp_recall@0.05": 0.1958834815977673,
+     "kp_recall@0.1": 0.3730013372870516,
+     "kp_recall@0.15": 0.48767370195941623,
+     "kp_recall@0.2": 0.5617187045758474,
+     "pck@0.05": 0.25709706959706957,
+     "pck@0.1": 0.48956425518925517,
+     "pck@0.15": 0.6400717338217338,
+     "pck@0.2": 0.7372557997557998,
+     "pck_corrected@0.05": 0.18834688346883469,
+     "pck_corrected@0.1": 0.416182733255904,
+     "pck_corrected@0.15": 0.5781552458381727,
+     "pck_corrected@0.2": 0.6875725900116144,
+     "ci95": {
+      "wearer_recall": [
+       0.8341833874276438,
+       0.9021508891452272
+      ],
+      "precision": [
+       0.8995392179206091,
+       0.9409580354179521
+      ],
+      "side_accuracy": [
+       0.9995306920078318,
+       1.0
+      ],
+      "unmatched_output_rate": [
+       0.11408444586922575,
+       0.20641830869250122
+      ],
+      "others_output_share": [
+       0.0,
+       0.18717413101604277
+      ],
+      "never_matched_track_share": [
+       0.09596426693569417,
+       0.18606020390967307
+      ],
+      "dropouts_per_track": [
+       0.779578212131558,
+       1.2227228645421349
+      ],
+      "kp_recall@0.1": [
+       0.3078987727094781,
+       0.4477201466767608
+      ],
+      "small_recall": [
+       0.6114801018621213,
+       0.8377380121677315
+      ],
+      "partly_hidden_recall": [
+       0.8071624826930994,
+       0.9009416129527428
+      ],
+      "owner_accuracy": [
+       0.9982319385288562,
+       1.0
+      ],
+      "others_as_wearer": [
+       0.0,
+       0.18717413101604277
+      ],
+      "wearer_ap50": [
+       0.7817508140660017,
+       0.8651109428427898
+      ]
+     },
+     "sessions": 111,
+     "ranked": true
+    },
+    "sublabel=low_res": {
+     "clips": 30,
+     "clips_missing": 0,
+     "frames": 3030,
+     "frames_missing": 0,
+     "wearer_boxes": 4892,
+     "other_boxes": 563,
+     "wearer_recall": 0.6762060506950123,
+     "all_hand_recall": 0.611365719523373,
+     "precision": 0.8370983935742972,
+     "partly_hidden_recall": 0.7132003798670465,
+     "small_recall": 0.40492957746478875,
+     "small_boxes": 284,
+     "unmatched_per_100_frames": 21.419141914191417,
+     "fp_per_image_empty": 0.03482587064676617,
+     "empty_frames": 201,
+     "fp_per_image_no_hands_window": null,
+     "no_hands_frames": 0,
+     "unmatched_output_rate": 0.26874115983026875,
+     "one_wearer_frames": 707,
+     "distractor_false_per_image": 0.0,
+     "not_a_hand_boxes": 0,
+     "not_a_hand_hit_rate": null,
+     "side_accuracy": 0.9987908101571947,
+     "side_output_coverage": 1.0,
+     "others_output_share": 0.047957371225577264,
+     "side_error": 0.0012091898428052694,
+     "owner_accuracy": 0.991904047976012,
+     "others_as_wearer": 0.047957371225577264,
+     "side_flips_per_100": 0.18604651162790697,
+     "flip_pairs": 3225,
+     "dropouts_per_track": 1.2771084337349397,
+     "never_matched_track_share": 0.23148148148148148,
+     "never_matched_frame_share": 0.11120196238757155,
+     "lead_in_share": 0.0678659035159444,
+     "trailing_share": 0.07440719542109567,
+     "internal_gap_share": 0.07031888798037612,
+     "tracks": 108,
+     "id_switches_per_100": 0.18604651162790697,
+     "id_pairs": 3225,
+     "wearer_ap50": 0.6454551510483452,
+     "all_hand_ap50": 0.5877600224816791,
+     "small_ap50": 0.35752599829677006,
+     "partly_hidden_ap50": 0.6753299429189049,
+     "size_recall": {
+      "<4.5": 0.009523809523809525,
+      "4.5-8": 0.40492957746478875,
+      "8-12": 0.5243445692883895,
+      "12-16": 0.8321167883211679,
+      "16-24": 0.8811544991511036,
+      ">=24": 0.9901960784313726
+     },
+     "size_boxes": {
+      "<4.5": 105,
+      "4.5-8": 284,
+      "8-12": 534,
+      "12-16": 685,
+      "16-24": 589,
+      ">=24": 102
+     },
+     "kp_reference_hands": 1529,
+     "kp_coverage": 0.5873119686069327,
+     "kp_recall@0.05": 0.13195677224454203,
+     "kp_recall@0.1": 0.25749789778566756,
+     "kp_recall@0.15": 0.341430751502694,
+     "kp_recall@0.2": 0.3998567379862344,
+     "pck@0.05": 0.22467918124933714,
+     "pck@0.1": 0.438434616608336,
+     "pck@0.15": 0.5813447873581504,
+     "pck@0.2": 0.6808251140099693,
+     "pck_corrected@0.05": 0.15233736515201046,
+     "pck_corrected@0.1": 0.35120409719952056,
+     "pck_corrected@0.15": 0.5055028876539174,
+     "pck_corrected@0.2": 0.6211180124223602,
+     "ci95": {
+      "wearer_recall": [
+       0.577948378273457,
+       0.7711696598726411
+      ],
+      "precision": [
+       0.7822097375907346,
+       0.8849613735514145
+      ],
+      "side_accuracy": [
+       0.9959320307329285,
+       1.0
+      ],
+      "unmatched_output_rate": [
+       0.1662856847025412,
+       0.3908837991718426
+      ],
+      "others_output_share": [
+       0.0,
+       0.14542225864836247
+      ],
+      "never_matched_track_share": [
+       0.12263669618790912,
+       0.3750309405940594
+      ],
+      "dropouts_per_track": [
+       0.847806905370844,
+       1.8261894995898276
+      ],
+      "kp_recall@0.1": [
+       0.17713963448648556,
+       0.33058822445455305
+      ],
+      "small_recall": [
+       0.1541347443018579,
+       0.559006288894843
+      ],
+      "partly_hidden_recall": [
+       0.5553868157787332,
+       0.8429461755724947
+      ],
+      "owner_accuracy": [
+       0.9775969369369369,
+       1.0
+      ],
+      "others_as_wearer": [
+       0.0,
+       0.14542225864836247
+      ],
+      "wearer_ap50": [
+       0.5277057286541044,
+       0.7224387528875211
+      ]
+     },
+     "sessions": 27,
+     "ranked": false
+    },
+    "condition=fast_motion": {
+     "clips": 203,
+     "clips_missing": 0,
+     "frames": 20503,
+     "frames_missing": 0,
+     "wearer_boxes": 30104,
+     "other_boxes": 6314,
+     "wearer_recall": 0.8675923465320223,
+     "all_hand_recall": 0.7217584710857269,
+     "precision": 0.8968847033132016,
+     "partly_hidden_recall": 0.8745377707342842,
+     "small_recall": 0.7647679324894515,
+     "small_boxes": 2844,
+     "unmatched_per_100_frames": 14.739306442959567,
+     "fp_per_image_empty": 0.09272581934452438,
+     "empty_frames": 1251,
+     "fp_per_image_no_hands_window": null,
+     "no_hands_frames": 0,
+     "unmatched_output_rate": 0.15674026728646137,
+     "one_wearer_frames": 6884,
+     "distractor_false_per_image": 0.023402340234023402,
+     "not_a_hand_boxes": 29,
+     "not_a_hand_hit_rate": 0.0,
+     "side_accuracy": 0.9982770503101309,
+     "side_output_coverage": 1.0,
+     "others_output_share": 0.02644916059550206,
+     "side_error": 0.00172294968986908,
+     "owner_accuracy": 0.9936465664827848,
+     "others_as_wearer": 0.02644916059550206,
+     "side_flips_per_100": 0.09377564177704842,
+     "flip_pairs": 25593,
+     "dropouts_per_track": 0.814176245210728,
+     "never_matched_track_share": 0.11973018549747048,
+     "never_matched_frame_share": 0.02710603242094074,
+     "lead_in_share": 0.02358490566037736,
+     "trailing_share": 0.03129152272123306,
+     "internal_gap_share": 0.05042519266542652,
+     "tracks": 593,
+     "id_switches_per_100": 0.10548523206751055,
+     "id_pairs": 25596,
+     "wearer_ap50": 0.8321185057807196,
+     "all_hand_ap50": 0.6980463872010805,
+     "small_ap50": 0.7041592541877744,
+     "partly_hidden_ap50": 0.836441561197246,
+     "size_recall": {
+      "<4.5": 0.27941176470588236,
+      "4.5-8": 0.7645015630427232,
+      "8-12": 0.878436797509943,
+      "12-16": 0.9474528680304853,
+      "16-24": 0.9746004566210046,
+      ">=24": 0.991044776119403
+     },
+     "size_boxes": {
+      "<4.5": 204,
+      "4.5-8": 2879,
+      "8-12": 5783,
+      "12-16": 4986,
+      "16-24": 3504,
+      ">=24": 670
+     },
+     "kp_reference_hands": 5212,
+     "kp_coverage": 0.7688027628549501,
+     "kp_recall@0.05": 0.2526678361290794,
+     "kp_recall@0.1": 0.4365475276833681,
+     "kp_recall@0.15": 0.5345905054270365,
+     "kp_recall@0.2": 0.5986185725249424,
+     "pck@0.05": 0.32865105113670123,
+     "pck@0.1": 0.5678277300438518,
+     "pck@0.15": 0.6953545580947628,
+     "pck@0.2": 0.7786373845769903,
+     "pck_corrected@0.05": 0.21754908103592313,
+     "pck_corrected@0.1": 0.45248538011695905,
+     "pck_corrected@0.15": 0.6015559732664996,
+     "pck_corrected@0.2": 0.7085160818713451,
+     "ci95": {
+      "wearer_recall": [
+       0.837853807001986,
+       0.8939221971808606
+      ],
+      "precision": [
+       0.8771311152369634,
+       0.914921457323283
+      ],
+      "side_accuracy": [
+       0.9967171173409898,
+       0.9995204216705257
+      ],
+      "unmatched_output_rate": [
+       0.12391429822561177,
+       0.1903976719494184
+      ],
+      "others_output_share": [
+       0.007296273181768714,
+       0.05245606958137651
+      ],
+      "never_matched_track_share": [
+       0.08639909090909091,
+       0.15560239491691105
+      ],
+      "dropouts_per_track": [
+       0.6824160244292569,
+       0.9614765666702253
+      ],
+      "kp_recall@0.1": [
+       0.38671446126837833,
+       0.49703507050470724
+      ],
+      "small_recall": [
+       0.6534925818421954,
+       0.8569497056985959
+      ],
+      "partly_hidden_recall": [
+       0.8343381436232301,
+       0.9080080644785965
+      ],
+      "owner_accuracy": [
+       0.9877285130642112,
+       0.9984873175324365
+      ],
+      "others_as_wearer": [
+       0.007296273181768714,
+       0.05245606958137651
+      ],
+      "wearer_ap50": [
+       0.7779148099632205,
+       0.8493700142113234
+      ]
+     },
+     "sessions": 131,
+     "ranked": true
+    },
+    "sublabel=fast_head": {
+     "clips": 198,
+     "clips_missing": 0,
+     "frames": 19998,
+     "frames_missing": 0,
+     "wearer_boxes": 29371,
+     "other_boxes": 6268,
+     "wearer_recall": 0.8703483027476082,
+     "all_hand_recall": 0.7219618956760852,
+     "precision": 0.8964844430507648,
+     "partly_hidden_recall": 0.8776404942208051,
+     "small_recall": 0.7499041043344841,
+     "small_boxes": 2607,
+     "unmatched_per_100_frames": 14.856485648564856,
+     "fp_per_image_empty": 0.09477124183006536,
+     "empty_frames": 1224,
+     "fp_per_image_no_hands_window": null,
+     "no_hands_frames": 0,
+     "unmatched_output_rate": 0.15893445076324453,
+     "one_wearer_frames": 6682,
+     "distractor_false_per_image": 0.02574257425742574,
+     "not_a_hand_boxes": 29,
+     "not_a_hand_hit_rate": 0.0,
+     "side_accuracy": 0.9982396432343622,
+     "side_output_coverage": 1.0,
+     "others_output_share": 0.026643267389917038,
+     "side_error": 0.0017603567656377939,
+     "owner_accuracy": 0.9935095219588029,
+     "others_as_wearer": 0.026643267389917038,
+     "side_flips_per_100": 0.09578544061302682,
+     "flip_pairs": 25056,
+     "dropouts_per_track": 0.8134920634920635,
+     "never_matched_track_share": 0.11733800350262696,
+     "never_matched_frame_share": 0.026931326818971094,
+     "lead_in_share": 0.02274352252221579,
+     "trailing_share": 0.029723196350141295,
+     "internal_gap_share": 0.050253651561063636,
+     "tracks": 571,
+     "id_switches_per_100": 0.10774572010056267,
+     "id_pairs": 25059,
+     "wearer_ap50": 0.8414207427111744,
+     "all_hand_ap50": 0.6981534664639722,
+     "small_ap50": 0.6909214878211442,
+     "partly_hidden_ap50": 0.8369299382319484,
+     "size_recall": {
+      "<4.5": 0.2639593908629442,
+      "4.5-8": 0.7498107494322483,
+      "8-12": 0.882510251381708,
+      "12-16": 0.9517508143322475,
+      "16-24": 0.9742028985507246,
+      ">=24": 0.9909502262443439
+     },
+     "size_boxes": {
+      "<4.5": 197,
+      "4.5-8": 2642,
+      "8-12": 5609,
+      "12-16": 4912,
+      "16-24": 3450,
+      ">=24": 663
+     },
+     "kp_reference_hands": 5098,
+     "kp_coverage": 0.7728520988622989,
+     "kp_recall@0.05": 0.2556838349305984,
+     "kp_recall@0.1": 0.4411440527564498,
+     "kp_recall@0.15": 0.5398288778045546,
+     "kp_recall@0.2": 0.6039249752470623,
+     "pck@0.05": 0.33083152042542907,
+     "pck@0.1": 0.5708000966884216,
+     "pck@0.15": 0.6984892434131013,
+     "pck@0.2": 0.7814237370074933,
+     "pck_corrected@0.05": 0.2180409518539015,
+     "pck_corrected@0.1": 0.4527894168181938,
+     "pck_corrected@0.15": 0.6022346957598756,
+     "pck_corrected@0.2": 0.7089097952407305,
+     "ci95": {
+      "wearer_recall": [
+       0.8405680711460051,
+       0.8982971257806751
+      ],
+      "precision": [
+       0.8768088979992208,
+       0.9152109138799488
+      ],
+      "side_accuracy": [
+       0.9966467646049011,
+       0.9995138783049089
+      ],
+      "unmatched_output_rate": [
+       0.12645708917149073,
+       0.19291920915455957
+      ],
+      "others_output_share": [
+       0.00737040970857492,
+       0.052960097154300556
+      ],
+      "never_matched_track_share": [
+       0.08222854010025063,
+       0.15322821069407044
+      ],
+      "dropouts_per_track": [
+       0.6813695257328082,
+       0.9601725775032548
+      ],
+      "kp_recall@0.1": [
+       0.38912912307883263,
+       0.5022972365982464
+      ],
+      "small_recall": [
+       0.6403471290856773,
+       0.8477393174184832
+      ],
+      "partly_hidden_recall": [
+       0.8394016961022397,
+       0.9112488175963529
+      ],
+      "owner_accuracy": [
+       0.9873317959885486,
+       0.9984519199422053
+      ],
+      "others_as_wearer": [
+       0.00737040970857492,
+       0.052960097154300556
+      ],
+      "wearer_ap50": [
+       0.781849290173546,
+       0.8503106691058454
+      ]
+     },
+     "sessions": 131,
+     "ranked": true
+    },
+    "sublabel=motion_blur": {
+     "clips": 18,
+     "clips_missing": 0,
+     "frames": 1818,
+     "frames_missing": 0,
+     "wearer_boxes": 2437,
+     "other_boxes": 577,
+     "wearer_recall": 0.8243742306114075,
+     "all_hand_recall": 0.6665560716655607,
+     "precision": 0.8858024691358025,
+     "partly_hidden_recall": 0.6133828996282528,
+     "small_recall": 0.9119496855345912,
+     "small_boxes": 477,
+     "unmatched_per_100_frames": 14.246424642464246,
+     "fp_per_image_empty": 0.08527131782945736,
+     "empty_frames": 129,
+     "fp_per_image_no_hands_window": null,
+     "no_hands_frames": 0,
+     "unmatched_output_rate": 0.15404699738903394,
+     "one_wearer_frames": 766,
+     "distractor_false_per_image": 0.0,
+     "not_a_hand_boxes": 0,
+     "not_a_hand_hit_rate": null,
+     "side_accuracy": 0.9990044798407167,
+     "side_output_coverage": 1.0,
+     "others_output_share": 0.0,
+     "side_error": 0.0009955201592832807,
+     "owner_accuracy": 1.0,
+     "others_as_wearer": 0.0,
+     "side_flips_per_100": 0.1026694045174538,
+     "flip_pairs": 1948,
+     "dropouts_per_track": 0.4918032786885246,
+     "never_matched_track_share": 0.1527777777777778,
+     "never_matched_frame_share": 0.03610997127615921,
+     "lead_in_share": 0.04103405826836274,
+     "trailing_share": 0.062782109150595,
+     "internal_gap_share": 0.035699630693475586,
+     "tracks": 72,
+     "id_switches_per_100": 0.1026694045174538,
+     "id_pairs": 1948,
+     "wearer_ap50": 0.7891512832204606,
+     "all_hand_ap50": 0.6371146428058994,
+     "small_ap50": 0.8860981777089256,
+     "partly_hidden_ap50": 0.5745031169255391,
+     "size_recall": {
+      "<4.5": 0.7142857142857143,
+      "4.5-8": 0.9119496855345912,
+      "8-12": 0.8733812949640288,
+      "12-16": 0.860655737704918,
+      "16-24": 0.9870689655172413,
+      ">=24": 1.0
+     },
+     "size_boxes": {
+      "<4.5": 7,
+      "4.5-8": 477,
+      "8-12": 695,
+      "12-16": 244,
+      "16-24": 232,
+      ">=24": 13
+     },
+     "kp_reference_hands": 565,
+     "kp_coverage": 0.6672566371681415,
+     "kp_recall@0.05": 0.2636325326590813,
+     "kp_recall@0.1": 0.4200589970501475,
+     "kp_recall@0.15": 0.4915297092288243,
+     "kp_recall@0.2": 0.5361989043404972,
+     "pck@0.05": 0.3950991537198434,
+     "pck@0.1": 0.6295313881520778,
+     "pck@0.15": 0.7366426676771505,
+     "pck@0.2": 0.8035872173803208,
+     "pck_corrected@0.05": 0.20903954802259886,
+     "pck_corrected@0.1": 0.4358353510895884,
+     "pck_corrected@0.15": 0.5625504439063761,
+     "pck_corrected@0.2": 0.6707021791767555,
+     "ci95": {
+      "wearer_recall": [
+       0.6987021531100478,
+       0.9075689169252027
+      ],
+      "precision": [
+       0.8281271687190436,
+       0.9268240732230933
+      ],
+      "side_accuracy": [
+       0.9969119122184739,
+       1.0
+      ],
+      "unmatched_output_rate": [
+       0.07988967296478258,
+       0.24657895001863095
+      ],
+      "others_output_share": [
+       0.0,
+       0.0
+      ],
+      "never_matched_track_share": [
+       0.07692307692307693,
+       0.22860038610038608
+      ],
+      "dropouts_per_track": [
+       0.31814393939393937,
+       0.7307692307692307
+      ],
+      "kp_recall@0.1": [
+       0.2564309757791638,
+       0.5760050924564734
+      ],
+      "small_recall": [
+       0.8053419368654422,
+       0.9717309438268138
+      ],
+      "partly_hidden_recall": [
+       0.38128186187810814,
+       0.8683030717572441
+      ],
+      "owner_accuracy": [
+       1.0,
+       1.0
+      ],
+      "others_as_wearer": [
+       0.0,
+       0.0
+      ],
+      "wearer_ap50": [
+       0.6455219006854734,
+       0.8692909955214357
+      ]
+     },
+     "sessions": 17,
+     "ranked": false
+    },
+    "reference=clean": {
+     "clips": 131,
+     "clips_missing": 0,
+     "frames": 13231,
+     "frames_missing": 0,
+     "wearer_boxes": 26150,
+     "other_boxes": 256,
+     "wearer_recall": 0.9704780114722753,
+     "all_hand_recall": 0.9612966749981064,
+     "precision": 0.9719339893555922,
+     "partly_hidden_recall": 0.9539377378744999,
+     "small_recall": 0.9705056179775281,
+     "small_boxes": 1424,
+     "unmatched_per_100_frames": 5.540019650820044,
+     "fp_per_image_empty": 0.0,
+     "empty_frames": 3,
+     "fp_per_image_no_hands_window": null,
+     "no_hands_frames": 0,
+     "unmatched_output_rate": 0.13504823151125403,
+     "one_wearer_frames": 311,
+     "distractor_false_per_image": 0.0,
+     "not_a_hand_boxes": 1,
+     "not_a_hand_hit_rate": 0.0,
+     "side_accuracy": 1.0,
+     "side_output_coverage": 1.0,
+     "others_output_share": 0.0234375,
+     "side_error": 0.0,
+     "owner_accuracy": 0.99976363063347,
+     "others_as_wearer": 0.0234375,
+     "side_flips_per_100": 0.0,
+     "flip_pairs": 25101,
+     "dropouts_per_track": 0.44765342960288806,
+     "never_matched_track_share": 0.03146853146853147,
+     "never_matched_frame_share": 0.0018355640535372849,
+     "lead_in_share": 0.0035564053537284895,
+     "trailing_share": 0.0026768642447418736,
+     "internal_gap_share": 0.02145315487571702,
+     "tracks": 286,
+     "id_switches_per_100": 0.0,
+     "id_pairs": 25101,
+     "wearer_ap50": 0.9473446842430674,
+     "all_hand_ap50": 0.9377008606601656,
+     "small_ap50": 0.9426907637665073,
+     "partly_hidden_ap50": 0.909104107015593,
+     "size_recall": {
+      "<4.5": 0.4666666666666667,
+      "4.5-8": 0.9705056179775281,
+      "8-12": 0.9752206381534284,
+      "12-16": 0.9815801154016867,
+      "16-24": 0.9916652491920395,
+      ">=24": 1.0
+     },
+     "size_boxes": {
+      "<4.5": 30,
+      "4.5-8": 1424,
+      "8-12": 2946,
+      "12-16": 4506,
+      "16-24": 5879,
+      ">=24": 949
+     },
+     "kp_reference_hands": 1341,
+     "kp_coverage": 0.9440715883668904,
+     "kp_recall@0.05": 0.5345690849046554,
+     "kp_recall@0.1": 0.743332978232307,
+     "kp_recall@0.15": 0.8199992897979476,
+     "kp_recall@0.2": 0.8610844785341429,
+     "pck@0.05": 0.5662378695554051,
+     "pck@0.1": 0.7873692921086286,
+     "pck@0.15": 0.868577446776499,
+     "pck@0.2": 0.912096592191379,
+     "pck_corrected@0.05": 0.36907791106264387,
+     "pck_corrected@0.1": 0.6140797285835454,
+     "pck_corrected@0.15": 0.75281715739731,
+     "pck_corrected@0.2": 0.8352114382648734,
+     "ci95": {
+      "wearer_recall": [
+       0.957581059678545,
+       0.9825593262678444
+      ],
+      "precision": [
+       0.9589343373402054,
+       0.9837579080935778
+      ],
+      "side_accuracy": [
+       1.0,
+       1.0
+      ],
+      "unmatched_output_rate": [
+       0.045450867902324214,
+       0.31419411491815225
+      ],
+      "others_output_share": [
+       0.0,
+       0.078125
+      ],
+      "never_matched_track_share": [
+       0.007246376811594203,
+       0.059612582781456945
+      ],
+      "dropouts_per_track": [
+       0.2797060713138452,
+       0.6666666666666666
+      ],
+      "kp_recall@0.1": [
+       0.6106618445098837,
+       0.8258579929362583
+      ],
+      "small_recall": [
+       0.9483850464734828,
+       0.9867424209455457
+      ],
+      "partly_hidden_recall": [
+       0.9300055437308049,
+       0.9768690350827592
+      ],
+      "owner_accuracy": [
+       0.9993600698612651,
+       1.0
+      ],
+      "others_as_wearer": [
+       0.0,
+       0.078125
+      ],
+      "wearer_ap50": [
+       0.9134873628655639,
+       0.9663242718268965
+      ]
+     },
+     "sessions": 131,
+     "ranked": true
+    }
+   }
+  }
+ }
+}
