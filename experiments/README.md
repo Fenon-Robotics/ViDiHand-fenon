@@ -7,7 +7,7 @@ own unless a line says it used the official scorer.
 | Script | Question | Result |
 |---|---|---|
 | `stronger.py` | Do close-up models read fingers better inside ViDiHand2's boxes? | `results/stronger.json` (150 hands) |
-| `bysize.py` | The same, split by hand size | not finished |
+| `bysize.py` | The same, split by hand size | FAH-H ahead at every size: small hands ViDiHand2 38%, FAH-H 62% (573 hands) |
 | `res.py` | Does higher input resolution help? Needs a GPU | not run yet |
 | `overlap.py` | In failed coworker overlaps, does another model still see the wearer's hand? | `results/overlap.json` |
 | `follow.py` | Does following the hand's path fix those overlaps? No | `results/follow.json` |
