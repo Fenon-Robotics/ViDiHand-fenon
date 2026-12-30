@@ -8,7 +8,7 @@ own unless a line says it used the official scorer.
 |---|---|---|
 | `stronger.py` | Do close-up models read fingers better inside ViDiHand2's boxes? | `results/stronger.json` (150 hands) |
 | `bysize.py` | The same, split by hand size | FAH-H ahead at every size: small hands ViDiHand2 38%, FAH-H 62% (573 hands) |
-| `res.py` | Does higher input resolution help? Needs a GPU | not run yet |
+| `res.py` | Does higher input resolution help? Needs a GPU | Yes: 720 vs 480, finger points right (misses counted) 42.3% to 46.8% on 100 clips; 1088 does not fit on a 32 GB card | `results/res_480.json`, `results/res_720.json` |
 | `overlap.py` | In failed coworker overlaps, does another model still see the wearer's hand? | `results/overlap.json` |
 | `follow.py` | Does following the hand's path fix those overlaps? No | `results/follow.json` |
 | `why.py` | Why not | prints counts |

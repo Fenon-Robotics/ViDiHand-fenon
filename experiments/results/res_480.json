@@ -1,0 +1,20 @@
+{
+ "short_side": 480,
+ "clips": 100,
+ "labelled_hands": 2752,
+ "matched_hands": 2116,
+ "pct_hands_found": 76.9,
+ "pct_correct_counting_misses": 42.3,
+ "pct_correct": {
+  "first_guess": 50.3,
+  "first_guess tips": 42.8,
+  "guess_plus_offset": 51.2,
+  "guess_plus_offset tips": 44.3,
+  "close_read": 55.5,
+  "close_read tips": 48.1,
+  "close_read_over_time": 55.5,
+  "close_read_over_time tips": 48.1,
+  "final_after_3d": 55.0,
+  "final_after_3d tips": 46.2
+ }
+}
