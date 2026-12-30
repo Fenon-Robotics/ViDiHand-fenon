@@ -1,0 +1,47 @@
+{
+ "by_group": {
+  "small": {
+   "hands": 191,
+   "max_size": 0.115,
+   "ViDiHand2": 37.5,
+   "FAH-H": 62.0,
+   "HaMeR": 52.0
+  },
+  "middle": {
+   "hands": 191,
+   "max_size": 0.177,
+   "ViDiHand2": 51.7,
+   "FAH-H": 70.7,
+   "HaMeR": 63.0
+  },
+  "large": {
+   "hands": 191,
+   "max_size": 0.848,
+   "ViDiHand2": 46.8,
+   "FAH-H": 66.8,
+   "HaMeR": 57.1
+  },
+  "hamer_found": {
+   "hands": 463,
+   "max_size": 0.848,
+   "ViDiHand2": 49.6,
+   "FAH-H": 70.8,
+   "HaMeR": 64.5
+  }
+ },
+ "clips": 540,
+ "hands": 573,
+ "minutes": 121.5,
+ "hands_hamer_found": 463,
+ "hands_wilor_found": 401,
+ "pct_correct": {
+  "ViDiHand2": 45.3,
+  "ViDiHand2 tips": 37.3,
+  "FAH-H": 66.5,
+  "FAH-H tips": 61.0,
+  "HaMeR": 57.4,
+  "HaMeR tips": 51.4,
+  "WiLoR": 55.4,
+  "WiLoR tips": 50.1
+ }
+}
