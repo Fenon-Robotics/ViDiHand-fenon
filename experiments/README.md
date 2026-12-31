@@ -58,3 +58,6 @@ clips. `ehle_combined.py run` on those 69 clips is an in-sample result and too g
 
 On the development clips it clears 26 of the 27 targets (`results/scorecard_combined.json`); the miss is GigaHands hand shape.
 These are the clips it was built on. The weights `ehle_combined.pt` are not in the repository.
+
+**Fresh clips** (`fresh_sets.py`, seed 2027, scored once with the code unchanged; `results/scorecard_fresh.json`): V 4, F 9, D 12,
+FenHands' two models run by us 22 and 22, combined 24 of 27. FenHands may have trained on some of the fresh GigaHands people.
