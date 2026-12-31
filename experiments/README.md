@@ -18,6 +18,26 @@ own unless a line says it used the official scorer.
 | `session_look.py` | Same, with the memory taken from the whole recording session (offline)? Better at telling hands apart (99 of 147), no more overlaps kept: 58 of 86 | `results/session_look.json` |
 | `stier_events.py`, `stier_run.py` | Does a published hand picker (STIER) fix the overlaps? A perfect picker could keep 69 of 86 | No: 37 of 86 kept (ViDiHand2 58), with our candidate boxes in place of STIER's own | `results/stier.json` |
 | `combine_fingers.py`, then `combine_boxes.py` | Several released readers combined, boxes no other system sees dropped (offline, no labels): official keypoint recall 46.4% (ViDiHand2 31.7%), false boxes 0.020 | `results/combined.json` |
+| `scorecard/` (below) | All 27 HART-21 targets on the clips [hand-pose-evals](https://github.com/Fenon-Robotics/hand-pose-evals) used for FenHands | ViDiHand2 + FAH-H clears 12, ViDiHand2 alone 6, FenHands reports 23 | `results/scorecard.json` |
+| `same_clips.py` | Our combined setup on FenHands' 69 EHLE clips | Finger points 44.4% (their main model 30.9%, second model 47.4%), hands found 77.2% (72.3%, 75.5%) | `results/same_clips.json` |
 | `filter_vids.py`, `finger_vids.py` | Videos for the research note | |
 
 Set `FFMPEG` to an ffmpeg binary for `finger_vids.py` if none is on the path.
+
+## The 27-target scorecard
+
+Three setups, fixed before scoring: **V** is ViDiHand2 as released; **F** keeps ViDiHand2's hands and sides and has FAH-H place the
+21 joints inside each box; **M** is the average of the two. Needs a hand-pose-evals checkout (`$R`), its `hand_tracking_toolkit`
+commit for HOT3D, MANO files and an empty work folder (`$W`, several GB of public downloads). FAH's weights are non-commercial.
+
+```sh
+cd $W                                    # ViDiHand2's Python, PYTHONPATH=$R:/path/to/hand_tracking_toolkit
+python $R/tools/hot3d_slices.py; python $R/tools/interhand_views.py
+for set in egodex giga hot3d inter; do python $S/scorecard/prepare.py $R $set; done
+cd ViDiHand-fenon; PYTHONPATH=. python experiments/scorecard/run_v.py $W
+cd EHLE;  MANO_DIR=/path/to/mano FAH_PYTHON $S/scorecard/run_f.py $W $R
+cd EHLE;  python $S/scorecard/score.py $W $R scorecard.json
+```
+
+`$S` is this `experiments` folder. EHLE uses the official evaluator on 69 clips; the other four sets use `score.py` from
+hand-pose-evals. FenHands' figures are copied from that repository, not rerun.
