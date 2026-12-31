@@ -14,6 +14,7 @@ sys.path[:0] = [str(repo), str(Path.cwd())]
 from score import measure, summary            # hand-pose-evals
 from ehle.evaluate import evaluate
 
+SETUPS = 'VFMDGH' + ('X' if (work / 'preds/X').exists() else '')          # X = the combined tracker (run_combined.sh)
 CLIPS = {'HOT3D': 13, 'EgoDex': 20, 'InterHand2.6M': 120, 'GigaHands': 15}
 target = list(csv.DictReader(open(repo / 'docs/analysis/hart27.csv')))
 
@@ -24,33 +25,35 @@ def load(path):
 
 
 def main():
-    got, detail = {s: {} for s in 'VFM'}, {}
+    got = {s: {} for s in SETUPS}
     for ds, n in CLIPS.items():
         refs = sorted((work / 'sets' / ds).glob('*.npz'))
         assert len(refs) == n, (ds, len(refs))
-        parts = {s: [] for s in 'VFM'}
+        parts = {s: [] for s in SETUPS}
         for ref in refs:
             r = load(ref); r['gt'] = r.pop('xyz')
             v, f = load(work / f'preds/V/{ds}/{ref.name}'), load(work / f'preds/F/{ds}/{ref.name}')
             m = dict(v, xyz=(v['xyz'] + f['xyz']) / 2)
-            for s, p in zip('VFM', (v, f, m)):
+            own = [load(work / f'preds/{k}/{ds}/{ref.name}') for k in SETUPS[3:]]
+            for s, p in zip(SETUPS, (v, f, m, *own)):
                 parts[s].append(measure(p, r))
-        for s in 'VFM':
+        for s in SETUPS:
             got[s][ds] = summary(parts[s])
             print(s, ds, json.dumps(got[s][ds]), flush=True)
-    ids = [r['clip'] for r in csv.DictReader(open(repo / 'docs/replay/results/overlaps.csv'))]
-    for s in 'VFM':
+    ids_file = work / 'ehle_ids.txt'
+    ids = ids_file.read_text().split() if ids_file.exists() else [r['clip'] for r in csv.DictReader(open(repo / 'docs/replay/results/overlaps.csv'))]
+    for s in SETUPS:
         g = evaluate(str(Path.cwd() / 'data'), str(work / f'ehle/{s}'), clip_ids=ids, n_boot=0, workers=8)['views']['left']['groups']['all']
         assert g['clips_missing'] == 0
         got[s]['EHLE'] = {k: g[k] for k in ('wearer_recall', 'wearer_ap50', 'kp_recall@0.1')}
         print(s, 'EHLE', json.dumps(got[s]['EHLE']), flush=True)
 
-    rows, cleared = [], {s: 0 for s in ('V', 'F', 'M', 'FenHands', 'FenHands_candidate')}
+    rows, cleared = [], {s: 0 for s in (*SETUPS, 'FenHands', 'FenHands_candidate')}
     for t in target:
         goal, lower = float(t['hart_target']), t['direction'] == 'lower'
         row = dict(dataset=t['dataset'], metric=t['metric'], target=goal, lower_is_better=lower,
                    FenHands=float(t['original']), FenHands_candidate=float(t['candidate']))
-        for s in 'VFM':
+        for s in SETUPS:
             row[s] = got[s][t['dataset']][t['metric']]
         for k in cleared:
             cleared[k] += int(row[k] < goal if lower else row[k] > goal)

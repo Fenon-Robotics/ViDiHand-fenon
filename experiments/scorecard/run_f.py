@@ -59,7 +59,8 @@ for ref in sorted((work / 'sets').glob('*/*.npz')):
 # EHLE: 2D only. Boxes, sides and scores stay ViDiHand2's released ones; only the 21 image points change.
 E_DIR = Path.cwd(); meta = load_metadata(str(E_DIR / 'data'))
 release = next((E_DIR / 'runs/vidihand2').rglob('system.json')).parent
-ids = [r['clip'] for r in csv.DictReader(open(repo / 'docs/replay/results/overlaps.csv'))]
+ids_file = work / 'ehle_ids.txt'                          # a different clip list (the fresh set)
+ids = ids_file.read_text().split() if ids_file.exists() else [r['clip'] for r in csv.DictReader(open(repo / 'docs/replay/results/overlaps.csv'))]
 for name in ('V', 'F', 'M'):
     (work / f'ehle/{name}').mkdir(parents=True, exist_ok=True)
     (work / f'ehle/{name}/system.json').write_text((release / 'system.json').read_text())

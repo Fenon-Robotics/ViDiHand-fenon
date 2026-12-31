@@ -19,6 +19,7 @@ own unless a line says it used the official scorer.
 | `stier_events.py`, `stier_run.py` | Does a published hand picker (STIER) fix the overlaps? A perfect picker could keep 69 of 86 | No: 37 of 86 kept (ViDiHand2 58), with our candidate boxes in place of STIER's own | `results/stier.json` |
 | `combine_fingers.py`, then `combine_boxes.py` | Several released readers combined, boxes no other system sees dropped (offline, no labels): official keypoint recall 46.4% (ViDiHand2 31.7%), false boxes 0.020 | `results/combined.json` |
 | `scorecard/` (below) | All 27 HART-21 targets on the clips [hand-pose-evals](https://github.com/Fenon-Robotics/hand-pose-evals) used for FenHands | ViDiHand2 + FAH-H clears 12, ViDiHand2 alone 6, FenHands reports 23 | `results/scorecard.json` |
+| `scorecard/run_combined.sh` | A combined tracker built on FenHands and 13 released models | 26 of 27 on the clips it was built on | `results/scorecard_combined.json` |
 | `same_clips.py` | Our combined setup on FenHands' 69 EHLE clips | Finger points 44.4% (their main model 30.9%, second model 47.4%), hands found 77.2% (72.3%, 75.5%) | `results/same_clips.json` |
 | `filter_vids.py`, `finger_vids.py` | Videos for the research note | |
 
@@ -41,3 +42,19 @@ cd EHLE;  python $S/scorecard/score.py $W $R scorecard.json
 
 `$S` is this `experiments` folder. EHLE uses the official evaluator on 69 clips; the other four sets use `score.py` from
 hand-pose-evals. FenHands' figures are copied from that repository, not rerun.
+
+### The combined tracker (setup X)
+
+`scorecard/run_combined.sh WORK` runs everything on a prepared set folder and writes `preds/X` and `ehle/X`; labels are not read.
+
+- **3D sets:** FenHands' candidate model as released. On narrow studio-type cameras (vertical focal length at least the image height)
+  the finger pose moves 15 % toward seven extra FAH-H reads of the same hand (`reread.py`, `combine_3d.py`).
+- **EHLE:** 12 released systems plus FAH-H's own detector propose boxes; overlapping ones are grouped, FAH-H reads the four strongest
+  groups per frame, and small networks pick at most one left and one right wearer hand and correct the box. Joints are a weighted
+  median of five readers (`ehle_fuse.py`, `ehle_read.py`, `ehle_combined.py`; weights `ehle_combined.pt`).
+
+The EHLE networks are fitted on the labels of the 69 development clips. Quote only results with recording sessions held out, or on other
+clips. `ehle_combined.py run` on those 69 clips is an in-sample result and too good.
+
+On the development clips it clears 26 of the 27 targets (`results/scorecard_combined.json`); the miss is GigaHands hand shape.
+These are the clips it was built on. The weights `ehle_combined.pt` are not in the repository.
