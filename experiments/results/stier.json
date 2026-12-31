@@ -1,0 +1,25 @@
+{
+ "events": {
+  "vidihand2": {
+   "kept": 58,
+   "taken": 22,
+   "lost": 6
+  },
+  "stier": {
+   "kept": 37,
+   "taken": 28,
+   "lost": 21
+  }
+ },
+ "n_events": 86,
+ "sessions": 29,
+ "judged_frames": {
+  "vidihand2_right": 956,
+  "vidihand2_right picker_right": 545,
+  "vidihand2_wrong": 170,
+  "vidihand2_wrong picker_right": 27
+ },
+ "answered": 883,
+ "requested": 883,
+ "invalid": 0
+}

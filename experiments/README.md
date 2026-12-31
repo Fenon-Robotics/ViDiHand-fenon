@@ -16,7 +16,7 @@ own unless a line says it used the official scorer.
 | `look.py` | Does picking the box that looks like the wearer's hand fix them? Not yet: 57 of 86, plain ViDiHand2 58 | `results/look.json` |
 | `look_confirmed_memory.py` | Can looks tell the hands apart if the memory is right (uses labels)? Yes, 122 of 143 | prints counts |
 | `session_look.py` | Same, with the memory taken from the whole recording session (offline)? Better at telling hands apart (99 of 147), no more overlaps kept: 58 of 86 | `results/session_look.json` |
-| `stier_events.py`, `stier_run.py` | Does a published hand picker (STIER) fix the overlaps? A perfect picker could keep 69 of 86 | running |
+| `stier_events.py`, `stier_run.py` | Does a published hand picker (STIER) fix the overlaps? A perfect picker could keep 69 of 86 | No: 37 of 86 kept (ViDiHand2 58), with our candidate boxes in place of STIER's own | `results/stier.json` |
 | `combine_fingers.py`, then `combine_boxes.py` | Several released readers combined, boxes no other system sees dropped (offline, no labels): official keypoint recall 46.4% (ViDiHand2 31.7%), false boxes 0.020 | `results/combined.json` |
 | `filter_vids.py`, `finger_vids.py` | Videos for the research note | |
 
